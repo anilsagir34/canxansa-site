@@ -336,7 +336,7 @@
   </div>
 </footer>
 
-<script src="shipments.js?v=9"></script>
+<script src="shipments.js?v=10"></script>
 <script>
 (function(){
   var input=document.getElementById('track-input');
@@ -345,9 +345,14 @@
   var errorEl=document.getElementById('error-section');
   var errorInvalid=document.getElementById('error-invalid');
 
+  // Takip kodu adreste kalmasin (analitik, tarayici gecmisi). Eski ?id= linkleri calisir,
+  // kod hemen adresten silinir; ana sayfa kodu sessionStorage ile verir.
   var params=new URLSearchParams(window.location.search);
-  if(params.get('id')){
-    input.value=params.get('id').toUpperCase().replace(/\s/g,'');
+  var handoff=params.get('id');
+  if(handoff){history.replaceState(null,'',window.location.pathname);}
+  else{try{handoff=sessionStorage.getItem('cx-track');sessionStorage.removeItem('cx-track');}catch(e){}}
+  if(handoff){
+    input.value=handoff.toUpperCase().replace(/\s/g,'');
     doTrack();
   }
 
