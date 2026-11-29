@@ -1,0 +1,4 @@
+# GitHub Pages (Jekyll) yayinina girmeyecek ic dosyalar.
+exclude:
+  - CLAUDE.md
+  - tools/
