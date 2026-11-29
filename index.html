@@ -869,7 +869,7 @@
         </div>
 </div>
 <div class="tracking-card"><label for="hero-track-input">Track your shipment</label><div class="tracking-fields">        <div class="hero-track">
-          <input type="text" id="hero-track-input" aria-label="Tracking number" aria-describedby="hero-track-error" placeholder="e.g. CX123456-7">
+          <input type="text" id="hero-track-input" aria-label="Tracking number" aria-describedby="hero-track-error" placeholder="e.g. 1234 5678 901">
           <button id="hero-track-btn">Track</button>
         </div>
         <div class="hero-track-error" id="hero-track-error" role="alert">Invalid tracking number.</div>
@@ -1287,20 +1287,19 @@
 
   // Tracking check
   function checkTrack(inputId, errId) {
-    var v = document.getElementById(inputId).value.trim().toUpperCase().replace(/\s/g, '');
+    var v = document.getElementById(inputId).value.trim().toUpperCase().replace(/[\s-]/g, '');
     var input = document.getElementById(inputId);
     var emptyError = document.getElementById(errId);
     emptyError.textContent = v ? 'Invalid tracking number. Check the reference in your shipping confirmation.' : 'Please enter your tracking number.';
     input.removeAttribute('aria-invalid');
     if (!v) { emptyError.style.display = 'block'; input.setAttribute('aria-invalid', 'true'); input.focus(); return; }
-    var m = v.match(/^CX(\d{6})-?(\d)$/);
     var err = document.getElementById(errId);
-    if (!m) { err.style.display = 'block'; input.setAttribute('aria-invalid', 'true'); input.focus(); return; }
-    var w = [7,3,1,7,3,1], s = 0;
-    for (var i = 0; i < 6; i++) s += parseInt(m[1][i]) * w[i];
-    if (s % 10 !== parseInt(m[2])) { err.style.display = 'block'; input.setAttribute('aria-invalid', 'true'); input.focus(); return; }
+    var ok = /^\d{11}$/.test(v);
+    if (ok) { var w = [7,3,1], s = 0; for (var i = 0; i < 10; i++) s += parseInt(v[i]) * w[i % 3]; ok = (s % 10 === parseInt(v[10])); }
+    if (!ok) { err.style.display = 'block'; input.setAttribute('aria-invalid', 'true'); input.focus(); return; }
     err.style.display = 'none';
-    window.location.href = 'track/?id=CX' + m[1] + '-' + m[2];
+    try { sessionStorage.setItem('cx-track', v); } catch (e) {}
+    window.location.href = 'track/';
   }
   document.getElementById('hero-track-btn').addEventListener('click', () => checkTrack('hero-track-input', 'hero-track-error'));
   document.getElementById('hero-track-input').addEventListener('keydown', e => { if (e.key === 'Enter') checkTrack('hero-track-input', 'hero-track-error'); });
