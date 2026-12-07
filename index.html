@@ -617,6 +617,18 @@
     transition: background 0.25s, border-color 0.25s;
   }
   .form-submit:hover { background: var(--bone); border-color: var(--bone); }
+  .quote-submit-error {
+    margin: 16px 0 8px;
+    border: 1px solid #e7a29b;
+    border-inline-start: 3px solid #b42318;
+    padding: 12px 14px;
+    background: #fff4f2;
+    color: #862116;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+  .quote-submit-error:focus-visible { outline: 2px solid #b42318; outline-offset: 3px; }
+  .quote-submit-error a { color: inherit; text-decoration: underline; overflow-wrap: anywhere; }
 
   /* ─── FOOTER ─── */
   footer { border-top: 1px solid var(--hair); position: relative; z-index: 2; }
@@ -1300,6 +1312,10 @@
         <label for="quote-cargo_details">Cargo Details</label>
         <textarea name="cargo_details" placeholder="Cargo type, weight, dimensions, special requirements..." required id="quote-cargo_details"></textarea>
       </div>
+      <p id="quote-submit-error" class="quote-submit-error" role="alert" tabindex="-1" hidden>
+        <span id="quote-submit-error-text"></span>
+        <a href="mailto:info@canxansa.com">info@canxansa.com</a>.
+      </p>
       <button type="submit" class="form-submit">Send Request</button>
     </form>
     <div class="contact-details rv">
@@ -1488,12 +1504,17 @@
   syncQuoteDetails();
 
   // Quote form → Formspree
-  document.getElementById('quote-form').addEventListener('submit', async function(e) {
+  const quoteSubmitError = document.getElementById('quote-submit-error');
+  const quoteSubmitErrorText = document.getElementById('quote-submit-error-text');
+  quoteForm.addEventListener('submit', async function(e) {
     e.preventDefault();
     const lang = document.body.classList.contains('tr') ? 'tr' : 'en';
     const btn = this.querySelector('.form-submit');
+    if (btn.disabled) return;
+    quoteSubmitError.hidden = true;
+    quoteSubmitErrorText.textContent = '';
     btn.disabled = true;
-    const originalHTML = btn.innerHTML;
+    const originalLabel = btn.textContent;
     btn.textContent = lang === 'tr' ? 'Gönderiliyor...' : 'Sending...';
     try {
       const res = await fetch('https://formspree.io/f/mpqykzop', {
@@ -1501,16 +1522,22 @@
         body: new FormData(this),
         headers: { 'Accept': 'application/json' }
       });
-      if (res.ok) {
-        gtag('event', 'generate_lead', { event_category: 'form', event_label: 'quote_form' });
-        window.location.href = 'thank-you.html?lang=' + lang;
-      } else { throw new Error('failed'); }
+      if (!res.ok) throw new Error('Quote submission failed');
     } catch {
       btn.disabled = false;
-      btn.innerHTML = originalHTML;
-      btn.style.background = '#c00';
-      setTimeout(() => { btn.style.background = ''; }, 3000);
+      btn.textContent = originalLabel;
+      quoteSubmitError.hidden = false;
+      quoteSubmitErrorText.textContent = lang === 'tr'
+        ? 'Talebinizin gönderildiğini doğrulayamadık. Bilgileriniz silinmedi. Tekrar deneyin veya bize e-posta yazın:'
+        : 'We couldn’t confirm your request was sent. Your details are still here. Try again or email us at';
+      quoteSubmitError.focus();
+      return;
     }
+    // An analytics failure must not make a successful request look unsuccessful.
+    try {
+      gtag('event', 'generate_lead', { event_category: 'form', event_label: 'quote_form' });
+    } catch {}
+    window.location.href = 'thank-you.html?lang=' + lang;
   });
 
   // Hamburger
