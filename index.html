@@ -1183,6 +1183,109 @@
           <input type="date" id="quote-sea-ready-date" name="cargo_ready_date">
         </div>
       </fieldset>
+      <fieldset id="quote-air-details" class="quote-extra" aria-label="Air freight details" hidden disabled>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="quote-air-pieces">Number of Boxes or Pallets (optional)</label>
+            <input type="number" id="quote-air-pieces" name="package_count" min="1" step="1" inputmode="numeric" placeholder="e.g. 2">
+          </div>
+          <div class="form-group">
+            <label for="quote-air-weight">Total Gross Weight (kg) (optional)</label>
+            <input type="number" id="quote-air-weight" name="gross_weight_kg" min="0.01" step="any" inputmode="decimal" placeholder="e.g. 250">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="quote-air-dimensions">Package Dimensions (L × W × H, cm) (optional)</label>
+          <input type="text" id="quote-air-dimensions" name="package_dimensions_cm" maxlength="250" placeholder="e.g. 2 × 120 × 80 × 100 cm">
+        </div>
+        <div class="form-group">
+          <label for="quote-air-ready-date">Cargo Ready Date (optional)</label>
+          <input type="date" id="quote-air-ready-date" name="cargo_ready_date">
+        </div>
+      </fieldset>
+      <fieldset id="quote-road-details" class="quote-extra" aria-label="Road freight details" hidden disabled>
+        <div class="form-group">
+          <label for="quote-road-load">Road Freight Load Type (optional)</label>
+          <select id="quote-road-load" name="road_load_type">
+            <option value="">Not sure yet</option>
+            <option value="LTL">LTL — Part load</option>
+            <option value="FTL">FTL — Full truck load</option>
+          </select>
+        </div>
+      <fieldset id="quote-road-ltl" class="quote-extra" aria-label="LTL shipment details" hidden disabled>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="quote-road-pieces">Number of Boxes or Pallets (optional)</label>
+            <input type="number" id="quote-road-pieces" name="package_count" min="1" step="1" inputmode="numeric" placeholder="e.g. 4">
+          </div>
+          <div class="form-group">
+            <label for="quote-road-stackable">Can the Cargo Be Stacked? (optional)</label>
+            <select id="quote-road-stackable" name="stackable">
+              <option value="">Not sure yet</option>
+              <option value="yes">Yes</option>
+              <option value="no">No</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="quote-road-dimensions">Package Dimensions (L × W × H, cm) (optional)</label>
+          <input type="text" id="quote-road-dimensions" name="package_dimensions_cm" maxlength="250" placeholder="e.g. 2 × 120 × 80 × 100 cm">
+        </div>
+      </fieldset>
+      <fieldset id="quote-road-ftl" class="quote-extra" aria-label="FTL shipment details" hidden disabled>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="quote-road-vehicle-count">Number of Vehicles (optional)</label>
+            <input type="number" id="quote-road-vehicle-count" name="vehicle_count" min="1" step="1" inputmode="numeric" placeholder="e.g. 1">
+          </div>
+          <div class="form-group">
+            <label for="quote-road-vehicle-type">Vehicle Type (optional)</label>
+            <select id="quote-road-vehicle-type" name="vehicle_type">
+              <option value="">Not sure yet</option>
+              <option value="curtainsider">Curtainsider</option>
+              <option value="box">Box trailer</option>
+              <option value="refrigerated">Refrigerated</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+        </div>
+      </fieldset>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="quote-road-weight">Total Gross Weight (kg) (optional)</label>
+            <input type="number" id="quote-road-weight" name="gross_weight_kg" min="0.01" step="any" inputmode="decimal" placeholder="e.g. 250">
+          </div>
+          <div class="form-group">
+            <label for="quote-road-ready-date">Cargo Ready Date (optional)</label>
+            <input type="date" id="quote-road-ready-date" name="cargo_ready_date">
+          </div>
+        </div>
+      </fieldset>
+      <fieldset id="quote-special-handling" class="quote-extra" aria-label="Special transport requirements" hidden disabled>
+        <div class="form-group">
+          <label for="quote-special-required">Special Handling Needed? (optional)</label>
+          <select id="quote-special-required" name="special_transport">
+            <option value="">Not sure yet</option>
+            <option value="yes">Yes</option>
+            <option value="no">No</option>
+          </select>
+        </div>
+      <fieldset id="quote-special-options" class="quote-extra" aria-label="Special handling details" hidden disabled>
+        <div class="form-group">
+          <label for="quote-special-type">Special Handling Type (optional)</label>
+          <select id="quote-special-type" name="special_handling_type">
+            <option value="">Not sure yet</option>
+            <option value="dangerous-goods">Dangerous goods / batteries</option>
+            <option value="temperature-controlled">Temperature-controlled</option>
+            <option value="other">Other or multiple requirements</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="quote-special-notes">Special Handling Notes (optional)</label>
+          <input type="text" id="quote-special-notes" name="special_handling_notes" maxlength="300" placeholder="e.g. required temperature or handling instructions">
+        </div>
+      </fieldset>
+      </fieldset>
       <div class="form-row">
         <div class="form-group">
           <label for="quote-origin">Origin</label>
@@ -1350,24 +1453,36 @@
   document.getElementById('hero-track-input').addEventListener('keydown', e => { if (e.key === 'Enter') checkTrack('hero-track-input', 'hero-track-error'); });
   document.getElementById('hero-track-input').addEventListener('input', () => { document.getElementById('hero-track-error').style.display = 'none'; document.getElementById('hero-track-input').removeAttribute('aria-invalid'); });
 
-  // Sea-only questions stay out of native validation and FormData while hidden.
+  // Mode-specific questions stay out of native validation and FormData while hidden.
   const quoteForm = document.getElementById('quote-form');
   const quoteMode = document.getElementById('transport-select');
   const seaLoad = document.getElementById('quote-sea-load');
+  const roadLoad = document.getElementById('quote-road-load');
+  const specialRequired = document.getElementById('quote-special-required');
   function syncQuoteDetails() {
     const isSea = quoteMode.value === 'sea';
+    const isAir = quoteMode.value === 'air';
+    const isRoad = quoteMode.value === 'road';
+    const supportsSpecial = isAir || isRoad || isSea;
     for (const [id, show] of [
       ['quote-sea-details', isSea],
       ['quote-lcl-details', isSea && seaLoad.value === 'LCL'],
-      ['quote-fcl-details', isSea && seaLoad.value === 'FCL']
+      ['quote-fcl-details', isSea && seaLoad.value === 'FCL'],
+      ['quote-air-details', isAir],
+      ['quote-road-details', isRoad],
+      ['quote-road-ltl', isRoad && roadLoad.value === 'LTL'],
+      ['quote-road-ftl', isRoad && roadLoad.value === 'FTL'],
+      ['quote-special-handling', supportsSpecial],
+      ['quote-special-options', supportsSpecial && specialRequired.value === 'yes']
     ]) {
       const group = document.getElementById(id);
       group.hidden = !show;
       group.disabled = !show;
     }
   }
-  quoteMode.addEventListener('change', syncQuoteDetails);
-  seaLoad.addEventListener('change', syncQuoteDetails);
+  for (const control of [quoteMode, seaLoad, roadLoad, specialRequired]) {
+    control.addEventListener('change', syncQuoteDetails);
+  }
   quoteForm.addEventListener('reset', () => setTimeout(syncQuoteDetails, 0));
   window.addEventListener('pageshow', syncQuoteDetails);
   syncQuoteDetails();
