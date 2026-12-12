@@ -204,8 +204,9 @@
 }
 </script>
 <link rel="stylesheet" href="/light-theme.css?v=20260918">
+<script src="/home/language.js"></script>
 </head>
-<body>
+<body class="track-page">
 
 <!-- NAV -->
 <nav>
@@ -220,7 +221,7 @@
     <a href="../about/" class="nav-link">About</a>
     <a href="../shipping-signals/" class="nav-link">Signals</a>
   </div>
-  <div class="nav-right">
+  <div class="nav-right"><a class="switch-lang" hreflang="tr" href="/track/?lang=tr">TR</a>
     <a href="/?panel=contact" class="nav-cta">Get a Quote</a>
     <button class="nav-hamburger" id="nav-hamburger" aria-label="Menu">
       <span></span><span></span><span></span>
@@ -337,6 +338,7 @@
   </div>
 </footer>
 
+<script src="/home/track-language.js"></script>
 <script src="shipments.js?v=10"></script>
 <script>
 (function(){
@@ -374,7 +376,7 @@
     errorInvalid.classList.remove('visible');
 
     if(!raw){
-      inputError.textContent='Please enter your tracking number.';
+      inputError.textContent=document.documentElement.lang==='tr'?'Lütfen takip numaranızı girin.':document.documentElement.lang==='et'?'Palun sisesta jälgimisnumber.':'Please enter your tracking number.';
       input.setAttribute('aria-invalid','true');
       input.focus();
       return;
@@ -430,6 +432,8 @@
   function formatDate(d){
     var parts=d.split('-');
     var dt=new Date(parts[0],parts[1]-1,parts[2]);
+    if(document.documentElement.lang==='et')return dt.toLocaleDateString('et-EE',{day:'numeric',month:'short',year:'numeric'});
+    if(document.documentElement.lang==='tr')return dt.toLocaleDateString('tr-TR',{day:'numeric',month:'short',year:'numeric'});
     var months=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
     return months[dt.getMonth()]+' '+dt.getDate()+', '+dt.getFullYear();
   }

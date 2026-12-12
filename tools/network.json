@@ -1,0 +1,574 @@
+[
+  {
+    "code": "de",
+    "region": "eu",
+    "en": "Germany",
+    "tr": "Almanya",
+    "url": "/germany-freight/",
+    "coordinates": [
+      10,
+      51
+    ]
+  },
+  {
+    "code": "fr",
+    "region": "eu",
+    "en": "France",
+    "tr": "Fransa",
+    "url": "/france-freight/",
+    "coordinates": [
+      2,
+      47
+    ]
+  },
+  {
+    "code": "nl",
+    "region": "eu",
+    "en": "Netherlands",
+    "tr": "Hollanda",
+    "url": "/netherlands-freight/",
+    "coordinates": [
+      5,
+      52
+    ]
+  },
+  {
+    "code": "it",
+    "region": "eu",
+    "en": "Italy",
+    "tr": "İtalya",
+    "url": "/italy-freight/",
+    "coordinates": [
+      12,
+      43
+    ]
+  },
+  {
+    "code": "es",
+    "region": "eu",
+    "en": "Spain",
+    "tr": "İspanya",
+    "url": "/spain-freight/",
+    "coordinates": [
+      -4,
+      40
+    ]
+  },
+  {
+    "code": "pl",
+    "region": "eu",
+    "en": "Poland",
+    "tr": "Polonya",
+    "url": "/poland-freight/",
+    "coordinates": [
+      19,
+      52
+    ]
+  },
+  {
+    "code": "be",
+    "region": "eu",
+    "en": "Belgium",
+    "tr": "Belçika",
+    "url": "/belgium-freight/",
+    "coordinates": [
+      4,
+      50
+    ]
+  },
+  {
+    "code": "gb",
+    "region": "eu",
+    "en": "UK",
+    "tr": "Birleşik Krallık",
+    "url": "/uk-freight/",
+    "coordinates": [
+      -2,
+      54
+    ]
+  },
+  {
+    "code": "tr",
+    "region": "eu",
+    "en": "Türkiye",
+    "tr": "Türkiye",
+    "url": "/turkey-freight/",
+    "coordinates": [
+      34,
+      39
+    ]
+  },
+  {
+    "code": "ee",
+    "region": "eu",
+    "en": "Estonia",
+    "tr": "Estonya",
+    "url": "/estonia-freight/",
+    "coordinates": [
+      25,
+      59
+    ]
+  },
+  {
+    "code": "at",
+    "region": "eu",
+    "en": "Austria",
+    "tr": "Avusturya",
+    "url": "/austria-freight/",
+    "coordinates": [
+      14,
+      48
+    ]
+  },
+  {
+    "code": "se",
+    "region": "eu",
+    "en": "Sweden",
+    "tr": "İsveç",
+    "url": "/sweden-freight/",
+    "coordinates": [
+      16,
+      62
+    ]
+  },
+  {
+    "code": "dk",
+    "region": "eu",
+    "en": "Denmark",
+    "tr": "Danimarka",
+    "url": "/denmark-freight/",
+    "coordinates": [
+      10,
+      56
+    ]
+  },
+  {
+    "code": "no",
+    "region": "eu",
+    "en": "Norway",
+    "tr": "Norveç",
+    "url": "/norway-freight/",
+    "coordinates": [
+      8,
+      61
+    ]
+  },
+  {
+    "code": "fi",
+    "region": "eu",
+    "en": "Finland",
+    "tr": "Finlandiya",
+    "url": "/finland-freight/",
+    "coordinates": [
+      26,
+      64
+    ]
+  },
+  {
+    "code": "ch",
+    "region": "eu",
+    "en": "Switzerland",
+    "tr": "İsviçre",
+    "url": "/switzerland-freight/",
+    "coordinates": [
+      8,
+      47
+    ]
+  },
+  {
+    "code": "cz",
+    "region": "eu",
+    "en": "Czech Republic",
+    "tr": "Çekya",
+    "url": "/czech-republic-freight/",
+    "coordinates": [
+      15,
+      50
+    ]
+  },
+  {
+    "code": "sk",
+    "region": "eu",
+    "en": "Slovakia",
+    "tr": "Slovakya",
+    "url": "/slovakia-freight/",
+    "coordinates": [
+      19,
+      49
+    ]
+  },
+  {
+    "code": "hu",
+    "region": "eu",
+    "en": "Hungary",
+    "tr": "Macaristan",
+    "url": "/hungary-freight/",
+    "coordinates": [
+      19,
+      47
+    ]
+  },
+  {
+    "code": "ro",
+    "region": "eu",
+    "en": "Romania",
+    "tr": "Romanya",
+    "url": "/romania-freight/",
+    "coordinates": [
+      25,
+      46
+    ]
+  },
+  {
+    "code": "bg",
+    "region": "eu",
+    "en": "Bulgaria",
+    "tr": "Bulgaristan",
+    "url": "/bulgaria-freight/",
+    "coordinates": [
+      25,
+      43
+    ]
+  },
+  {
+    "code": "gr",
+    "region": "eu",
+    "en": "Greece",
+    "tr": "Yunanistan",
+    "url": "/greece-freight/",
+    "coordinates": [
+      22,
+      39
+    ]
+  },
+  {
+    "code": "pt",
+    "region": "eu",
+    "en": "Portugal",
+    "tr": "Portekiz",
+    "url": "/portugal-freight/",
+    "coordinates": [
+      -8,
+      40
+    ]
+  },
+  {
+    "code": "ie",
+    "region": "eu",
+    "en": "Ireland",
+    "tr": "İrlanda",
+    "url": "/ireland-freight/",
+    "coordinates": [
+      -8,
+      53
+    ]
+  },
+  {
+    "code": "hr",
+    "region": "eu",
+    "en": "Croatia",
+    "tr": "Hırvatistan",
+    "url": "/croatia-freight/",
+    "coordinates": [
+      16,
+      45
+    ]
+  },
+  {
+    "code": "si",
+    "region": "eu",
+    "en": "Slovenia",
+    "tr": "Slovenya",
+    "url": "/slovenia-freight/",
+    "coordinates": [
+      14,
+      46
+    ]
+  },
+  {
+    "code": "lt",
+    "region": "eu",
+    "en": "Lithuania",
+    "tr": "Litvanya",
+    "url": "/lithuania-freight/",
+    "coordinates": [
+      24,
+      55
+    ]
+  },
+  {
+    "code": "lv",
+    "region": "eu",
+    "en": "Latvia",
+    "tr": "Letonya",
+    "url": "/latvia-freight/",
+    "coordinates": [
+      25,
+      57
+    ]
+  },
+  {
+    "code": "rs",
+    "region": "eu",
+    "en": "Serbia",
+    "tr": "Sırbistan",
+    "url": "/serbia-freight/",
+    "coordinates": [
+      21,
+      44
+    ]
+  },
+  {
+    "code": "cn",
+    "region": "as",
+    "en": "China",
+    "tr": "Çin",
+    "url": "/china-freight/",
+    "coordinates": [
+      111,
+      34
+    ]
+  },
+  {
+    "code": "in",
+    "region": "as",
+    "en": "India",
+    "tr": "Hindistan",
+    "url": "/india-freight/",
+    "coordinates": [
+      78,
+      22
+    ]
+  },
+  {
+    "code": "jp",
+    "region": "as",
+    "en": "Japan",
+    "tr": "Japonya",
+    "url": "/japan-freight/",
+    "coordinates": [
+      138,
+      36
+    ]
+  },
+  {
+    "code": "kr",
+    "region": "as",
+    "en": "South Korea",
+    "tr": "Güney Kore",
+    "url": "/south-korea-freight/",
+    "coordinates": [
+      128,
+      36
+    ]
+  },
+  {
+    "code": "vn",
+    "region": "as",
+    "en": "Vietnam",
+    "tr": "Vietnam",
+    "url": "/vietnam-freight/",
+    "coordinates": [
+      107,
+      16
+    ]
+  },
+  {
+    "code": "bd",
+    "region": "as",
+    "en": "Bangladesh",
+    "tr": "Bangladeş",
+    "url": "/bangladesh-freight/",
+    "coordinates": [
+      90,
+      24
+    ]
+  },
+  {
+    "code": "pk",
+    "region": "as",
+    "en": "Pakistan",
+    "tr": "Pakistan",
+    "url": "/pakistan-freight/",
+    "coordinates": [
+      70,
+      30
+    ]
+  },
+  {
+    "code": "sg",
+    "region": "as",
+    "en": "Singapore",
+    "tr": "Singapur",
+    "url": "/singapore-freight/",
+    "coordinates": [
+      104,
+      1
+    ]
+  },
+  {
+    "code": "tw",
+    "region": "as",
+    "en": "Taiwan",
+    "tr": "Tayvan",
+    "url": "/taiwan-freight/",
+    "coordinates": [
+      121,
+      24
+    ]
+  },
+  {
+    "code": "kz",
+    "region": "as",
+    "en": "Kazakhstan",
+    "tr": "Kazakistan",
+    "url": "/central-asia-to-europe-freight/",
+    "coordinates": [
+      67,
+      48
+    ]
+  },
+  {
+    "code": "uz",
+    "region": "as",
+    "en": "Uzbekistan",
+    "tr": "Özbekistan",
+    "url": "/central-asia-to-europe-freight/",
+    "coordinates": [
+      64,
+      41
+    ]
+  },
+  {
+    "code": "us",
+    "region": "am",
+    "en": "USA",
+    "tr": "ABD",
+    "url": "/usa-freight/",
+    "coordinates": [
+      -95,
+      39
+    ]
+  },
+  {
+    "code": "ca",
+    "region": "am",
+    "en": "Canada",
+    "tr": "Kanada",
+    "url": "/canada-freight/",
+    "coordinates": [
+      -105,
+      58
+    ]
+  },
+  {
+    "code": "br",
+    "region": "am",
+    "en": "Brazil",
+    "tr": "Brezilya",
+    "url": "/brazil-freight/",
+    "coordinates": [
+      -50,
+      -13
+    ]
+  },
+  {
+    "code": "mx",
+    "region": "am",
+    "en": "Mexico",
+    "tr": "Meksika",
+    "url": "/mexico-freight/",
+    "coordinates": [
+      -102,
+      23
+    ]
+  },
+  {
+    "code": "ae",
+    "region": "me",
+    "en": "UAE",
+    "tr": "BAE",
+    "url": "/uae-freight/",
+    "coordinates": [
+      54,
+      24
+    ]
+  },
+  {
+    "code": "sa",
+    "region": "me",
+    "en": "Saudi Arabia",
+    "tr": "Suudi Arabistan",
+    "url": "/saudi-arabia-freight/",
+    "coordinates": [
+      45,
+      24
+    ]
+  },
+  {
+    "code": "qa",
+    "region": "me",
+    "en": "Qatar",
+    "tr": "Katar",
+    "url": "/qatar-freight/",
+    "coordinates": [
+      51,
+      25
+    ]
+  },
+  {
+    "code": "iq",
+    "region": "me",
+    "en": "Iraq",
+    "tr": "Irak",
+    "url": "/iraq-freight/",
+    "coordinates": [
+      44,
+      33
+    ]
+  },
+  {
+    "code": "sy",
+    "region": "me",
+    "en": "Syria",
+    "tr": "Suriye",
+    "url": "/syria-freight/",
+    "coordinates": [
+      37,
+      35
+    ]
+  },
+  {
+    "code": "eg",
+    "region": "af",
+    "en": "Egypt",
+    "tr": "Mısır",
+    "url": "/egypt-freight/",
+    "coordinates": [
+      30,
+      27
+    ]
+  },
+  {
+    "code": "za",
+    "region": "af",
+    "en": "South Africa",
+    "tr": "Güney Afrika",
+    "url": "/south-africa-freight/",
+    "coordinates": [
+      24,
+      -29
+    ]
+  },
+  {
+    "code": "ng",
+    "region": "af",
+    "en": "Nigeria",
+    "tr": "Nijerya",
+    "url": "/nigeria-freight/",
+    "coordinates": [
+      8,
+      9
+    ]
+  }
+]

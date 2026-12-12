@@ -1,0 +1,45 @@
+if(['et','tr'].includes(document.documentElement.lang)){
+  const et=document.documentElement.lang==='et'
+  document.title=et?'Saadetise jälgimine | CANXANSA Logistics':'Gönderi takibi | CANXANSA Lojistik'
+  const lang=document.querySelector('.switch-lang')
+  lang.hreflang='en'
+  lang.href='/track/?lang=en'
+  lang.textContent='EN'
+  const labels = et ? {
+    'Countries':'Riigid','Services':'Teenused','Corridors':'Veosuunad','Process':'Veoprotsess','Contact':'Kontakt',
+    'About':'Meist','Signals':'Uudised','Get a Quote':'Küsi pakkumist','Home':'Avaleht','Track Shipment':'Saadetise jälgimine',
+    'TRACK YOUR':'SAADETISE','SHIPMENT':'JÄLGIMINE','Track':'Jälgi',
+    'Enter your CANXANSA reference number to see the real-time status of your cargo.':'Saadetise oleku vaatamiseks sisesta oma CANXANSA jälgimisnumber.',
+    'Mode':'Veoviis','Cargo':'Kaup','Shipper':'Saatja','Consignee':'Saaja',
+    'Shipment not found.':'Saadetist ei leitud.',
+    'Check your reference number and try again. Use the tracking number provided in your shipping confirmation.':'Kontrolli saadetise kinnituses olevat jälgimisnumbrit ja proovi uuesti.',
+    'Invalid tracking number.':'Vale jälgimisnumber.',
+    'The check digit does not match. Please verify your tracking number and try again.':'Kontrolli jälgimisnumbrit ja proovi uuesti.',
+    'Global freight forwarding. Air, sea & road.':'Rahvusvaheline õhu-, mere- ja maanteetransport.',
+    'Air Freight':'Õhuvedu','Sea Freight':'Merevedu','Road Freight':'Maanteeveod','Warehousing':'Laoteenused',
+    'How It Works':'Kuidas see toimib','Company':'Ettevõte','FAQ':'Korduma kippuvad küsimused','Terms & Conditions':'Tingimused','Privacy Policy':'Privaatsuspoliitika','Cookie Settings':'Küpsiste seaded'
+  } : {
+    'Countries':'Ülkeler','Services':'Hizmetler','Corridors':'Rotalar','Process':'Taşıma süreci','Contact':'İletişim',
+    'About':'Hakkımızda','Signals':'Sektör haberleri','Get a Quote':'Teklif al','Home':'Ana sayfa','Track Shipment':'Gönderi takibi',
+    'TRACK YOUR':'GÖNDERİ','SHIPMENT':'TAKİBİ','Track':'Sorgula',
+    'Enter your CANXANSA reference number to see the real-time status of your cargo.':'Gönderinizin son durumunu öğrenmek için Canxansa takip numaranızı girin.',
+    'Mode':'Taşıma türü','Cargo':'Yük','Shipper':'Gönderen','Consignee':'Alıcı',
+    'Shipment not found.':'Gönderi bulunamadı.',
+    'Check your reference number and try again. Use the tracking number provided in your shipping confirmation.':'Gönderi onayınızdaki takip numarasını kontrol edip tekrar deneyin.',
+    'Invalid tracking number.':'Takip numarası geçersiz.',
+    'The check digit does not match. Please verify your tracking number and try again.':'Lütfen takip numaranızı kontrol edip tekrar deneyin.',
+    'Global freight forwarding. Air, sea & road.':'Uluslararası hava, deniz ve kara yolu taşımacılığı.',
+    'Air Freight':'Hava yolu','Sea Freight':'Deniz yolu','Road Freight':'Kara yolu','Warehousing':'Depolama',
+    'How It Works':'Taşıma süreci','Company':'Şirket','FAQ':'Sık sorulan sorular','Terms & Conditions':'Koşullar','Privacy Policy':'Gizlilik politikası','Cookie Settings':'Çerez tercihleri'
+  }
+  const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT)
+  while(walker.nextNode()){
+    const node=walker.currentNode, key=node.textContent.trim()
+    if(Object.hasOwn(labels,key))node.textContent=node.textContent.replace(key,labels[key])
+  }
+  const input=document.getElementById('track-input')
+  input.placeholder=et?'Sisesta jälgimisnumber':'Takip numaranızı girin'
+  input.setAttribute('aria-label',et?'Jälgimisnumber':'Takip numarası')
+  for(const a of document.links)if(a.origin===location.origin && a.pathname==='/')a.pathname=et?'/et/':'/tr/'
+  if(et)for(const link of document.querySelectorAll('a[href=\"/about/\"]'))link.pathname='/et/about/'
+}

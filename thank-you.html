@@ -159,8 +159,9 @@
   .footer-note a { color: var(--orange); text-decoration: none; }
 
   /* Lang */
-  .en-content, .tr-content, .feedback-content { display: none; }
+  .en-content, .tr-content, .et-content, .feedback-content { display: none; }
   body.lang-en .en-content { display: block; }
+  body.lang-et .et-content { display:block }
   body.lang-tr .tr-content { display: block; }
   /* Feedback variant overrides quote content */
   body.type-feedback .en-content, body.type-feedback .tr-content { display: none !important; }
@@ -219,6 +220,12 @@
     <p class="footer-note">Questions? <a href="mailto:info@canxansa.com">info@canxansa.com</a></p>
   </div>
 
+  <div class="et-content">
+    <h1>PÄRING<br><span>SAADUD.</span></h1>
+    <p class="subtitle">Aitäh! Saime sinu hinnapäringu kätte. Vastame ühe tunni jooksul.</p>
+    <a class="btn" href="/et/">Tagasi avalehele</a>
+    <p class="footer-note">Küsimused? <a href="mailto:info@canxansa.com">info@canxansa.com</a></p>
+  </div>
   <!-- TR -->
   <div class="tr-content">
     <h1>TALEBİNİZ<br><span>ALINDI.</span></h1>
@@ -237,14 +244,16 @@
         <div class="step-text"><strong>Yük Hareket Eder</strong>Onaylarsın, taşırız</div>
       </div>
     </div>
-    <a href="/" class="btn">Ana Sayfaya Dön</a>
+    <a href="/tr/" class="btn">Ana Sayfaya Dön</a>
     <p class="footer-note">Sorularınız için <a href="mailto:info@canxansa.com">info@canxansa.com</a></p>
   </div>
 </div>
 
 <script>
   const params = new URLSearchParams(window.location.search);
-  const lang = params.get('lang') === 'tr' ? 'tr' : 'en';
+  const lang = ['et','tr'].includes(params.get('lang')) ? params.get('lang') : 'en';
+  document.documentElement.lang=lang;
+  if(lang==='et')document.title='CANXANSA — Päring saadud';
   document.body.classList.add('lang-' + lang);
   if (params.get('type') === 'feedback') {
     document.body.classList.add('type-feedback');

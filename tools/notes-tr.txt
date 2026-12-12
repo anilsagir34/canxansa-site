@@ -1,0 +1,51 @@
+de|Hamburg ve Bremerhaven deniz yükleri, Frankfurt hava kargo, Duisburg ise demir yolu için öne çıkar. Türkiye hattında palet ölçülerini ve istif durumunu paylaşarak parsiyel ve komple araç seçeneklerini karşılaştırabilirsiniz.
+fr|Paris Charles de Gaulle çıkışlı hava kargoyu, Le Havre ve Marsilya üzerinden deniz taşımacılığını planlıyoruz. Düzenli Türkiye sevkiyatlarında haftalık palet sayısını ve alım günlerini belirtin.
+nl|Rotterdam limanından konteyner veya Schiphol’den hava kargo planlarken yükün terminalden mi, tedarikçi adresinden mi alınacağını belirtin. İç taşıma maliyeti buna göre değişir.
+it|Cenova, La Spezia ve Trieste çıkışlı deniz yüklerini kara yolu seçenekleriyle karşılaştırın. Makine taşımalarında sandık ölçülerinin yanında yükleme için vinç gerekip gerekmediğini bildirin.
+es|Barselona, Valensiya ve Algeciras çıkışlı yükler için fabrikanın posta kodunu paylaşın. Limana kadar olan mesafe, Türkiye hattında kara ve deniz yolu arasındaki seçimi etkiler.
+pl|Varşova çevresindeki yükler için kara yolu ile Gdańsk ve Gdynia üzerinden deniz taşımacılığını karşılaştırabilirsiniz. Parsiyel araç planında her paletin yüksekliği önemlidir.
+be|Anvers çıkışlı konteynerler ile Brüksel ve Liège çıkışlı hava kargo için alım adresini ve varış tarihini belirtin. Teslimin terminalde mi, kapıda mı yapılacağını birlikte netleştirelim.
+gb|Londra Heathrow, Felixstowe ve Southampton üzerinden taşıma seçeneklerini planlıyoruz. Birleşik Krallık ile Türkiye arasındaki yüklerde ihracat ve ithalat işlemlerinden kimin sorumlu olduğunu belirtin.
+tr|İstanbul, İzmir ve Mersin çıkışlı ticari yükler için Avrupa ve Orta Doğu rotalarını karşılaştırın. Farklı tedarikçilerden gelen yükler Türkiye’de birleştirilerek tek sevkiyat halinde planlanabilir.
+ee|Tallinn Havalimanı, Muuga ve Paldiski üzerinden Türkiye bağlantılarını planlıyoruz. Estonya ihracat işlemlerini teklife ekleyebilir ve Türkiye’deki gümrük müşavirinizle teslim sürecini koordine edebiliriz.
+at|Viyana ve Linz çıkışlı yüklerde kara yolu ile Adriyatik limanları üzerinden deniz taşımacılığını karşılaştırın. Deniz yolu seçeneğinde liman öncesi taşımanın fiyata dahil olup olmadığını kontrol edin.
+se|Göteborg, Stockholm ve Malmö’den çıkacak yüklerde kara yolu ve feribot bağlantılarını birlikte planlayın. Teslim tarihi sabitse feribot bekleme süresini de hesaba katmak gerekir.
+dk|Aarhus limanı, Kopenhag ve Padborg çıkışlı gönderiler için yükleme noktasını belirtin. Ada ve ana kara arasındaki bağlantılar araç rotasını ve alım saatini etkileyebilir.
+no|Oslo, Bergen ve Stavanger çıkışlı yüklerde liman veya feribot bağlantısını alım adresine göre seçiyoruz. Türkiye sevkiyatında ihracat evrakının hazır olacağı tarihi paylaşın.
+fi|Helsinki, Helsinki-Vantaa ve HaminaKotka bağlantılı yüklerde feribotlu kara yolu ile hava kargoyu karşılaştırın. Acil gönderiler için havalimanına kabul saatini ayrıca kontrol etmek gerekir.
+ch|Zürih, Basel ve Cenevre çıkışlı yüklerde sınır işlemleri ile araç programını birlikte planlayın. Cenova üzerinden deniz yolu seçeneği için limana kadar olan taşıma ayrıca hesaplanır.
+cz|Prag, Ostrava ve Brno çıkışlı yüklerde Türkiye’ye kara yolu ile Koper veya Hamburg aktarmalı deniz taşımacılığını karşılaştırın. Fabrikanın çalışma saatleri araç planını etkiler.
+sk|Bratislava, Košice ve Žilina çıkışlı ticari yüklerde fabrika teslim saatini ve palet sayısını paylaşın. Koper üzerinden konteyner taşımacılığında liman bağlantısını da planlıyoruz.
+hu|Budapeşte, Záhony ve Győr çıkışlı yükler için kara yolu ile Koper bağlantılı konteyner seçeneklerini karşılaştırın. Birden fazla tesisten yükleme yapılacaksa her adresin hazır olma tarihini belirtin.
+ro|Köstence üzerinden kısa mesafeli deniz yolu ile Bükreş çıkışlı kara yolu farklı teslim programlarına uygundur. Kapı teslimi teklif için varış deposunun posta kodunu iletin.
+bg|Sofya ve Filibe çıkışlı yüklerde Kapıkule üzerinden kara yolu, kıyı bölgelerinde Burgaz bağlantılı deniz yolu değerlendirilebilir. Sınır işlemleri için evrakın hazır olacağı tarihi belirtin.
+gr|Atina, Pire ve Selanik çıkışlı yüklerde İpsala üzerinden kara yolu ile deniz bağlantılarını karşılaştırın. Ada çıkışlı yükler için ilk feribot bağlantısını da hesaba katın.
+pt|Lizbon, Leixões ve Sines limanları üzerinden konteyner taşımacılığı ile Türkiye’ye kara yolu seçeneklerini planlıyoruz. En uygun çıkış için tedarikçi adresini ve yük hacmini paylaşın.
+ie|Dublin, Cork veya Rosslare çıkışlı yüklerde feribot ve kara yolu bağlantıları birlikte planlanır. Teslim tarihini belirlerken limana kabul ve aktarma saatlerini de dikkate alın.
+hr|Zagreb ve çevresinden kara yolu, Rijeka ve Ploče üzerinden deniz yolu seçeneklerini karşılaştırabilirsiniz. Transit ülkeler ve sınır geçişleri yük bilgilerine göre netleşir.
+si|Koper limanı ile Ljubljana ve Maribor arasındaki iç taşımayı Türkiye sevkiyatına bağlayabiliriz. Konteyner yüklerinde boş ekipmanın nerede teslim alınacağını belirtin.
+lt|Klaipėda limanı, Vilnius ve Kaunas çıkışlı yüklerde Baltık deniz bağlantıları ile kara yolunu karşılaştırın. Parsiyel yüklerde istiflenebilirlik araçta gereken alanı değiştirir.
+lv|Riga, Ventspils ve Liepāja üzerinden deniz yolu veya Baltık kara yolu bağlantıları planlanabilir. Yükleme şehri ile Türkiye’deki teslim noktasını birlikte paylaşın.
+rs|Belgrad, Novi Sad ve Niş çıkışlı gönderilerde Bulgaristan üzerinden Türkiye kara yolu bağlantısını planlıyoruz. Gümrük işlemlerinin yapılacağı noktayı yükleme öncesinde netleştirin.
+cn|Şanghay, Ningbo ve Guangzhou çıkışlı yüklerde deniz, hava ve Orta Koridor üzerinden demir yolu seçeneklerini karşılaştırabilirsiniz. Tedarikçinin teslim şekli, Çin’deki iç taşıma kapsamını belirler.
+in|Mumbai ve Chennai limanlarından tam veya parsiyel konteyner, Delhi’den hava kargo seçeneklerini değerlendirin. Parsiyel yüklerde toplam hacmi ve varış terminalindeki işlem masraflarını birlikte kontrol edin.
+jp|Tokyo, Yokohama ve Nagoya çıkışlı yüklerde deniz taşımacılığı ile acil hava kargoyu karşılaştırın. Yedek parçalarda ambalaj dahil ölçüleri ve son teslim tarihini belirtin.
+kr|Busan ve Gwangyang limanları deniz taşımacılığı, Incheon ise hava kargo için önemli çıkış noktalarıdır. Fabrikadan alım dahil bir teklif için yükleme adresini paylaşın.
+vn|Ho Chi Minh, Cai Mep ve Hai Phong çıkışlı yüklerde fabrikanın bölgesi liman seçimini etkiler. Birkaç tedarikçiden alım için her partinin koli sayısı ve hacmi gerekir.
+bd|Chittagong ve Mongla limanları ile Dakka hava kargo bağlantısını teslim takviminize göre karşılaştırın. Tekstil sevkiyatında koli ölçüleri ve hazır olma tarihi planlamayı kolaylaştırır.
+pk|Karaçi ve Port Qasim limanları üzerinden deniz yolu ile Lahor çıkışlı hava kargo seçeneklerini değerlendirin. Demir yolu için sefer bulunabilirliğini teklif aşamasında teyit edin.
+sg|Singapur, Pasir Panjang ve Tuas terminallerinde yerel teslim ile aktarma yükünün işlemleri farklıdır. Yükün hangi terminalde olduğunu ve teslim şeklini belirtin.
+tw|Kaohsiung, Keelung ve Taichung limanlarından deniz taşımacılığını hava kargo ile karşılaştırın. Elektronik eşya gönderilerinde pil bulunuyorsa bunu teklif öncesinde bildirin.
+kz|Kazakistan ve Özbekistan çıkışlı Avrupa yükleri için Hazar geçişi, demir yolu ve Türkiye üzerinden kara yolu bağlantılarını birlikte değerlendiriyoruz. Aktarma ve feribot programları sevkiyat tarihinde doğrulanır.
+us|New York ve New Jersey, Los Angeles ve Savannah bağlantılı sevkiyatlarda çıkış kıyısı ve depoya olan mesafe önemlidir. Alım için posta kodunu ve yükleme rampası bilgisini paylaşın.
+ca|Vancouver ve Montreal limanları ile Toronto hava kargo bağlantısını karşılaştırın. Kanada içindeki uzun mesafeler nedeniyle depodan alım ve terminal teslimi ayrı değerlendirilir.
+br|Santos ve Paranaguá üzerinden deniz, São Paulo üzerinden hava kargo planlanabilir. Türkiye teslimi için aktarma limanını ve iç taşıma dahil toplam süreyi teyit edin.
+mx|Manzanillo ve Veracruz farklı kıyılarda yer alır. Meksika çıkışlı yüklerde fabrika adresini ve varış ülkesini paylaşarak kara bağlantısı ile deniz rotasını birlikte karşılaştırın.
+ae|Dubai, Jebel Ali ve Abu Dabi üzerinden Türkiye sevkiyatlarını planlıyoruz. Yükün serbest bölgede mi yoksa ana kara gümrük sahasında mı bulunduğunu bildirmeniz gerekir.
+sa|Cidde ve Dammam limanları ile Riyad hava kargo bağlantılarını teslim noktasına göre değerlendirin. Depodan alım ve limana teslim seçeneklerini ayrı fiyatlandırabilirsiniz.
+qa|Hamad Limanı, Ras Laffan ve Mesaieed çıkışlı yüklerde tesis giriş koşullarını ve yükleme saatlerini paylaşın. Körfez içi kara yolu bağlantısı için sınır geçişi ayrıca teyit edilir.
+iq|Türkiye ile Irak arasında Bağdat ve Erbil teslimleri için Habur bağlantılı kara yolu, hava ve deniz seçeneklerini değerlendiriyoruz. Geçiş durumu ve teslim noktası yükleme öncesinde teyit edilir.
+sy|Halep, Şam ve Lazkiye için kara ve hava yolu seçeneklerini yükün niteliğine ve güncel geçiş koşullarına göre kontrol ediyoruz. Taşıma uygunluğu, gerekli izinler ve sınır durumu teklif öncesinde doğrulanır.
+eg|Türkiye ile Mısır arasında İskenderiye ve Port Said üzerinden tam veya parsiyel konteyner, Kahire için hava kargo seçeneklerini planlıyoruz. Teslim adresini ve ithalat belgelerinin durumunu belirtin.
+za|Durban ve Cape Town limanları ile Johannesburg hava kargo bağlantısını karşılaştırın. İç bölgelere teslimlerde limandan depoya kara yolu mesafesini planlamaya dahil edin.
+ng|Lagos çevresindeki Apapa, Tin Can Island ve Lekki terminallerinde yükün bulunduğu noktayı belirtin. Liman masrafları ile son teslimatın teklif kapsamını ayrıca kontrol edin.

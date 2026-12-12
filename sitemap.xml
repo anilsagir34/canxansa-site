@@ -3,7 +3,7 @@
 
   <url>
     <loc>https://canxansa.com/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -174,20 +174,6 @@
     <lastmod>2026-09-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://canxansa.com/track/</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://canxansa.com/feedback/</loc>
-    <lastmod>2026-08-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
   </url>
 
   <url>
@@ -488,4 +474,62 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://canxansa.com/tr/</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url><loc>https://canxansa.com/tr/germany-freight/</loc></url>
+  <url><loc>https://canxansa.com/tr/france-freight/</loc></url>
+  <url><loc>https://canxansa.com/tr/netherlands-freight/</loc></url>
+  <url><loc>https://canxansa.com/tr/italy-freight/</loc></url>
+  <url><loc>https://canxansa.com/tr/spain-freight/</loc></url>
+  <url><loc>https://canxansa.com/tr/poland-freight/</loc></url>
+  <url><loc>https://canxansa.com/tr/belgium-freight/</loc></url>
+  <url><loc>https://canxansa.com/tr/uk-freight/</loc></url>
+  <url><loc>https://canxansa.com/tr/turkey-freight/</loc></url>
+  <url><loc>https://canxansa.com/tr/estonia-freight/</loc></url>
+  <url><loc>https://canxansa.com/tr/austria-freight/</loc></url>
+  <url><loc>https://canxansa.com/tr/sweden-freight/</loc></url>
+  <url><loc>https://canxansa.com/tr/denmark-freight/</loc></url>
+  <url><loc>https://canxansa.com/tr/norway-freight/</loc></url>
+  <url><loc>https://canxansa.com/tr/finland-freight/</loc></url>
+  <url><loc>https://canxansa.com/tr/switzerland-freight/</loc></url>
+  <url><loc>https://canxansa.com/tr/czech-republic-freight/</loc></url>
+  <url><loc>https://canxansa.com/tr/slovakia-freight/</loc></url>
+  <url><loc>https://canxansa.com/tr/hungary-freight/</loc></url>
+  <url><loc>https://canxansa.com/tr/romania-freight/</loc></url>
+  <url><loc>https://canxansa.com/tr/bulgaria-freight/</loc></url>
+  <url><loc>https://canxansa.com/tr/greece-freight/</loc></url>
+  <url><loc>https://canxansa.com/tr/portugal-freight/</loc></url>
+  <url><loc>https://canxansa.com/tr/ireland-freight/</loc></url>
+  <url><loc>https://canxansa.com/tr/croatia-freight/</loc></url>
+  <url><loc>https://canxansa.com/tr/slovenia-freight/</loc></url>
+  <url><loc>https://canxansa.com/tr/lithuania-freight/</loc></url>
+  <url><loc>https://canxansa.com/tr/latvia-freight/</loc></url>
+  <url><loc>https://canxansa.com/tr/serbia-freight/</loc></url>
+  <url><loc>https://canxansa.com/tr/china-freight/</loc></url>
+  <url><loc>https://canxansa.com/tr/india-freight/</loc></url>
+  <url><loc>https://canxansa.com/tr/japan-freight/</loc></url>
+  <url><loc>https://canxansa.com/tr/south-korea-freight/</loc></url>
+  <url><loc>https://canxansa.com/tr/vietnam-freight/</loc></url>
+  <url><loc>https://canxansa.com/tr/bangladesh-freight/</loc></url>
+  <url><loc>https://canxansa.com/tr/pakistan-freight/</loc></url>
+  <url><loc>https://canxansa.com/tr/singapore-freight/</loc></url>
+  <url><loc>https://canxansa.com/tr/taiwan-freight/</loc></url>
+  <url><loc>https://canxansa.com/tr/central-asia-to-europe-freight/</loc></url>
+  <url><loc>https://canxansa.com/tr/usa-freight/</loc></url>
+  <url><loc>https://canxansa.com/tr/canada-freight/</loc></url>
+  <url><loc>https://canxansa.com/tr/brazil-freight/</loc></url>
+  <url><loc>https://canxansa.com/tr/mexico-freight/</loc></url>
+  <url><loc>https://canxansa.com/tr/uae-freight/</loc></url>
+  <url><loc>https://canxansa.com/tr/saudi-arabia-freight/</loc></url>
+  <url><loc>https://canxansa.com/tr/qatar-freight/</loc></url>
+  <url><loc>https://canxansa.com/tr/iraq-freight/</loc></url>
+  <url><loc>https://canxansa.com/tr/syria-freight/</loc></url>
+  <url><loc>https://canxansa.com/tr/egypt-freight/</loc></url>
+  <url><loc>https://canxansa.com/tr/south-africa-freight/</loc></url>
+  <url><loc>https://canxansa.com/tr/nigeria-freight/</loc></url>
+  <url><loc>https://canxansa.com/et/</loc></url>
+  <url><loc>https://canxansa.com/et/about/</loc></url>
+  <url><loc>https://canxansa.com/et/estonia-turkey-freight/</loc></url>
 </urlset>
