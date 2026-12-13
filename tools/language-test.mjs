@@ -6,10 +6,10 @@ function destination(zone,country,saved='',path='/',language='en-US') {
   const location=new URL(path,'https://canxansa.com')
   location.replace=u=>location.href=u.href
   const document={
-    documentElement:{lang:path.startsWith('/tr/')?'tr':path.startsWith('/et/')?'et':'en'},
+    documentElement:{lang:path.match(/^\/([a-z]{2})\//)?.[1]||'en'},
     currentScript:{dataset:{country}},
     addEventListener(){},
-    querySelector(s){return {href:'https://canxansa.com'+(s.includes('"tr"')?'/tr/':s.includes('"et"')?'/et/':'/')}}
+    querySelector(s){const lang=s.match(/hreflang="([a-z]+)"/)[1];return {href:'https://canxansa.com/'+(lang==='en'?'':lang+'/')}}
   }
   vm.runInNewContext(script,{URL,location,document,history:{replaceState(a,b,u){location.href=u.href}},
     localStorage:{getItem:()=>saved,setItem(){}},Intl:{DateTimeFormat:()=>({resolvedOptions:()=>({timeZone:zone})})},navigator:{language}})
@@ -25,8 +25,16 @@ assert.equal(destination('Europe/Istanbul','TR','tr','/?lang=en'),'/')
 assert.equal(destination('Europe/London','GB','en','/tr/'),'/tr/')
 assert.equal(destination('Europe/London','TR','','/?utm_source=example#coverage'),'/tr/?utm_source=example#coverage')
 assert.equal(destination('Europe/Tallinn','EE','','/','et-EE'),'/et/')
-assert.equal(destination('Europe/Tallinn','EE','','/','de-DE'),'/')
+assert.equal(destination('Europe/Tallinn','EE','','/','de-DE'),'/de/')
 assert.equal(destination('Europe/Istanbul','TR','et'),'/et/')
 assert.equal(destination('Europe/Paris','FR','en','/et/'),'/et/')
 assert.equal(destination('Europe/Istanbul','TR','','/?lang=et'),'/et/')
-console.log('14 language selection checks passed')
+for(const lang of ['de','fr','ru','ar','pl','it','es']){
+  assert.equal(destination('Europe/Berlin','DE','','/?utm_campaign=test#coverage',lang+'-DE'),'/'+lang+'/?utm_campaign=test#coverage')
+  assert.equal(destination('Europe/Berlin','DE','en','/',lang),'/')
+  assert.equal(destination('Europe/Istanbul','TR','','/',lang),'/tr/')
+  assert.equal(destination('Europe/Istanbul','TR','','/'+lang+'/'),'/'+lang+'/')
+  assert.equal(destination('Europe/London','GB','en','/?lang='+lang),'/'+lang+'/')
+}
+assert.equal(destination('Europe/Berlin','DE','','/','ja-JP'),'/')
+console.log('50 language selection checks passed')

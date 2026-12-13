@@ -24,6 +24,8 @@ assert allowed==set(urls), allowed.symmetric_difference(urls)
 for url in allowed:
     assert pages[url].values('link','href',rel='canonical')==[url],url
 langs={'en':SITE+'/', 'tr':SITE+'/tr/', 'x-default':SITE+'/'}
+localized=['et','de','fr','ru','ar','pl','it','es']
+langs.update({code:SITE+'/'+code+'/' for code in localized})
 for url in set(langs.values()):
     page=pages[url]
     for lang,target in langs.items():
@@ -34,7 +36,13 @@ for url in set(langs.values()):
     ids={a['id'] for _,a in page.elements if 'id' in a}
     assert {'services','contact','coverage','how','corridors','quote-form'}<=ids
     links={urljoin(url,x).split('#')[0] for x in page.values('a','href')}
-    required = {u for u in allowed if not u.startswith((SITE+'/tr/',SITE+'/et/'))}
+    assert len(page.values('a','data-code'))==52,url
+    for code,dest in langs.items():
+        if code!='x-default':
+            assert dest in [urljoin(url,a) for a in page.values('a','href',hreflang=code)], (url,code)
+    prefixes=tuple(SITE+'/'+code+'/' for code in ['tr']+localized)
+    required = {u for u in allowed if not u.startswith(prefixes)}
+    if url not in (SITE+'/',SITE+'/tr/'): continue
     if url == SITE+'/tr/':
         required = {SITE+'/tr/'+u[len(SITE)+1:] if SITE+'/tr/'+u[len(SITE)+1:] in allowed else u for u in required}
     assert not (required-links), (url,required-links)
@@ -58,7 +66,12 @@ for path in ['/','/about/','/estonia-turkey-freight/']:
         for lang,target in [('et',SITE+'/et'+path),('en',SITE+path),('x-default',SITE+path)]:
             assert pages[u].values('link','href',rel='alternate',hreflang=lang)==[target],u
 
-for page in Path('.').rglob('*.html'):
+for code in ['en','tr','de']:
+    suffix=('/' if code=='en' else '/'+code+'/')+'germany-freight/'
+    for language in ['en','tr','de']:
+        target=('/' if language=='en' else '/'+language+'/')+'germany-freight/'
+        assert pages[SITE+suffix].values('link','href',rel='alternate',hreflang=language)==[SITE+target]
+for page in ROOT.rglob('*.html'):
     source=page.read_text()
     if '/home/language.js' in source:
         assert source.rfind('rel="alternate"') < source.index('/home/language.js'), page

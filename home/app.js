@@ -50,7 +50,8 @@ const estonian = {
  'Get a quote':'Küsi pakkumist', 'Sending…':'Saadan…','Send request':'Saada päring','No matches':'Vasteid ei leitud',
  'Delivery unconfirmed. Try again or email info@canxansa.com.':'Saatmine ei õnnestunud. Proovi uuesti või kirjuta aadressile info@canxansa.com.'
 }
-const t = (en,turkish) => tr ? turkish : (et && estonian[en]) || en
+const ui = window.cxUI?.[document.documentElement.lang]
+const t = (en,turkish) => tr ? turkish : (et && estonian[en]) || ui?.[en] || en
 const serviceET = [
  'Vali täis- või osakonteiner. Sobiva väljumise leidmiseks saada meile lähte- ja sihtsadam, kauba maht ning valmimise kuupäev.',
  'Korraldame täis- ja osakoormate vedu. Märgi päringusse aluste arv, mõõtmed ja soovitud laadimiskuupäev.',
@@ -82,7 +83,7 @@ all('[data-quote]').forEach(btn => btn.onclick = () => {
 })
 all('[data-service]').forEach(btn => btn.onclick = () => {
   const i = Number(btn.dataset.service)
-  detail.innerHTML = '<img alt="" src="'+photos[i].getAttribute('src')+'"><p>'+(et ? serviceET[i] : t(...services[i]))+'</p><button class="btn">'+quoteLabel()+icon('arrow')+'</button>'
+  detail.innerHTML = '<img alt="" src="'+photos[i].getAttribute('src')+'"><p>'+(ui ? ui.descriptions[i] : et ? serviceET[i] : t(...services[i]))+'</p><button class="btn">'+quoteLabel()+icon('arrow')+'</button>'
   detail.querySelector('button').onclick = () => quote(i)
   show(tabs[i].textContent)
 })
@@ -99,12 +100,12 @@ form.onsubmit = async event => {
     if(!res.ok) throw Error()
     window.gtag('event','generate_lead',{event_category:'form',event_label:'quote_form'})
     form.reset()
-    location.assign('/thank-you.html?lang='+(tr?'tr':et?'et':'en'))
+    location.assign('/thank-you.html?lang='+document.documentElement.lang)
     detail.innerHTML = '<p>'+t('Our team will contact you by email.','Ekibimiz e-posta ile sizinle iletişime geçecek.')+'</p>'
     show(t('Request sent','Talebiniz gönderildi'))
   } catch {
     error.hidden = false
-    error.textContent = t('Delivery unconfirmed. Try again or email info@canxansa.com.','Gönderim doğrulanamadı. Tekrar deneyin veya info@canxansa.com adresine yazın.')
+    error.textContent = ui?.error || t('Delivery unconfirmed. Try again or email info@canxansa.com.','Gönderim doğrulanamadı. Tekrar deneyin veya info@canxansa.com adresine yazın.')
   } finally {
     submit.disabled = false
     submit.querySelector('span').textContent = t('Send request','Talebi gönder')

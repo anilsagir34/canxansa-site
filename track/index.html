@@ -204,6 +204,7 @@
 }
 </script>
 <link rel="stylesheet" href="/light-theme.css?v=20260918">
+<script src="/home/ui.js"></script>
 <script src="/home/language.js"></script>
 </head>
 <body class="track-page">
@@ -376,7 +377,7 @@
     errorInvalid.classList.remove('visible');
 
     if(!raw){
-      inputError.textContent=document.documentElement.lang==='tr'?'Lütfen takip numaranızı girin.':document.documentElement.lang==='et'?'Palun sisesta jälgimisnumber.':'Please enter your tracking number.';
+      inputError.textContent=window.cxUI?.[document.documentElement.lang]?.enter || (document.documentElement.lang==='tr'?'Lütfen takip numaranızı girin.':document.documentElement.lang==='et'?'Palun sisesta jälgimisnumber.':'Please enter your tracking number.');
       input.setAttribute('aria-invalid','true');
       input.focus();
       return;
@@ -432,6 +433,7 @@
   function formatDate(d){
     var parts=d.split('-');
     var dt=new Date(parts[0],parts[1]-1,parts[2]);
+    if(window.cxUI?.[document.documentElement.lang])return dt.toLocaleDateString(document.documentElement.lang,{day:'numeric',month:'short',year:'numeric'});
     if(document.documentElement.lang==='et')return dt.toLocaleDateString('et-EE',{day:'numeric',month:'short',year:'numeric'});
     if(document.documentElement.lang==='tr')return dt.toLocaleDateString('tr-TR',{day:'numeric',month:'short',year:'numeric'});
     var months=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];

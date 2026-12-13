@@ -2,7 +2,8 @@
 (() => {
   const url = new URL(location.href)
   const explicit = url.searchParams.get('lang')
-  const choice = ['en','tr','et'].includes(explicit) ? explicit : null
+  const languages = ['en','tr','et','de','fr','ru','ar','pl','it','es']
+  const choice = languages.includes(explicit) ? explicit : null
   let saved
   function remember(lang) {
     try { localStorage.setItem('cx-language',lang) } catch {}
@@ -16,7 +17,7 @@
   document.addEventListener('click', e => {
     const a = e.target.closest('a[hreflang]')
     if(!a || e.defaultPrevented || e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return
-    if(!['tr','en','et'].includes(a.hreflang))return
+    if(!languages.includes(a.hreflang))return
     remember(a.hreflang)
     const dest = new URL(a.href)
     if (location.pathname!=="/track/") dest.search = location.search
@@ -32,13 +33,16 @@
     try {zone = Intl.DateTimeFormat().resolvedOptions().timeZone} catch {}
     local = zone ? ['Europe/Istanbul','Asia/Istanbul','Turkey'].includes(zone) : /^tr\b/i.test(navigator.language)
   }
-  const lang = choice || saved || (local ? 'tr' : /^et\b/i.test(navigator.language) ? 'et' : 'en')
+  const browser = (navigator.language || 'en').toLowerCase().split('-')[0]
+  const preferred = languages.includes(browser) && browser !== 'tr' ? browser : 'en'
+  const lang = choice || (languages.includes(saved) && saved) || (local ? 'tr' : preferred)
   if (location.pathname==='/track/') {
     document.documentElement.lang=lang
+    document.documentElement.dir=lang==='ar'?'rtl':'ltr'
     return
   }
   const current = document.documentElement.lang
-  // Explicit /tr/ and /et/ deep links remain accessible even outside Türkiye.
+  // Direct localized links take priority over saved preferences.
   if(current===lang || (current!=='en' && !choice)) return
   const alternate = document.querySelector('link[rel="alternate"][hreflang="'+lang+'"]')
   if(alternate){

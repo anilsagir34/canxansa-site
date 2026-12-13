@@ -1,11 +1,23 @@
-if(['et','tr'].includes(document.documentElement.lang)){
+{
+ const locale=document.documentElement.lang
+ const ui=window.cxUI?.[locale]
+ if(ui || ['et','tr'].includes(locale)){
   const et=document.documentElement.lang==='et'
-  document.title=et?'Saadetise jälgimine | CANXANSA Logistics':'Gönderi takibi | CANXANSA Lojistik'
+  document.title=ui?ui['Track shipment']+' | CANXANSA':et?'Saadetise jälgimine | CANXANSA Logistics':'Gönderi takibi | CANXANSA Lojistik'
   const lang=document.querySelector('.switch-lang')
   lang.hreflang='en'
   lang.href='/track/?lang=en'
   lang.textContent='EN'
-  const labels = et ? {
+  const labels = ui ? {
+    ...ui, Corridors:ui['Trade lanes'], Process:ui['How it works'], About:ui['About us'], Signals:ui.Insights,
+    'Get a Quote':ui['Get a quote'], 'Track Shipment':ui['Track shipment'],
+    'Enter your CANXANSA reference number to see the real-time status of your cargo.':ui.enter,
+    'Check your reference number and try again. Use the tracking number provided in your shipping confirmation.':ui.retry,
+    'The check digit does not match. Please verify your tracking number and try again.':ui.retry,
+    'Global freight forwarding. Air, sea & road.':ui['Global freight forwarding'],
+    'Air Freight':ui['Air freight'],'Sea Freight':ui['Sea freight'],'Road Freight':ui['Road freight'],
+    'How It Works':ui['How it works'],'Terms & Conditions':ui.Terms,'Privacy Policy':ui['Privacy policy'],'Cookie Settings':ui['Cookie preferences']
+  } : et ? {
     'Countries':'Riigid','Services':'Teenused','Corridors':'Veosuunad','Process':'Veoprotsess','Contact':'Kontakt',
     'About':'Meist','Signals':'Uudised','Get a Quote':'Küsi pakkumist','Home':'Avaleht','Track Shipment':'Saadetise jälgimine',
     'TRACK YOUR':'SAADETISE','SHIPMENT':'JÄLGIMINE','Track':'Jälgi',
@@ -38,8 +50,9 @@ if(['et','tr'].includes(document.documentElement.lang)){
     if(Object.hasOwn(labels,key))node.textContent=node.textContent.replace(key,labels[key])
   }
   const input=document.getElementById('track-input')
-  input.placeholder=et?'Sisesta jälgimisnumber':'Takip numaranızı girin'
-  input.setAttribute('aria-label',et?'Jälgimisnumber':'Takip numarası')
-  for(const a of document.links)if(a.origin===location.origin && a.pathname==='/')a.pathname=et?'/et/':'/tr/'
+  input.placeholder=ui?ui.number:et?'Sisesta jälgimisnumber':'Takip numaranızı girin'
+  input.setAttribute('aria-label',ui?ui.number:et?'Jälgimisnumber':'Takip numarası')
+  for(const a of document.links)if(a.origin===location.origin && a.pathname==='/')a.pathname='/'+locale+'/'
   if(et)for(const link of document.querySelectorAll('a[href=\"/about/\"]'))link.pathname='/et/about/'
+}
 }

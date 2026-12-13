@@ -249,12 +249,26 @@
   </div>
 </div>
 
+<script src="/home/ui.js"></script>
 <script>
   const params = new URLSearchParams(window.location.search);
-  const lang = ['et','tr'].includes(params.get('lang')) ? params.get('lang') : 'en';
+  const code = params.get('lang')
+  const ui = Object.hasOwn(window.cxUI || {},code) && params.get('type')!=='feedback' ? window.cxUI[code] : null
+  const lang = ui ? code : ['et','tr'].includes(params.get('lang')) ? params.get('lang') : 'en';
   document.documentElement.lang=lang;
   if(lang==='et')document.title='CANXANSA — Päring saadud';
-  document.body.classList.add('lang-' + lang);
+  document.body.classList.add('lang-' + (ui?'et':lang));
+  if(ui) {
+    document.documentElement.dir=code==='ar'?'rtl':'ltr'
+    document.title='CANXANSA — '+ui.thanks
+    const panel=document.querySelector('.et-content')
+    panel.querySelector('h1').textContent=ui.thanks
+    panel.querySelector('h1').style.cssText='font-size:clamp(26px,6vw,54px);overflow-wrap:anywhere'
+    panel.querySelector('.subtitle').textContent=ui.reply
+    panel.querySelector('.btn').textContent=ui.Home
+    panel.querySelector('.btn').href='/'+code+'/'
+    panel.querySelector('.footer-note').firstChild.textContent=ui.Contact+' '
+  }
   if (params.get('type') === 'feedback') {
     document.body.classList.add('type-feedback');
     document.title = 'CANXANSA — Thank You';

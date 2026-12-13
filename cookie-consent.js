@@ -85,6 +85,21 @@
       banner.querySelector('[data-action="save"]').textContent = 'Salvesta valikud';
     }
     document.body.appendChild(banner);
+    const ui = window.cxUI?.[document.documentElement.lang]
+    if (ui) {
+      banner.querySelector('h2').textContent = ui['Cookie preferences']
+      const desc = banner.querySelector('#cxc-description')
+      desc.textContent = ui.consent + ' '
+      for (const [href,label] of [['/cookie-policy/','Cookies'],['/privacy/','Privacy']]) {
+        const a = document.createElement('a')
+        a.href = href
+        a.textContent = ui[label]
+        desc.append(' ', a)
+      }
+      for (const btn of banner.querySelectorAll('[data-action]')) btn.textContent = ui[btn.dataset.action]
+      banner.querySelector('#cxc-options p').textContent = ui.necessary
+      banner.querySelector('#cxc-options label').lastChild.textContent = ' ' + ui.analytics
+    }
     banner.querySelector('#cxc-analytics').checked = status() === 'granted';
     banner.addEventListener('click', function (event) {
       var button = event.target.closest('button[data-action]');

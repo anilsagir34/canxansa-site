@@ -28,6 +28,8 @@ def mode(x):
  return x
 def time_tr(x):
  return re.sub(r'(\d)h$',r'\1 saat',x.replace(' days',' gün').replace(' day',' gün').replace('on request','talep üzerine').replace('variable','değişken').replace('Periodic','dönemsel'))
+# Strip generated language links before using the homepage as a template.
+runpy.run_path(str(tools/'localize.py'),run_name='clean')
 home=root/'index.html'
 s=home.read_text()
 for d in places:
@@ -135,3 +137,4 @@ for url,(doc,hubs,c,image,name) in sources.items():
 sitemap.write_text(xml)
 
 runpy.run_path(str(tools/'build-et.py'))
+runpy.run_path(str(tools/'localize.py'))
