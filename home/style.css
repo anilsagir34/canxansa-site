@@ -100,6 +100,18 @@ dialog h2{margin:0 45px 20px 0;font-size:36px}
 .close:hover{background:#ddd}
 form:not([hidden]){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;font-size:14px}
 form a{text-decoration:underline}
+.swap-route{justify-self:start;min-height:44px;gap:8px;padding:6px 12px;color:#153955;background:#edf3f7;border-radius:12px;font-size:13px;line-height:1.35;text-align:start}
+.swap-route::before{content:'⇄';font:22px/1 Arial,sans-serif;color:#ad3900}
+.swap-route:hover{background:#dce9f1}
+form label{min-width:0;overflow-wrap:anywhere}
+form button:disabled{opacity:.65;cursor:wait}
+@media(max-width:520px){
+  form:not([hidden]){grid-template-columns:minmax(0,1fr)}
+  form input,form select,form textarea{min-width:0;max-width:100%}
+  dialog h2{overflow-wrap:anywhere}
+  .swap-route{justify-self:stretch}
+}
+[dir=rtl] dialog h2{margin:0 0 20px 45px}
 .wide{grid-column:1/-1}
 input,textarea,select{display:block;width:100%;border:1px solid #bfcad2;border-radius:8px;padding:10px;font-size:16px;margin-top:6px}
 textarea{resize:vertical}

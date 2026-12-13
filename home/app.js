@@ -57,6 +57,12 @@ const serviceET = [
  'Korraldame täis- ja osakoormate vedu. Märgi päringusse aluste arv, mõõtmed ja soovitud laadimiskuupäev.',
  'Kiireloomulise kauba puhul võrdleme lennuühendusi ja korraldame kohaleveo. Teata meile kauba kaal, mõõtmed ja tarne tähtaeg.'
 ]
+const locale = document.documentElement.lang
+function measure(event, params) {
+  try {
+    if (window.CanxansaConsent?.status() === 'granted') window.gtag?.('event',event,params)
+  } catch { /* Optional analytics must never interrupt a quote. */ }
+}
 const dialog = $('dialog'), form = $('form'), detail = $('#detail')
 function show(heading,quote=false) {
   $('#title').textContent = heading
@@ -87,34 +93,74 @@ all('[data-service]').forEach(btn => btn.onclick = () => {
   detail.querySelector('button').onclick = () => quote(i)
   show(tabs[i].textContent)
 })
+// Keep the country guide as the source. Only reverse the shipment endpoints.
+const originField = form.elements.origin
+const destinationField = form.elements.destination
+const swap = document.createElement('button')
+swap.type = 'button'
+swap.className = 'wide swap-route'
+swap.textContent = {
+  en:'Swap origin and destination', tr:'Çıkış ve varışı değiştir', et:'Vaheta lähte- ja sihtkoht',
+  de:'Abhol- und Zielort tauschen', fr:'Inverser le départ et l’arrivée', ru:'Поменять пункты местами',
+  ar:'تبديل المنشأ والوجهة', pl:'Zamień miejsca nadania i odbioru',
+  it:'Inverti partenza e destinazione', es:'Intercambiar origen y destino'
+}[locale] || 'Swap origin and destination'
+destinationField.closest('label').after(swap)
+swap.onclick = () => {
+  const from = originField.value
+  if (!from && !destinationField.value) return originField.focus()
+  originField.value = destinationField.value
+  destinationField.value = from
+  if (!originField.value) originField.focus()
+  else if (!destinationField.value) destinationField.focus()
+}
 form.onsubmit = async event => {
   event.preventDefault()
-  const submit = form.querySelector('button')
+  const submit = form.querySelector('button[type=submit]')
   const error = form.querySelector('[role=alert]')
   if(submit.disabled) return
   submit.disabled = true
   error.hidden = true
   submit.querySelector('span').textContent = t('Sending…','Gönderiliyor…')
   try {
-    const res = await fetch(form.action,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'},signal:AbortSignal.timeout(20000)})
+    const body = new FormData(form)
+    body.set('language',locale)
+    const res = await fetch(form.action,{method:'POST',body,headers:{Accept:'application/json'},signal:window.AbortSignal?.timeout?.(20000)})
     if(!res.ok) throw Error()
-    window.gtag('event','generate_lead',{event_category:'form',event_label:'quote_form'})
-    form.reset()
-    location.assign('/thank-you.html?lang='+document.documentElement.lang)
-    detail.innerHTML = '<p>'+t('Our team will contact you by email.','Ekibimiz e-posta ile sizinle iletişime geçecek.')+'</p>'
-    show(t('Request sent','Talebiniz gönderildi'))
   } catch {
     error.hidden = false
     error.textContent = ui?.error || t('Delivery unconfirmed. Try again or email info@canxansa.com.','Gönderim doğrulanamadı. Tekrar deneyin veya info@canxansa.com adresine yazın.')
-  } finally {
     submit.disabled = false
     submit.querySelector('span').textContent = t('Send request','Talebi gönder')
+    return
   }
+  measure('generate_lead',{event_category:'form',event_label:'quote_form'})
+  form.reset()
+  location.assign('/thank-you.html?lang='+locale)
 }
+// Browsers may restore the disabled button from the back/forward cache.
+addEventListener('pageshow',event=>{
+  if(!event.persisted) return
+  const submit = form.querySelector('button[type=submit]')
+  submit.disabled = false
+  submit.querySelector('span').textContent = t('Send request','Talebi gönder')
+})
 
-const normalize = value => value.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replaceAll('ı','i')
+const normalize = value => value.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replaceAll('ı','i').replaceAll('ł','l').replaceAll('ø','o')
 if ($('#search')) {
   const links = all('.countries a')
+  // Match common local spellings alongside names and port codes from the guides.
+  const aliases = {
+    de:'München Muenchen Köln Frankfurt am Main', fr:'Dunkerque', it:'Genova Napoli',
+    pl:'Warszawa Łódź', be:'Antwerpen Anvers Bruxelles Brussel Gent',
+    at:'Wien', se:'Göteborg', dk:'København', ch:'Zürich Genève Genf',
+    cz:'Praha', ro:'București', tr:'Стамбул إسطنبول اسطنبول',
+    ae:'دبي أبوظبي أبو ظبي جبل علي', sa:'الرياض جدة الدمام', qa:'الدوحة',
+    iq:'بغداد أربيل البصرة', eg:'القاهرة الإسكندرية'
+  }
+  const searchIndex = new Map(links.map(a=>[a,normalize([
+    a.textContent,a.dataset.tr,a.dataset.en,a.dataset.cities,a.dataset.code,aliases[a.dataset.code]
+  ].join(' '))]))
   const pin = $('#pin')
   let page = 0
   const size = 12
@@ -142,7 +188,7 @@ if ($('#search')) {
     const term=normalize($('#search').value.trim())
     const region=$('#region').value
     const matches=links.filter(a=>(!region || a.dataset.region===region) &&
-        normalize([a.textContent,a.dataset.tr,a.dataset.en,a.dataset.cities,a.dataset.code].join(' ')).includes(term))
+        searchIndex.get(a).includes(term))
     const start=page*size
     const visible=matches.slice(start,start+size)
     for(const a of links) a.hidden=!visible.includes(a)
@@ -201,8 +247,15 @@ function goToSection(){
 }
 goToSection()
 addEventListener('hashchange',goToSection)
+// A second click on the current fragment does not fire hashchange.
+all('a[href="#contact"]').forEach(link=>link.addEventListener('click',event=>{
+  if(location.hash==='#contact' && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) {
+    event.preventDefault()
+    quote()
+  }
+}))
 for (const [url,event] of [['/road-freight-turkey-europe/','road_page_click'],['/warehousing/','warehousing_page_click'],['https://wa.me/3725233191','whatsapp_click']]) {
-  all('a[href="'+url+'"]').forEach(link => link.addEventListener('click',()=>window.gtag('event',event,{event_category:event==='whatsapp_click'?'contact':'navigation',event_label:link.classList.contains('wa-float')?'floating_button':'homepage'})))
+  all('a[href="'+url+'"]').forEach(link => link.addEventListener('click',()=>measure(event,{event_category:event==='whatsapp_click'?'contact':'navigation',event_label:link.classList.contains('wa-float')?'floating_button':'homepage'})))
 }
 
 // The slider and directory arrows can sit directly under a fixed shortcut on small screens.

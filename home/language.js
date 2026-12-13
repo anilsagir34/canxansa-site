@@ -22,7 +22,7 @@
     const dest = new URL(a.href)
     if (location.pathname!=="/track/") dest.search = location.search
     dest.searchParams.set('lang',a.hreflang)
-    if(['#coverage','#services','#contact','#destinations','#how','#corridors'].includes(location.hash)) dest.hash=location.hash
+    if(['#coverage','#services','#contact','#destinations','#how','#corridors','#about','#reach','#guides'].includes(location.hash)) dest.hash=location.hash
     a.href = dest.href
   })
   const edge = document.currentScript.dataset.country

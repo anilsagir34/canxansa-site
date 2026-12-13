@@ -206,6 +206,18 @@
 <link rel="stylesheet" href="/light-theme.css?v=20260918">
 <script src="/home/ui.js"></script>
 <script src="/home/language.js"></script>
+<style>
+.track-page .hero h1,.track-page .meta-value,.track-page .mobile-nav-link{overflow-wrap:anywhere}
+.track-page .meta-item{min-width:0}
+.track-page #track-input{font-size:16px;direction:ltr}
+.track-page #track-btn[aria-busy=true]{cursor:progress;opacity:.7}
+.track-page #track-input-error:not(:empty){margin-bottom:32px!important;color:#b42318!important}
+[dir=rtl] .track-page :is(.nav-logo,.footer-logo,.shipment-ref,.shipment-route,a[href^="tel:"]){direction:ltr;unicode-bidi:isolate}
+@media(max-width:500px){
+  .track-page #track-input,.track-page #track-btn{width:100%;flex-basis:100%}
+  .track-page .shipment-meta{display:grid;grid-template-columns:minmax(0,1fr)}
+}
+</style>
 </head>
 <body class="track-page">
 
@@ -224,7 +236,7 @@
   </div>
   <div class="nav-right"><a class="switch-lang" hreflang="tr" href="/track/?lang=tr">TR</a>
     <a href="/?panel=contact" class="nav-cta">Get a Quote</a>
-    <button class="nav-hamburger" id="nav-hamburger" aria-label="Menu">
+    <button class="nav-hamburger" id="nav-hamburger" aria-controls="mobile-menu" aria-expanded="false" aria-label="Menu">
       <span></span><span></span><span></span>
     </button>
   </div>
@@ -260,7 +272,7 @@
 <p id="track-input-error" role="alert" style="max-width:680px;margin:0 auto;padding:0 24px;color:var(--white)"></p>
 
 <!-- RESULT -->
-<section class="result" id="result">
+<section class="result" id="result" aria-live="polite">
   <div class="shipment-header">
     <div class="shipment-ref" id="res-ref"></div>
     <div class="shipment-route"><span id="res-origin"></span><span class="arrow">&rarr;</span><span id="res-dest"></span></div>
@@ -279,7 +291,7 @@
 </section>
 
 <!-- ERROR: NOT FOUND -->
-<section class="error" id="error-section">
+<section class="error" id="error-section" role="alert">
   <div class="error-box">
     <p>Shipment not found.</p>
     <p class="hint">Check your reference number and try again. Use the tracking number provided in your shipping confirmation.</p>
@@ -287,10 +299,10 @@
 </section>
 
 <!-- ERROR: INVALID CHECK DIGIT -->
-<section class="error" id="error-invalid">
+<section class="error" id="error-invalid" role="alert">
   <div class="error-box">
     <p>Invalid tracking number.</p>
-    <p class="hint">The check digit does not match. Please verify your tracking number and try again.</p>
+    <p class="hint">Please check all 11 digits and try again.</p>
   </div>
 </section>
 
@@ -349,6 +361,28 @@
   var errorEl=document.getElementById('error-section');
   var errorInvalid=document.getElementById('error-invalid');
 
+  var version=0;
+  var messages={
+    en:['Pending','Tracking is temporarily unavailable. Please try again later.'],
+    tr:['Beklemede','Şu anda sorgulama yapılamıyor. Lütfen daha sonra tekrar deneyin.'],
+    et:['Ootel','Jälgimine pole praegu saadaval. Proovi hiljem uuesti.'],
+    de:['Ausstehend','Die Sendungsverfolgung ist derzeit nicht verfügbar. Bitte versuchen Sie es später erneut.'],
+    fr:['En attente','Le suivi est momentanément indisponible. Veuillez réessayer plus tard.'],
+    ru:['Ожидается','Отслеживание временно недоступно. Повторите попытку позже.'],
+    ar:['قيد الانتظار','التتبع غير متاح حاليًا. يرجى المحاولة لاحقًا.'],
+    pl:['Oczekuje','Śledzenie jest chwilowo niedostępne. Spróbuj ponownie później.'],
+    it:['In attesa','Tracciamento temporaneamente non disponibile. Riprova più tardi.'],
+    es:['Pendiente','El seguimiento no está disponible temporalmente. Inténtalo más tarde.']
+  }[document.documentElement.lang];
+  function clearLookup(){
+    version++;
+    result.classList.remove('visible');
+    errorEl.classList.remove('visible');
+    errorInvalid.classList.remove('visible');
+    btn.removeAttribute('aria-busy');
+    document.getElementById('track-input-error').textContent='';
+    input.removeAttribute('aria-invalid');
+  }
   // Takip kodu adreste kalmasin (analitik, tarayici gecmisi). Eski ?id= linkleri calisir,
   // kod hemen adresten silinir; ana sayfa kodu sessionStorage ile verir.
   var params=new URLSearchParams(window.location.search);
@@ -360,21 +394,15 @@
     doTrack();
   }
 
-  input.addEventListener('input',function(){
-    document.getElementById('track-input-error').textContent='';
-    input.removeAttribute('aria-invalid');
-  });
+  input.addEventListener('input',clearLookup);
   btn.addEventListener('click',doTrack);
   input.addEventListener('keydown',function(e){if(e.key==='Enter')doTrack();});
 
   function doTrack(){
     var raw=input.value.trim().toUpperCase();
     var inputError=document.getElementById('track-input-error');
-    inputError.textContent='';
-    input.removeAttribute('aria-invalid');
-    result.classList.remove('visible');
-    errorEl.classList.remove('visible');
-    errorInvalid.classList.remove('visible');
+    clearLookup();
+    var attempt=version;
 
     if(!raw){
       inputError.textContent=window.cxUI?.[document.documentElement.lang]?.enter || (document.documentElement.lang==='tr'?'Lütfen takip numaranızı girin.':document.documentElement.lang==='et'?'Palun sisesta jälgimisnumber.':'Please enter your tracking number.');
@@ -382,13 +410,27 @@
       input.focus();
       return;
     }
+    if(typeof cxValidate!=='function' || typeof cxLookup!=='function'){
+      inputError.textContent=messages[1];
+      return;
+    }
     var id=cxValidate(raw);
-    if(!id){errorEl.classList.add('visible');return;}
-
-    cxLookup(id).then(function(s){
+    if(!id){
+      input.setAttribute('aria-invalid','true');
+      errorInvalid.classList.add('visible');
+      input.focus();
+      return;
+    }
+    btn.setAttribute('aria-busy','true');
+    Promise.resolve().then(function(){return cxLookup(id);}).then(function(s){
+      if(attempt!==version)return;
       if(!s){errorEl.classList.add('visible');return;}
       render(id,s);
-    }).catch(function(){errorEl.classList.add('visible');});
+    }).catch(function(){
+      if(attempt===version)inputError.textContent=messages[1];
+    }).finally(function(){
+      if(attempt===version)btn.removeAttribute('aria-busy');
+    });
   }
 
   function render(id,s){
@@ -402,7 +444,7 @@
 
     var lastDone=-1;
     for(var i=0;i<s.events.length;i++){if(s.events[i].done)lastDone=i;}
-    var currentStatus=lastDone>=0?s.events[lastDone].status:'Pending';
+    var currentStatus=lastDone>=0?s.events[lastDone].status:messages[0];
     document.getElementById('res-status').textContent=currentStatus;
 
     var tl=document.getElementById('timeline');
@@ -413,7 +455,7 @@
       if(ev.done&&i===lastDone)cls+=' done active';
       else if(ev.done)cls+=' done';
       else cls+=' pending';
-      var dateStr=ev.date?formatDate(ev.date):'Pending';
+      var dateStr=ev.date?formatDate(ev.date):messages[0];
       var loc=ev.location?ev.location:'';
       var item=document.createElement('div');
       item.className=cls;
@@ -442,11 +484,17 @@
 
   var hamburger=document.getElementById('nav-hamburger');
   var mobileMenu=document.getElementById('mobile-menu');
-  hamburger.addEventListener('click',function(){
-    hamburger.classList.toggle('open');
-    mobileMenu.classList.toggle('open');
-    document.body.style.overflow=mobileMenu.classList.contains('open')?'hidden':'';
+  function setMenu(open){
+    hamburger.classList.toggle('open',open);
+    hamburger.setAttribute('aria-expanded',String(open));
+    mobileMenu.classList.toggle('open',open);
+    document.body.style.overflow=open?'hidden':'';
+  }
+  hamburger.addEventListener('click',function(){setMenu(!mobileMenu.classList.contains('open'));});
+  document.addEventListener('keydown',function(event){
+    if(event.key==='Escape' && mobileMenu.classList.contains('open')){setMenu(false);hamburger.focus();}
   });
+  window.addEventListener('resize',function(){if(window.innerWidth>1200)setMenu(false);});
 })();
 </script>
 <script src="/cookie-consent.js?v=20260918" defer></script>

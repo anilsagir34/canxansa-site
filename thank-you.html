@@ -32,7 +32,7 @@
     min-height: 100vh;
     display: flex; flex-direction: column;
     align-items: center; justify-content: center;
-    position: relative; overflow: hidden;
+    position: relative; overflow-x: clip;
   }
 
   body::before {
@@ -164,11 +164,27 @@
   body.lang-et .et-content { display:block }
   body.lang-tr .tr-content { display: block; }
   /* Feedback variant overrides quote content */
-  body.type-feedback .en-content, body.type-feedback .tr-content { display: none !important; }
+  body.type-feedback .en-content, body.type-feedback .et-content, body.type-feedback .tr-content { display: none !important; }
   body.type-feedback .feedback-content { display: block; }
 </style>
 <link rel="stylesheet" href="/v2.css">
 <link rel="stylesheet" href="/light-theme.css?v=20260918">
+<style>
+  .container{width:100%;max-width:720px;overflow-wrap:anywhere}
+  .container .btn{max-width:100%;white-space:normal}
+  .footer-note a{direction:ltr;unicode-bidi:isolate}
+  @media(max-width:540px), (max-height:760px){
+    .container{padding:28px 20px 100px}
+    .logo,.icon,.steps,.subtitle{margin-bottom:24px}
+    .footer-note{margin-top:24px}
+    .container .btn{padding:15px 22px;letter-spacing:.04em}
+    .steps{flex-direction:column;max-width:380px}
+    .step{display:flex;align-items:center;gap:16px;padding:12px 16px;text-align:start}
+    .step-num{margin:0}
+    .container h1{font-size:clamp(28px,8vw,40px)}
+  }
+  @media(prefers-reduced-motion:reduce){.container,.icon::before{animation:none}}
+</style>
 </head>
 <body>
 <div class="container">
@@ -241,7 +257,7 @@
       </div>
       <div class="step">
         <div class="step-num">03</div>
-        <div class="step-text"><strong>Yük Hareket Eder</strong>Onaylarsın, taşırız</div>
+        <div class="step-text"><strong>Yük Hareket Eder</strong>Onayınızla taşırız</div>
       </div>
     </div>
     <a href="/tr/" class="btn">Ana Sayfaya Dön</a>
@@ -256,6 +272,10 @@
   const ui = Object.hasOwn(window.cxUI || {},code) && params.get('type')!=='feedback' ? window.cxUI[code] : null
   const lang = ui ? code : ['et','tr'].includes(params.get('lang')) ? params.get('lang') : 'en';
   document.documentElement.lang=lang;
+  const home = lang==='en' ? '/?lang=en' : '/'+lang+'/'
+  document.querySelector('.logo').href=home
+  document.querySelector('.en-content .btn').href='/?lang=en'
+  if(lang==='tr')document.title='CANXANSA — Talebiniz alındı';
   if(lang==='et')document.title='CANXANSA — Päring saadud';
   document.body.classList.add('lang-' + (ui?'et':lang));
   if(ui) {
@@ -275,7 +295,7 @@
   }
 </script>
 <!-- Floating WhatsApp -->
-<a href="https://wa.me/3725233191" target="_blank" rel="noopener" aria-label="WhatsApp" onclick="gtag('event', 'whatsapp_click', { event_category: 'contact', event_label: 'floating_button' })" style="
+<a href="https://wa.me/3725233191" target="_blank" rel="noopener" aria-label="WhatsApp" style="
   position:fixed; bottom:28px; right:28px; z-index:999;
   background:#25D366; width:60px; height:60px; border-radius:50%;
   display:flex; align-items:center; justify-content:center;

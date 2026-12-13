@@ -740,11 +740,14 @@
   document.getElementById('quote-form').addEventListener('submit', async function(e) {
     e.preventDefault();
     const btn = this.querySelector('.form-submit');
+    if (btn.disabled) return;
     const originalHTML = btn.innerHTML;
     btn.disabled = true; btn.textContent = 'Sending...';
     try {
       const res = await fetch('https://formspree.io/f/mpqykzop', { method: 'POST', body: new FormData(this), headers: { 'Accept': 'application/json' } });
-      if (res.ok) { window.location.href = '../thank-you.html?lang=en'; } else { throw new Error('failed'); }
+      if (res.ok) {
+        this.dispatchEvent(new Event('cx:quote-sent'));
+        window.location.href = '../thank-you.html?lang=en'; } else { throw new Error('failed'); }
     } catch { btn.disabled = false; btn.innerHTML = originalHTML; btn.style.background = '#c00'; setTimeout(() => { btn.style.background = ''; }, 3000); }
   });
   const observer = new IntersectionObserver((entries) => { entries.forEach((entry, i) => { if (entry.isIntersecting) { setTimeout(() => entry.target.classList.add('visible'), i * 100); } }); }, { threshold: 0.1 });
@@ -786,6 +789,6 @@
 
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "84af88cb512e4afe921a0e56f09ee105"}'></script><!-- End Cloudflare Web Analytics -->
 <script src="/js/quote-form-ui.js?v=20260918" defer></script>
-<script src="/js/form-funnel.js?v=20260923" defer></script>
+<script src="/js/form-funnel.js?v=20261213" defer></script>
 </body>
 </html>

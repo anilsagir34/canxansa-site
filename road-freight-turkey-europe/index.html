@@ -606,7 +606,7 @@ html.jr-debug .jr-block { transition: none !important; }
     <h2 class="section-title jr-sub">ROAD CORRIDORS.</h2>
     <p class="jr-lead">Road freight between Türkiye and these countries, in both directions. Choose a country for routes, cargo types and transit planning.</p>
     <ul class="jr-cor-grid">
-      <li><a href="/turkey-germany-freight/" class="jr-cor"><span class="cc" aria-hidden="true">DE</span><span class="tr">Türkiye <i aria-hidden="true">⇄</i></span><span class="nm">Germany</span><span class="via">Munich · Frankfurt · Hamburg</span><span class="go" aria-hidden="true">→</span></a></li>
+      <li><a href="/germany-freight/" class="jr-cor"><span class="cc" aria-hidden="true">DE</span><span class="tr">Türkiye <i aria-hidden="true">⇄</i></span><span class="nm">Germany</span><span class="via">Munich · Frankfurt · Hamburg</span><span class="go" aria-hidden="true">→</span></a></li>
       <li><a href="/france-freight/" class="jr-cor"><span class="cc" aria-hidden="true">FR</span><span class="tr">Türkiye <i aria-hidden="true">⇄</i></span><span class="nm">France</span><span class="via">Paris · Lyon · Lille</span><span class="go" aria-hidden="true">→</span></a></li>
       <li><a href="/netherlands-freight/" class="jr-cor"><span class="cc" aria-hidden="true">NL</span><span class="tr">Türkiye <i aria-hidden="true">⇄</i></span><span class="nm">Netherlands</span><span class="via">Rotterdam · Venlo · Amsterdam</span><span class="go" aria-hidden="true">→</span></a></li>
       <li><a href="/italy-freight/" class="jr-cor"><span class="cc" aria-hidden="true">IT</span><span class="tr">Türkiye <i aria-hidden="true">⇄</i></span><span class="nm">Italy</span><span class="via">Milan · Bologna · Turin</span><span class="go" aria-hidden="true">→</span></a></li>
@@ -753,6 +753,7 @@ html.jr-debug .jr-block { transition: none !important; }
   document.getElementById('quote-form').addEventListener('submit', async function(e) {
     e.preventDefault();
     const btn = this.querySelector('.form-submit');
+    if (btn.disabled) return;
     btn.disabled = true;
     btn.textContent = 'Sending...';
     try {
@@ -762,6 +763,7 @@ html.jr-debug .jr-block { transition: none !important; }
         headers: { 'Accept': 'application/json' }
       });
       if (res.ok) {
+        this.dispatchEvent(new Event('cx:quote-sent'));
         window.location.href = '../thank-you.html?lang=en';
       } else {
         btn.textContent = 'Error. Please try again';
@@ -809,7 +811,7 @@ html.jr-debug .jr-block { transition: none !important; }
 
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "84af88cb512e4afe921a0e56f09ee105"}'></script><!-- End Cloudflare Web Analytics -->
 <script src="/js/quote-form-ui.js?v=20260918" defer></script>
-<script src="/js/form-funnel.js?v=20260923" defer></script>
+<script src="/js/form-funnel.js?v=20261213" defer></script>
 <script src="/js/road-journey.js?v=20261126v9" defer></script>
 </body>
 </html>

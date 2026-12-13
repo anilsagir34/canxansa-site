@@ -1037,6 +1037,7 @@
   document.getElementById('quote-form').addEventListener('submit', async function(e) {
     e.preventDefault();
     const btn = this.querySelector('.form-submit');
+    if (btn.disabled) return;
     btn.disabled = true;
     btn.textContent = 'Sending...';
     try {
@@ -1046,6 +1047,7 @@
         headers: { 'Accept': 'application/json' }
       });
       if (res.ok) {
+        this.dispatchEvent(new Event('cx:quote-sent'));
         window.location.href = '../thank-you.html?lang=en';
       } else {
         btn.textContent = 'Error — try again';
@@ -1093,6 +1095,6 @@
 
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "84af88cb512e4afe921a0e56f09ee105"}'></script><!-- End Cloudflare Web Analytics -->
 <script src="/js/quote-form-ui.js?v=20260918" defer></script>
-<script src="/js/form-funnel.js?v=20260923" defer></script>
+<script src="/js/form-funnel.js?v=20261213" defer></script>
 </body>
 </html>

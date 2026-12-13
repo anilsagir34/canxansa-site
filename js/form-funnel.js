@@ -6,8 +6,27 @@
   const form = document.querySelector('#quote-form, #signals-quote-form');
   if (!form || typeof window.gtag !== 'function') return;
 
-  const send = (name, params) => window.gtag('event', name, Object.assign({ form_id: form.id }, params));
-  const fields = [...form.elements].filter(el => el.name && el.type !== 'hidden' && el.type !== 'submit');
+  const send = (name, params) => {
+    if (window.CanxansaConsent?.status() !== 'granted') return;
+    try {
+      window.gtag('event', name, Object.assign({ form_id: form.id }, params));
+    } catch { /* A measurement error must not affect form submission. */ }
+  };
+  // Legacy guides emit this only after Formspree confirms success.
+  form.addEventListener('cx:quote-sent', () => {
+    send('generate_lead', {event_category: 'form', event_label: form.id === 'signals-quote-form' ? 'signals_quote_form' : 'quote_form'});
+  });
+  const legacyButton = form.querySelector('.form-submit');
+  if (legacyButton) {
+    const label = legacyButton.innerHTML;
+    window.addEventListener('pageshow', event => {
+      if (!event.persisted) return;
+      legacyButton.disabled = false;
+      legacyButton.innerHTML = label;
+      submitted = false;
+    });
+  }
+  const fields = [...form.elements].filter(el => el.name && el.type !== 'hidden' && el.type !== 'submit' && el.type !== 'button');
   const filled = new Set();
   let lastField = '';
   let submitted = false;

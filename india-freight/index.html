@@ -594,7 +594,7 @@
   <div class="corridor-callout-inner">
     <h3>INDIA TO EUROPE — DIRECT SEA ROUTES VIA SUEZ AND THE EMERGING IMEC CORRIDOR</h3>
     <p>India is the world's fifth-largest economy and one of the fastest-growing export nations. Pharmaceuticals, textiles, engineering goods, IT hardware and gems move in volume from Indian ports to European buyers every month. The primary freight route from India to Europe runs via the Suez Canal — 18–25 days by sea from Mumbai or Chennai to Turkish and Mediterranean ports. From Türkiye, goods continue to any European destination within 3–5 days by road.</p>
-    <p>The India-Middle East-Europe Economic Corridor (IMEC), announced at the G20 Summit in September 2023, is designed to connect India to Europe via the UAE, Saudi Arabia and Jordan through a combined sea-rail route. When fully operational, it will offer transit times faster than the all-sea Suez route. Canxansa operates across Türkiye and the Middle East — positioned along the approach corridors of this emerging trade route. <a href="../turkey-india-freight/">Learn more about Türkiye-India bilateral freight.</a></p>
+    <p>The India-Middle East-Europe Economic Corridor (IMEC), announced at the G20 Summit in September 2023, is designed to connect India to Europe via the UAE, Saudi Arabia and Jordan through a combined sea-rail route. When fully operational, it will offer transit times faster than the all-sea Suez route. Canxansa operates across Türkiye and the Middle East — positioned along the approach corridors of this emerging trade route. <a href="/turkey-freight/">Learn more about Türkiye-India bilateral freight.</a></p>
   </div>
 </div>
 
@@ -604,7 +604,7 @@
   <h2 class="section-title">DESTINATIONS<br>FROM INDIA.</h2>
   <p class="time-note">Indicative transit times. Confirm schedules, customs and final delivery with your quote.</p><div class="dest-grid">
 
-    <a href="../turkey-india-freight/" class="dest-card fade-up">
+    <a href="/turkey-freight/" class="dest-card fade-up">
       <div class="dest-region">Western Asia</div>
       <div class="dest-country"><img loading="lazy" src="/home/flags/tr.svg" width="26" height="19" alt=""> Türkiye</div>
       <div class="dest-hub">Istanbul · Mersin · Izmir</div>
@@ -628,7 +628,7 @@
       <span class="dest-arrow">→</span>
     </a>
 
-    <a href="../turkey-netherlands-freight/" class="dest-card fade-up">
+    <a href="/netherlands-freight/" class="dest-card fade-up">
       <div class="dest-region">Europe</div>
       <div class="dest-country"><img loading="lazy" src="/home/flags/nl.svg" width="26" height="19" alt=""> Netherlands</div>
       <div class="dest-hub">Rotterdam · Amsterdam</div>
@@ -640,7 +640,7 @@
       <span class="dest-arrow">→</span>
     </a>
 
-    <a href="../turkey-italy-freight/" class="dest-card fade-up">
+    <a href="/italy-freight/" class="dest-card fade-up">
       <div class="dest-region">Europe</div>
       <div class="dest-country"><img loading="lazy" src="/home/flags/it.svg" width="26" height="19" alt=""> Italy</div>
       <div class="dest-hub">Milan · Genoa · La Spezia</div>
@@ -896,7 +896,7 @@
     </div>
     <div class="faq-item fade-up">
       <h3 class="faq-q">Is Türkiye a transit point for India-Europe shipments?</h3>
-      <p class="faq-a">Türkiye sits at the western end of the Suez approach corridor and serves as a natural gateway into Europe. Goods arriving by sea from India at Mersin or Istanbul can continue to European destinations by road within 3–5 days. Türkiye's Customs Union with the EU also creates value-add opportunities — Indian goods processed or partially manufactured in Türkiye may benefit from preferential tariff treatment when entering the EU. <a href="../turkey-india-freight/">See Türkiye-India freight.</a></p>
+      <p class="faq-a">Türkiye sits at the western end of the Suez approach corridor and serves as a natural gateway into Europe. Goods arriving by sea from India at Mersin or Istanbul can continue to European destinations by road within 3–5 days. Türkiye's Customs Union with the EU also creates value-add opportunities — Indian goods processed or partially manufactured in Türkiye may benefit from preferential tariff treatment when entering the EU. <a href="/turkey-freight/">See Türkiye-India freight.</a></p>
     </div>
     <div class="faq-item fade-up">
       <h3 class="faq-q">How quickly can I get a freight quote for India shipments?</h3>
@@ -1132,6 +1132,7 @@
   document.getElementById('quote-form').addEventListener('submit', async function(e) {
     e.preventDefault();
     const btn = this.querySelector('.form-submit');
+    if (btn.disabled) return;
     btn.disabled = true;
     btn.textContent = 'Sending...';
     try {
@@ -1141,6 +1142,7 @@
         headers: { 'Accept': 'application/json' }
       });
       if (res.ok) {
+        this.dispatchEvent(new Event('cx:quote-sent'));
         window.location.href = '../thank-you.html?lang=en';
       } else {
         btn.textContent = 'Error — try again';
@@ -1188,6 +1190,6 @@
 
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "84af88cb512e4afe921a0e56f09ee105"}'></script><!-- End Cloudflare Web Analytics -->
 <script src="/js/quote-form-ui.js?v=20260918" defer></script>
-<script src="/js/form-funnel.js?v=20260923" defer></script>
+<script src="/js/form-funnel.js?v=20261213" defer></script>
 </body>
 </html>
