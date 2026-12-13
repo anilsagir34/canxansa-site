@@ -288,19 +288,29 @@
         <fieldset id="quote-lcl-details" class="quote-extra" aria-label="LCL-Daten" hidden disabled>
           <div class="form-row">
             <div class="form-group">
-              <label for="quote-lcl-dimensions">Packmaße (cm) (optional)</label>
-              <input type="text" id="quote-lcl-dimensions" name="package_dimensions_cm" maxlength="120" placeholder="z. B. 2 × 120 × 80 × 100 cm">
-            </div>
+            <label for="quote-lcl-pieces">Anzahl Kartons oder Paletten (optional)</label>
+            <input type="number" id="quote-lcl-pieces" name="package_count" min="1" step="1" inputmode="numeric" placeholder="z. B. 2">
+          </div>
             <div class="form-group">
               <label for="quote-lcl-weight">Bruttogesamtgewicht (kg) (optional)</label>
               <input type="number" id="quote-lcl-weight" name="gross_weight_kg" min="0.01" step="any" inputmode="decimal" placeholder="z. B. 250">
             </div>
           </div>
+          <div class="form-group">
+              <label for="quote-lcl-dimensions">Packmaße (cm) (optional)</label>
+              <input type="text" id="quote-lcl-dimensions" name="package_dimensions_cm" maxlength="120" placeholder="z. B. 2 × 120 × 80 × 100 cm">
+            </div>
         </fieldset>
         <fieldset id="quote-fcl-details" class="quote-extra" aria-label="FCL-Daten" hidden disabled>
-          <div class="form-group">
+          <div class="form-row">
+            <div class="form-group">
             <label for="quote-fcl-containers">Containeranzahl und -typ (optional)</label>
             <input type="text" id="quote-fcl-containers" name="container_quantity_type" maxlength="120" placeholder="z. B. 1 × 40 ft high cube">
+          </div>
+            <div class="form-group">
+              <label for="quote-fcl-weight">Bruttogesamtgewicht (kg) (optional)</label>
+              <input type="number" id="quote-fcl-weight" name="gross_weight_kg" min="0.01" step="any" inputmode="decimal" placeholder="z. B. 250">
+            </div>
           </div>
         </fieldset>
         <div class="form-group">
@@ -411,19 +421,25 @@
         </div>
       </fieldset>
       </fieldset>
+      <fieldset id="quote-other-weight-group" class="quote-extra" data-cx-for="other" hidden disabled>
+        <div class="form-group">
+            <label for="quote-other-weight">Bruttogesamtgewicht (kg) (optional)</label>
+            <input type="number" id="quote-other-weight" name="gross_weight_kg" min="0.01" step="any" inputmode="decimal" placeholder="z. B. 250">
+          </div>
+      </fieldset>
       <label><span data-en="Loading place">Beladestelle</span><input placeholder="Ort oder Adresse der Beladung" name="origin" required></label>
 <label><span data-en="Unloading place">Entladestelle</span><input placeholder="Ort oder Adresse der Entladung" name="destination" required></label>
-<label class="wide"><span data-en="Cargo type, weight, dimensions and date">Warenart, Gewicht, Maße und Datum</span><textarea name="cargo_details" required></textarea></label>
+<label class="wide"><span data-en="Cargo type, weight, dimensions and date">Warenart, Gewicht, Maße und Datum</span><textarea name="cargo_details"></textarea></label>
 <label><span data-en="Full name">Vor- und Nachname</span><input name="full_name" autocomplete="name" required></label>
-<label><span data-en="Company">Unternehmen</span><input name="company" autocomplete="organization" required></label>
+<label><span data-en="Company">Unternehmen</span><input name="company" autocomplete="organization"></label>
 <label><span data-en="Email">E-Mail</span><input type="email" name="email" autocomplete="email" required></label>
-<label><span data-en="Phone">Telefon</span><input type="tel" name="phone" autocomplete="tel" required></label>
+<label><span data-en="Phone">Telefon</span><input type="tel" name="phone" autocomplete="tel"></label>
 <a class="wide" target="_blank" href="/privacy/" data-en="Privacy policy">Datenschutzerklärung</a>
 <div class="wide" role="alert" hidden></div>
 <button type="submit" class="btn wide"><span data-en="Send request">Anfrage senden</span><i data-icon="arrow"></i></button>
 </form></dialog>
 <script src="/cookie-consent.js?v=20261212" defer></script>
-<script src="/js/quote-places.js?v=20261213a" defer></script>
+<script src="/js/quote-places.js?v=20261213a" defer></script><script src="/js/quote-required.js?v=20261213b" defer></script>
 <script src="/js/form-funnel.js?v=a40ef3a" defer></script>
 <script>
 if (location.hostname === 'canxansa.com') {

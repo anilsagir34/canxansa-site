@@ -128,19 +128,29 @@
         <fieldset id="quote-lcl-details" class="quote-extra" aria-label="LCL bilgileri" hidden disabled>
           <div class="form-row">
             <div class="form-group">
-              <label for="quote-lcl-dimensions">Paket ölçüleri (cm, isteğe bağlı)</label>
-              <input type="text" id="quote-lcl-dimensions" name="package_dimensions_cm" maxlength="120" placeholder="Örn. 2 × 120 × 80 × 100 cm">
-            </div>
+            <label for="quote-lcl-pieces">Koli veya palet adedi (isteğe bağlı)</label>
+            <input type="number" id="quote-lcl-pieces" name="package_count" min="1" step="1" inputmode="numeric" placeholder="Örn. 2">
+          </div>
             <div class="form-group">
               <label for="quote-lcl-weight">Toplam brüt ağırlık (kg, isteğe bağlı)</label>
               <input type="number" id="quote-lcl-weight" name="gross_weight_kg" min="0.01" step="any" inputmode="decimal" placeholder="Örn. 250">
             </div>
           </div>
+          <div class="form-group">
+              <label for="quote-lcl-dimensions">Paket ölçüleri (cm, isteğe bağlı)</label>
+              <input type="text" id="quote-lcl-dimensions" name="package_dimensions_cm" maxlength="120" placeholder="Örn. 2 × 120 × 80 × 100 cm">
+            </div>
         </fieldset>
         <fieldset id="quote-fcl-details" class="quote-extra" aria-label="FCL bilgileri" hidden disabled>
-          <div class="form-group">
+          <div class="form-row">
+            <div class="form-group">
             <label for="quote-fcl-containers">Konteyner adedi ve tipi (isteğe bağlı)</label>
             <input type="text" id="quote-fcl-containers" name="container_quantity_type" maxlength="120" placeholder="Örn. 1 × 40 ft high cube">
+          </div>
+            <div class="form-group">
+              <label for="quote-fcl-weight">Toplam brüt ağırlık (kg, isteğe bağlı)</label>
+              <input type="number" id="quote-fcl-weight" name="gross_weight_kg" min="0.01" step="any" inputmode="decimal" placeholder="Örn. 250">
+            </div>
           </div>
         </fieldset>
         <div class="form-group">
@@ -251,19 +261,25 @@
         </div>
       </fieldset>
       </fieldset>
+      <fieldset id="quote-other-weight-group" class="quote-extra" data-cx-for="other" hidden disabled>
+        <div class="form-group">
+            <label for="quote-other-weight">Toplam brüt ağırlık (kg) (isteğe bağlı)</label>
+            <input type="number" id="quote-other-weight" name="gross_weight_kg" min="0.01" step="any" inputmode="decimal" placeholder="Örn. 250">
+          </div>
+      </fieldset>
       <label><span data-en="Loading place">Yükleme yeri</span><input placeholder="Yükleme şehri veya adresi" name="origin" value="Finlandiya" required></label>
 <label><span data-en="Unloading place">Boşaltma yeri</span><input placeholder="Boşaltma şehri veya adresi" name="destination" required></label>
-<label class="wide"><span data-en="Cargo type, weight, dimensions and date">Yük türü, ağırlığı, ölçüleri ve tarihi</span><textarea name="cargo_details" required></textarea></label>
+<label class="wide"><span data-en="Cargo type, weight, dimensions and date">Yük türü, ağırlığı, ölçüleri ve tarihi</span><textarea name="cargo_details"></textarea></label>
 <label><span data-en="Full name">Ad soyad</span><input name="full_name" autocomplete="name" required></label>
-<label><span data-en="Company">Şirket</span><input name="company" autocomplete="organization" required></label>
+<label><span data-en="Company">Şirket</span><input name="company" autocomplete="organization"></label>
 <label><span data-en="Email">E-posta</span><input type="email" name="email" autocomplete="email" required></label>
-<label><span data-en="Phone">Telefon</span><input type="tel" name="phone" autocomplete="tel" required></label>
+<label><span data-en="Phone">Telefon</span><input type="tel" name="phone" autocomplete="tel"></label>
 <a class="wide" target="_blank" href="/privacy/" data-en="Privacy policy">Gizlilik politikası</a>
 <div class="wide" role="alert" hidden></div>
 <button type="submit" class="btn wide"><span data-en="Send request">Talebi gönder</span><i data-icon="arrow"></i></button>
 </form></dialog>
 <script src="/cookie-consent.js?v=20261212" defer></script>
-<script src="/js/quote-places.js?v=20261213a" defer></script>
+<script src="/js/quote-places.js?v=20261213a" defer></script><script src="/js/quote-required.js?v=20261213b" defer></script>
 <script src="/js/form-funnel.js?v=a40ef3a" defer></script>
 <script>
 if (location.hostname === 'canxansa.com') {

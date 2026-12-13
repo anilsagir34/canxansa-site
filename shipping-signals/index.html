@@ -522,11 +522,11 @@
         <div class="qf-row">
           <div class="qf-group">
             <label>Phone</label>
-            <input type="tel" name="phone" placeholder="+1 555 000 0000" required>
+            <input type="tel" name="phone" placeholder="+1 555 000 0000">
           </div>
           <div class="qf-group">
             <label>Company</label>
-            <input type="text" name="company" placeholder="ACME Corp" required>
+            <input type="text" name="company" placeholder="ACME Corp">
           </div>
         </div>
         <div class="qf-group">
@@ -549,9 +549,21 @@
             <input type="text" id="quote-destination" name="destination" placeholder="Unloading city or address" required>
           </div>
         </div>
-        <div class="qf-group">
+        <div class="cx-mode-fields">
+<div class="qf-row" data-cx-for="ltl air lcl" hidden>
+<div class="qf-group"><label for="quote-package_count">Number of Boxes or Pallets</label><input id="quote-package_count" type="number" name="package_count" min="1" step="1" inputmode="numeric" placeholder="e.g. 4" disabled></div>
+<div class="qf-group"><label for="quote-package_dimensions_cm">Package Dimensions (L × W × H, cm)</label><input id="quote-package_dimensions_cm" type="text" name="package_dimensions_cm" maxlength="250" placeholder="e.g. 2 × 120 × 80 × 100 cm" disabled></div>
+</div>
+<div class="qf-row" data-cx-for="ftl" hidden>
+<div class="qf-group"><label for="quote-vehicle_type">Vehicle Type</label><select id="quote-vehicle_type" name="vehicle_type" disabled><option value="">Select...</option><option value="curtainsider">Curtainsider</option><option value="box">Box trailer</option><option value="refrigerated">Refrigerated</option><option value="other">Other</option></select></div>
+<div class="qf-group"><label for="quote-vehicle_count">Number of Vehicles (optional)</label><input id="quote-vehicle_count" type="number" name="vehicle_count" min="1" step="1" inputmode="numeric" placeholder="e.g. 1" disabled></div>
+</div>
+<div class="qf-group" data-cx-for="fcl" hidden><label for="quote-container_quantity_type">Container Quantity &amp; Type</label><input id="quote-container_quantity_type" type="text" name="container_quantity_type" maxlength="120" placeholder="e.g. 1 × 40 ft high cube" disabled></div>
+<div class="qf-group" data-cx-for="ltl air lcl ftl fcl other" hidden><label for="quote-gross_weight_kg">Total Gross Weight (kg)</label><input id="quote-gross_weight_kg" type="number" name="gross_weight_kg" min="0.01" step="any" inputmode="decimal" placeholder="e.g. 250" disabled></div>
+</div>
+      <div class="qf-group">
           <label>Cargo Details</label>
-          <textarea name="cargo_details" placeholder="Cargo type, weight, dimensions, special requirements..." required></textarea>
+          <textarea name="cargo_details" placeholder="Cargo type, weight, dimensions, special requirements..."></textarea>
         </div>
         <button type="submit" class="qf-submit">Send Request</button>
       </form>
@@ -689,7 +701,7 @@ document.getElementById('signals-quote-form').addEventListener('submit', async f
   </svg>
 </a>
 
-<script src="/js/quote-places.js?v=20261213a" defer></script>
+<script src="/js/quote-places.js?v=20261213a" defer></script><script src="/js/quote-required.js?v=20261213b" defer></script>
 <script src="/js/form-funnel.js?v=20261213" defer></script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "84af88cb512e4afe921a0e56f09ee105"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
