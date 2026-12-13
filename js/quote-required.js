@@ -1,5 +1,5 @@
 /* Quote form required fields.
-   Always required: full name, email, loading place, unloading place, total weight.
+   Always required: full name, email, phone, company, loading place, unloading place, total weight.
    LTL, air and LCL also need the piece count and dimensions. FTL needs a vehicle type, FCL a container type.
    Everything else stays optional. Field names and GA4 events are unchanged: the first blocked field still
    dispatches 'invalid', which js/form-funnel.js reports as form_invalid_<name>. */
@@ -9,52 +9,52 @@
   if (!form) return;
   const lang = (document.documentElement.lang || 'en').slice(0, 2);
   const T = {
-    en: {legend:'Fields marked * are required.', select:'Select...', name:'Enter your full name.', email:'Enter your email address.', emailBad:'Enter a valid email address.',
+    en: {legend:'Fields marked * are required.', select:'Select...', name:'Enter your full name.', email:'Enter your email address.', emailBad:'Enter a valid email address.', phone:'Enter your phone number.', company:'Enter your company name.',
       origin:'Enter the loading place.', destination:'Enter the unloading place.', country:'Select the unloading country.', warehouse:'Enter the warehouse location.',
       weight:'Enter the total weight in kg.', pieces:'Enter the number of boxes or pallets.', dims:'Enter the package dimensions (L × W × H, cm).',
       vehicle:'Select the vehicle type.', container:'Enter the container quantity and type.', seaLoad:'Select LCL or FCL.', roadLoad:'Select LTL or FTL.',
       mode:'Select a transport mode.', pallets:'Enter pallets and duration.'},
-    tr: {legend:'Yıldızlı (*) alanlar zorunludur.', select:'Seçin', name:'Lütfen adınızı ve soyadınızı girin.', email:'Lütfen e-posta adresinizi girin.', emailBad:'Geçerli bir e-posta adresi girin.',
+    tr: {legend:'Yıldızlı (*) alanlar zorunludur.', select:'Seçin', name:'Lütfen adınızı ve soyadınızı girin.', email:'Lütfen e-posta adresinizi girin.', emailBad:'Geçerli bir e-posta adresi girin.', phone:'Lütfen telefon numaranızı girin.', company:'Lütfen şirket adını girin.',
       origin:'Lütfen yükleme yerini girin.', destination:'Lütfen boşaltma yerini girin.', country:'Lütfen boşaltma ülkesini seçin.', warehouse:'Lütfen depo konumunu girin.',
       weight:'Lütfen toplam ağırlığı kg olarak girin.', pieces:'Lütfen koli veya palet sayısını girin.', dims:'Lütfen paket ölçülerini girin (U × G × Y, cm).',
       vehicle:'Lütfen araç tipini seçin.', container:'Lütfen konteyner adedini ve tipini girin.', seaLoad:'LCL veya FCL seçin.', roadLoad:'LTL veya FTL seçin.',
       mode:'Lütfen taşıma türünü seçin.', pallets:'Lütfen palet sayısı ve süreyi girin.'},
-    et: {legend:'Tärniga (*) väljad on kohustuslikud.', select:'Vali', name:'Sisesta oma täisnimi.', email:'Sisesta oma e-posti aadress.', emailBad:'Sisesta kehtiv e-posti aadress.',
+    et: {legend:'Tärniga (*) väljad on kohustuslikud.', select:'Vali', name:'Sisesta oma täisnimi.', email:'Sisesta oma e-posti aadress.', emailBad:'Sisesta kehtiv e-posti aadress.', phone:'Sisesta telefoninumber.', company:'Sisesta ettevõtte nimi.',
       origin:'Sisesta laadimiskoht.', destination:'Sisesta mahalaadimiskoht.', country:'Vali mahalaadimise riik.', warehouse:'Sisesta lao asukoht.',
       weight:'Sisesta kogukaal kilogrammides.', pieces:'Sisesta karpide või aluste arv.', dims:'Sisesta pakkide mõõtmed (P × L × K, cm).',
       vehicle:'Vali sõiduki tüüp.', container:'Sisesta konteinerite arv ja tüüp.', seaLoad:'Vali LCL või FCL.', roadLoad:'Vali LTL või FTL.',
       mode:'Vali transpordiliik.', pallets:'Sisesta aluste arv ja kestus.'},
-    de: {legend:'Mit * markierte Felder sind Pflichtfelder.', select:'Bitte wählen', name:'Bitte geben Sie Ihren vollständigen Namen ein.', email:'Bitte geben Sie Ihre E-Mail-Adresse ein.', emailBad:'Bitte geben Sie eine gültige E-Mail-Adresse ein.',
+    de: {legend:'Mit * markierte Felder sind Pflichtfelder.', select:'Bitte wählen', name:'Bitte geben Sie Ihren vollständigen Namen ein.', email:'Bitte geben Sie Ihre E-Mail-Adresse ein.', emailBad:'Bitte geben Sie eine gültige E-Mail-Adresse ein.', phone:'Bitte geben Sie Ihre Telefonnummer ein.', company:'Bitte geben Sie den Firmennamen ein.',
       origin:'Bitte geben Sie die Beladestelle an.', destination:'Bitte geben Sie die Entladestelle an.', country:'Bitte wählen Sie das Entladeland.', warehouse:'Bitte geben Sie den Lagerstandort an.',
       weight:'Bitte geben Sie das Gesamtgewicht in kg an.', pieces:'Bitte geben Sie die Anzahl der Kartons oder Paletten an.', dims:'Bitte geben Sie die Packmaße an (L × B × H, cm).',
       vehicle:'Bitte wählen Sie den Fahrzeugtyp.', container:'Bitte geben Sie Anzahl und Typ der Container an.', seaLoad:'Bitte wählen Sie LCL oder FCL.', roadLoad:'Bitte wählen Sie LTL oder FTL.',
       mode:'Bitte wählen Sie die Transportart.', pallets:'Bitte geben Sie Paletten und Dauer an.'},
-    fr: {legend:'Les champs marqués d’un * sont obligatoires.', select:'Sélectionner', name:'Indiquez votre nom complet.', email:'Indiquez votre adresse e-mail.', emailBad:'Indiquez une adresse e-mail valide.',
+    fr: {legend:'Les champs marqués d’un * sont obligatoires.', select:'Sélectionner', name:'Indiquez votre nom complet.', email:'Indiquez votre adresse e-mail.', emailBad:'Indiquez une adresse e-mail valide.', phone:'Indiquez votre numéro de téléphone.', company:'Indiquez le nom de votre entreprise.',
       origin:'Indiquez le lieu de chargement.', destination:'Indiquez le lieu de déchargement.', country:'Sélectionnez le pays de déchargement.', warehouse:'Indiquez le lieu de l’entrepôt.',
       weight:'Indiquez le poids total en kg.', pieces:'Indiquez le nombre de cartons ou de palettes.', dims:'Indiquez les dimensions des colis (L × l × h, cm).',
       vehicle:'Sélectionnez le type de véhicule.', container:'Indiquez le nombre et le type de conteneurs.', seaLoad:'Choisissez LCL ou FCL.', roadLoad:'Choisissez LTL ou FTL.',
       mode:'Sélectionnez le mode de transport.', pallets:'Indiquez les palettes et la durée.'},
-    ru: {legend:'Поля, отмеченные *, обязательны для заполнения.', select:'Выберите', name:'Укажите полное имя.', email:'Укажите адрес электронной почты.', emailBad:'Укажите корректный адрес электронной почты.',
+    ru: {legend:'Поля, отмеченные *, обязательны для заполнения.', select:'Выберите', name:'Укажите полное имя.', email:'Укажите адрес электронной почты.', emailBad:'Укажите корректный адрес электронной почты.', phone:'Укажите номер телефона.', company:'Укажите название компании.',
       origin:'Укажите место погрузки.', destination:'Укажите место выгрузки.', country:'Выберите страну выгрузки.', warehouse:'Укажите местоположение склада.',
       weight:'Укажите общий вес в кг.', pieces:'Укажите количество коробок или паллет.', dims:'Укажите размеры грузовых мест (Д × Ш × В, см).',
       vehicle:'Выберите тип транспортного средства.', container:'Укажите количество и тип контейнеров.', seaLoad:'Выберите LCL или FCL.', roadLoad:'Выберите LTL или FTL.',
       mode:'Выберите вид перевозки.', pallets:'Укажите количество паллет и срок.'},
-    ar: {legend:'الحقول المميزة بعلامة * إلزامية.', select:'اختر', name:'يرجى إدخال الاسم الكامل.', email:'يرجى إدخال البريد الإلكتروني.', emailBad:'يرجى إدخال بريد إلكتروني صالح.',
+    ar: {legend:'الحقول المميزة بعلامة * إلزامية.', select:'اختر', name:'يرجى إدخال الاسم الكامل.', email:'يرجى إدخال البريد الإلكتروني.', emailBad:'يرجى إدخال بريد إلكتروني صالح.', phone:'يرجى إدخال رقم الهاتف.', company:'يرجى إدخال اسم الشركة.',
       origin:'يرجى إدخال مكان التحميل.', destination:'يرجى إدخال مكان التفريغ.', country:'يرجى اختيار دولة التفريغ.', warehouse:'يرجى إدخال موقع المستودع.',
       weight:'يرجى إدخال الوزن الإجمالي بالكيلوغرام.', pieces:'يرجى إدخال عدد الصناديق أو المنصات.', dims:'يرجى إدخال أبعاد الطرود (الطول × العرض × الارتفاع، سم).',
       vehicle:'يرجى اختيار نوع المركبة.', container:'يرجى إدخال عدد الحاويات ونوعها.', seaLoad:'يرجى اختيار LCL أو FCL.', roadLoad:'يرجى اختيار LTL أو FTL.',
       mode:'يرجى اختيار وسيلة النقل.', pallets:'يرجى إدخال عدد المنصات والمدة.'},
-    pl: {legend:'Pola oznaczone * są wymagane.', select:'Wybierz', name:'Podaj imię i nazwisko.', email:'Podaj adres e-mail.', emailBad:'Podaj prawidłowy adres e-mail.',
+    pl: {legend:'Pola oznaczone * są wymagane.', select:'Wybierz', name:'Podaj imię i nazwisko.', email:'Podaj adres e-mail.', emailBad:'Podaj prawidłowy adres e-mail.', phone:'Podaj numer telefonu.', company:'Podaj nazwę firmy.',
       origin:'Podaj miejsce załadunku.', destination:'Podaj miejsce rozładunku.', country:'Wybierz kraj rozładunku.', warehouse:'Podaj lokalizację magazynu.',
       weight:'Podaj całkowitą wagę w kg.', pieces:'Podaj liczbę kartonów lub palet.', dims:'Podaj wymiary paczek (dł. × szer. × wys., cm).',
       vehicle:'Wybierz typ pojazdu.', container:'Podaj liczbę i typ kontenerów.', seaLoad:'Wybierz LCL lub FCL.', roadLoad:'Wybierz LTL lub FTL.',
       mode:'Wybierz rodzaj transportu.', pallets:'Podaj liczbę palet i czas.'},
-    it: {legend:'I campi contrassegnati con * sono obbligatori.', select:'Seleziona', name:'Indica il tuo nome completo.', email:'Indica il tuo indirizzo e-mail.', emailBad:'Indica un indirizzo e-mail valido.',
+    it: {legend:'I campi contrassegnati con * sono obbligatori.', select:'Seleziona', name:'Indica il tuo nome completo.', email:'Indica il tuo indirizzo e-mail.', emailBad:'Indica un indirizzo e-mail valido.', phone:'Indica il tuo numero di telefono.', company:'Indica il nome della tua azienda.',
       origin:'Indica il luogo di carico.', destination:'Indica il luogo di scarico.', country:'Seleziona il paese di scarico.', warehouse:'Indica la sede del magazzino.',
       weight:'Indica il peso totale in kg.', pieces:'Indica il numero di colli o pallet.', dims:'Indica le dimensioni dei colli (L × P × A, cm).',
       vehicle:'Seleziona il tipo di veicolo.', container:'Indica quantità e tipo di container.', seaLoad:'Scegli LCL o FCL.', roadLoad:'Scegli LTL o FTL.',
       mode:'Seleziona la modalità di trasporto.', pallets:'Indica pallet e durata.'},
-    es: {legend:'Los campos marcados con * son obligatorios.', select:'Selecciona', name:'Indica tu nombre completo.', email:'Indica tu correo electrónico.', emailBad:'Indica un correo electrónico válido.',
+    es: {legend:'Los campos marcados con * son obligatorios.', select:'Selecciona', name:'Indica tu nombre completo.', email:'Indica tu correo electrónico.', emailBad:'Indica un correo electrónico válido.', phone:'Indica tu número de teléfono.', company:'Indica el nombre de tu empresa.',
       origin:'Indica el lugar de carga.', destination:'Indica el lugar de descarga.', country:'Selecciona el país de descarga.', warehouse:'Indica la ubicación del almacén.',
       weight:'Indica el peso total en kg.', pieces:'Indica el número de cajas o palés.', dims:'Indica las dimensiones de los bultos (largo × ancho × alto, cm).',
       vehicle:'Selecciona el tipo de vehículo.', container:'Indica la cantidad y el tipo de contenedores.', seaLoad:'Elige LCL o FCL.', roadLoad:'Elige LTL o FTL.',
@@ -91,7 +91,7 @@
     other: ['gross_weight_kg'],
     warehouse: []
   };
-  const ALL = ['full_name', 'email', 'origin', 'destination', 'destination_city', 'pallets_duration', 'transport_mode', 'gross_weight_kg',
+  const ALL = ['full_name', 'email', 'phone', 'company', 'origin', 'destination', 'destination_city', 'pallets_duration', 'transport_mode', 'gross_weight_kg',
     'package_count', 'package_dimensions_cm', 'vehicle_type', 'container_quantity_type', 'sea_load_type', 'road_load_type'];
 
   function state() {
@@ -113,7 +113,7 @@
     return {kind, load};
   }
   function requiredNames(st) {
-    const names = new Set(['full_name', 'email', 'origin', 'destination', 'destination_city', 'pallets_duration']);
+    const names = new Set(['full_name', 'email', 'phone', 'company', 'origin', 'destination', 'destination_city', 'pallets_duration']);
     const mode = form.querySelector('select[name="transport_mode"]');
     if (mode && [...mode.options].some(o => o.value === '')) names.add('transport_mode');
     REQ[st.kind].forEach(n => names.add(n));
@@ -195,6 +195,8 @@
     switch (f.name) {
       case 'full_name': return 'name';
       case 'email': return 'email';
+      case 'phone': return 'phone';
+      case 'company': return 'company';
       case 'origin': { const l = labelOf(f); return l && /warehouse location/i.test(l.textContent) ? 'warehouse' : 'origin'; }
       case 'destination': return f.tagName === 'SELECT' ? 'country' : 'destination';
       case 'destination_city': return 'destination';
