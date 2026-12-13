@@ -77,8 +77,9 @@ dialog.onclick = e => {
   if(e.target===dialog && !dialog.matches(':hover')) dialog.close()
 }
 const quoteLabel = () => t('Get a quote','Teklif al')
-function quote(i) {
-  if(i!==undefined) quoteMode.selectedIndex = i+1
+const serviceModes = ['sea', 'road', 'air']
+function quote(mode) {
+  if(mode!==undefined) quoteMode.value = mode
   syncQuoteDetails()
   show(quoteLabel(),true)
 }
@@ -89,11 +90,11 @@ all('[data-quote]').forEach(btn => btn.onclick = () => {
 })
 all('[data-service]').forEach(btn => btn.onclick = () => {
   const i = Number(btn.dataset.service)
-  const svcCard = all('[data-service]').find(b => b !== btn && Number(b.dataset.service) === i && b.querySelector('img'))
-  const svcImg = btn.querySelector('img') || (svcCard && svcCard.querySelector('img'))
-  detail.innerHTML = '<img alt="" src="'+(svcImg ? svcImg.getAttribute('src') : photos[i].getAttribute('src'))+'"><p>'+(ui ? ui.descriptions[i] : et ? serviceET[i] : t(...services[i]))+'</p><button class="btn">'+quoteLabel()+icon('arrow')+'</button>'
-  detail.querySelector('button').onclick = () => quote(i)
-  show(tabs[i].textContent)
+  const card = $('article [data-service="'+i+'"]')
+  const src = card.querySelector('img').getAttribute('src')
+  detail.innerHTML = '<img alt="" src="'+src+'"><p>'+(ui ? ui.descriptions[i] : et ? serviceET[i] : t(...services[i]))+'</p><button class="btn">'+quoteLabel()+icon('arrow')+'</button>'
+  detail.querySelector('button').onclick = () => quote(serviceModes[i])
+  show(card.querySelector('span').textContent)
 })
 // Keep the country guide as the source. Only reverse the shipment endpoints.
 const originField = form.elements.origin
