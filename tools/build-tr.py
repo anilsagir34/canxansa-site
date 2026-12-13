@@ -21,6 +21,8 @@ extra = {
  'Total Gross Weight (kg)':'Toplam brüt ağırlık (kg)','Total Gross Weight (kg, optional)':'Toplam brüt ağırlık (kg, isteğe bağlı)','Vehicle Type':'Araç tipi'}
 for en,tr in extra.items():
     s=s.replace('>'+en+'<','>'+tr+'<').replace('>'+en+' (optional)<','>'+tr+' (isteğe bağlı)<')
+s=s.replace('placeholder="Loading city or address"','placeholder="Yükleme şehri veya adresi"')
+s=s.replace('placeholder="Unloading city or address"','placeholder="Boşaltma şehri veya adresi"')
 s=s.replace('e.g. required temperature or handling instructions','Örn. sıcaklık veya taşıma talimatları').replace('e.g.','Örn.')
 for en,tr in [('Sea freight','Deniz yolu'),('Air freight','Hava yolu'),('Road freight','Kara yolu'),('LCL shipment','LCL'),('FCL shipment','FCL'),('FTL shipment','FTL'),('LTL shipment','LTL'),('Special handling','Özel taşıma')]:
     s=s.replace('aria-label="'+en+' details"', 'aria-label="'+tr+' bilgileri"')

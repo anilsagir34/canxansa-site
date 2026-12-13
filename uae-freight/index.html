@@ -1067,9 +1067,9 @@
         </div>
       </div>
       <div class="form-group">
-        <label for="quote-destination">Destination</label>
+        <label for="quote-destination">Unloading place (country)</label>
           <select id="quote-destination" name="destination" required>
-          <option value="">Select destination...</option>
+          <option value="">Select unloading country</option>
           <option value="Türkiye">Türkiye</option>
           <option value="Saudi Arabia">Saudi Arabia</option>
           <option value="Qatar">Qatar</option>
@@ -1101,12 +1101,12 @@
       <input type="hidden" name="route" value="Freight from UAE">
       <div class="form-row">
         <div class="form-group">
-          <label for="quote-origin">Origin (Emirate)</label>
-          <input id="quote-origin" type="text" name="origin" placeholder="Dubai / Abu Dhabi / Sharjah..." required>
+          <label for="quote-origin">Loading place</label>
+          <input id="quote-origin" type="text" name="origin" placeholder="Loading place, e.g. Dubai or Abu Dhabi or Sharjah" required>
         </div>
         <div class="form-group">
-          <label for="quote-destination_city">Destination City</label>
-          <input id="quote-destination_city" type="text" name="destination_city" placeholder="Istanbul / Mumbai / Hamburg..." required>
+          <label for="quote-destination_city">Unloading place</label>
+          <input id="quote-destination_city" type="text" name="destination_city" placeholder="Unloading place, e.g. Istanbul or Mumbai or Hamburg" required>
         </div>
       </div>
       <div class="form-group">
@@ -1284,6 +1284,7 @@
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "84af88cb512e4afe921a0e56f09ee105"}'></script><!-- End Cloudflare Web Analytics -->
 <script src="/js/route-quote.js" defer></script>
 <script src="/js/quote-form-ui.js?v=20260918" defer></script>
+<script src="/js/quote-places.js?v=20261213a" defer></script>
 <script src="/js/form-funnel.js?v=20261213" defer></script>
 </body>
 </html>

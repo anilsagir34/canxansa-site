@@ -946,9 +946,9 @@
         </div>
       </div>
       <div class="form-group">
-        <label for="quote-destination">Destination</label>
+        <label for="quote-destination">Unloading place (country)</label>
         <select name="destination" required id="quote-destination">
-          <option value="">Select destination...</option>
+          <option value="">Select unloading country</option>
           <option value="China">China</option>
           <option value="USA">USA</option>
           <option value="Türkiye">Türkiye</option>
@@ -980,12 +980,12 @@
       <input type="hidden" name="route" value="Freight from Brazil">
       <div class="form-row">
         <div class="form-group">
-          <label for="quote-origin">Origin City (Brazil)</label>
-          <input type="text" name="origin" placeholder="São Paulo / Santos / Rio..." required id="quote-origin">
+          <label for="quote-origin">Loading place</label>
+          <input type="text" name="origin" placeholder="Loading place, e.g. São Paulo or Santos or Rio" required id="quote-origin">
         </div>
         <div class="form-group">
-          <label for="quote-destination_city">Destination City</label>
-          <input type="text" name="destination_city" placeholder="Shanghai / Rotterdam / Istanbul..." required id="quote-destination_city">
+          <label for="quote-destination_city">Unloading place</label>
+          <input type="text" name="destination_city" placeholder="Unloading place, e.g. Shanghai or Rotterdam or Istanbul" required id="quote-destination_city">
         </div>
       </div>
       <div class="form-group">
@@ -1162,6 +1162,7 @@
 
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "84af88cb512e4afe921a0e56f09ee105"}'></script><!-- End Cloudflare Web Analytics -->
 <script src="/js/quote-form-ui.js?v=20260918" defer></script>
+<script src="/js/quote-places.js?v=20261213a" defer></script>
 <script src="/js/form-funnel.js?v=20261213" defer></script>
 </body>
 </html>

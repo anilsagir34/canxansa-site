@@ -230,7 +230,7 @@
 <link rel="stylesheet" href="/home/style.css?v=a40ef3a">
 <link rel="stylesheet" href="/home/network.css">
 <script src="/home/language.js"></script>
-<script src="/home/app.js?v=a40ef3a" defer></script>
+<script src="/home/app.js?v=20261213a" defer></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0" aria-hidden="true">
@@ -581,8 +581,8 @@
         </div>
       </fieldset>
       </fieldset>
-      <label><span data-tr="Çıkış yeri">Origin</span><input name="origin" required></label>
-<label><span data-tr="Varış yeri">Destination</span><input name="destination" required></label>
+      <label><span data-tr="Yükleme yeri">Loading place</span><input placeholder="Loading city or address" name="origin" required></label>
+<label><span data-tr="Boşaltma yeri">Unloading place</span><input placeholder="Unloading city or address" name="destination" required></label>
 <label class="wide"><span data-tr="Yük türü, ağırlığı, ölçüleri ve tarihi">Cargo type, weight, dimensions and date</span><textarea name="cargo_details" required></textarea></label>
 <label><span data-tr="Ad soyad">Full name</span><input name="full_name" autocomplete="name" required></label>
 <label><span data-tr="Şirket">Company</span><input name="company" autocomplete="organization" required></label>
@@ -593,6 +593,7 @@
 <button type="submit" class="btn wide"><span data-tr="Talebi gönder">Send request</span><i data-icon="arrow"></i></button>
 </form></dialog>
 <script src="/cookie-consent.js?v=20261212" defer></script>
+<script src="/js/quote-places.js?v=20261213a" defer></script>
 <script src="/js/form-funnel.js?v=a40ef3a" defer></script>
 <script>
 if (location.hostname === 'canxansa.com') {

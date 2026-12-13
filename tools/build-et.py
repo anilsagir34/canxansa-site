@@ -37,6 +37,8 @@ s=re.sub(r' data-tr="([^"]*)">([^<]*)<',translate,s)
 s=re.sub(r'(<(?:label for|option value)="[^"]*">)([^<]+)<',lambda m:m[1]+escape(translations[unescape(m[2])])+'<',s)
 labels={'Menu':'Menüü','Previous':'Eelmine','Next':'Järgmine','Previous countries':'Eelmised riigid','Next countries':'Järgmised riigid','Close':'Sulge','Language / Dil':'Keel'}
 s=re.sub('aria-label="([^"]+)"',lambda m:'aria-label="'+labels.get(m[1],translations.get(m[1],m[1]))+'"',s)
+for hint in ['Loading city or address','Unloading city or address']:
+ s=s.replace('placeholder="'+hint+'"','placeholder="'+escape(translations[hint])+'"')
 s=s.replace('e.g. required temperature or handling instructions','nt vajalik temperatuur või käitlemisjuhised').replace('e.g.','nt')
 s=s.replace('href="/about/"','href="/et/about/"').replace('href="/estonia-turkey-freight/"','href="/et/estonia-turkey-freight/"').replace('href="/track/"','href="/track/?lang=et"')
 s=s.replace('<div class="atlas">','<p class="et-help">Riikide juhendid on inglise keeles. <a href="/et/estonia-turkey-freight/">Eesti ja Türgi veovõimalused eesti keeles</a></p>\n<div class="atlas">')

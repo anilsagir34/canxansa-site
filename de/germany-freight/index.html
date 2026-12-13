@@ -51,7 +51,7 @@
 <link rel="alternate" hreflang="x-default" href="https://canxansa.com/germany-freight/">
 <script src="/home/language.js"></script>
 <script src="/home/ui.js"></script>
-<script src="/home/app.js?v=a40ef3a" defer></script>
+<script src="/home/app.js?v=20261213a" defer></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0" aria-hidden="true">
@@ -253,8 +253,8 @@
         </div>
       </fieldset>
       </fieldset>
-      <label><span data-en="Origin">Abholort</span><input name="origin" required></label>
-<label><span data-en="Destination">Zielort</span><input name="destination" required></label>
+      <label><span data-en="Loading place">Beladestelle</span><input placeholder="Ort oder Adresse der Beladung" name="origin" required></label>
+<label><span data-en="Unloading place">Entladestelle</span><input placeholder="Ort oder Adresse der Entladung" name="destination" required></label>
 <label class="wide"><span data-en="Cargo type, weight, dimensions and date">Warenart, Gewicht, Maße und Datum</span><textarea name="cargo_details" required></textarea></label>
 <label><span data-en="Full name">Vor- und Nachname</span><input name="full_name" autocomplete="name" required></label>
 <label><span data-en="Company">Unternehmen</span><input name="company" autocomplete="organization" required></label>
@@ -265,6 +265,7 @@
 <button type="submit" class="btn wide"><span data-en="Send request">Anfrage senden</span><i data-icon="arrow"></i></button>
 </form></dialog>
 <script src="/cookie-consent.js?v=20261212" defer></script>
+<script src="/js/quote-places.js?v=20261213a" defer></script>
 <script src="/js/form-funnel.js?v=a40ef3a" defer></script>
 <script>
 if (location.hostname === 'canxansa.com') {

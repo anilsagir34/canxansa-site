@@ -100,11 +100,17 @@ const swap = document.createElement('button')
 swap.type = 'button'
 swap.className = 'wide swap-route'
 swap.textContent = {
-  en:'Swap origin and destination', tr:'Çıkış ve varışı değiştir', et:'Vaheta lähte- ja sihtkoht',
-  de:'Abhol- und Zielort tauschen', fr:'Inverser le départ et l’arrivée', ru:'Поменять пункты местами',
-  ar:'تبديل المنشأ والوجهة', pl:'Zamień miejsca nadania i odbioru',
-  it:'Inverti partenza e destinazione', es:'Intercambiar origen y destino'
-}[locale] || 'Swap origin and destination'
+  en:'Swap loading and unloading places',
+  tr:'Yükleme ve boşaltma yerlerini değiştir',
+  et:'Vaheta laadimis- ja mahalaadimiskoht',
+  de:'Be- und Entladestelle tauschen',
+  fr:'Inverser les lieux de chargement et de déchargement',
+  ru:'Поменять местами пункты погрузки и выгрузки',
+  ar:'تبديل مكاني التحميل والتفريغ',
+  pl:'Zamień miejsca załadunku i rozładunku',
+  it:'Inverti i luoghi di carico e scarico',
+  es:'Intercambiar los lugares de carga y descarga'
+}[locale] || 'Swap loading and unloading places'
 destinationField.closest('label').after(swap)
 swap.onclick = () => {
   const from = originField.value

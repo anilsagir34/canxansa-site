@@ -47,6 +47,8 @@ def home(lang,source,d):
  s=re.sub(r' data-tr="[^"]*">([^<]*)<',translate,s)
  s=re.sub(r'(<(?:label for|option value)="[^"]*">)([^<]+)<',lambda m:m[1]+escape(d[unescape(m[2])])+'<',s)
  s=re.sub('aria-label="([^"]+)"',lambda m:'aria-label="'+escape(d.get(m[1].replace(' countries',''),m[1]))+'"',s)
+ for hint in ['Loading city or address','Unloading city or address']:
+  s=s.replace('placeholder="'+hint+'"','placeholder="'+escape(d[hint])+'"')
  s=s.replace('e.g. required temperature or handling instructions',d['Special handling details']).replace('e.g.',d['eg'])
  s=s.replace('href="/track/"','href="/track/?lang='+lang+'"')
  s=s.replace('<div class="atlas">','<p class="et-help">'+headings[lang]+'</p>\n<div class="atlas">')
