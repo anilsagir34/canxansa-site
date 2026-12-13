@@ -89,7 +89,9 @@ all('[data-quote]').forEach(btn => btn.onclick = () => {
 })
 all('[data-service]').forEach(btn => btn.onclick = () => {
   const i = Number(btn.dataset.service)
-  detail.innerHTML = '<img alt="" src="'+photos[i].getAttribute('src')+'"><p>'+(ui ? ui.descriptions[i] : et ? serviceET[i] : t(...services[i]))+'</p><button class="btn">'+quoteLabel()+icon('arrow')+'</button>'
+  const svcCard = all('[data-service]').find(b => b !== btn && Number(b.dataset.service) === i && b.querySelector('img'))
+  const svcImg = btn.querySelector('img') || (svcCard && svcCard.querySelector('img'))
+  detail.innerHTML = '<img alt="" src="'+(svcImg ? svcImg.getAttribute('src') : photos[i].getAttribute('src'))+'"><p>'+(ui ? ui.descriptions[i] : et ? serviceET[i] : t(...services[i]))+'</p><button class="btn">'+quoteLabel()+icon('arrow')+'</button>'
   detail.querySelector('button').onclick = () => quote(i)
   show(tabs[i].textContent)
 })

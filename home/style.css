@@ -189,7 +189,7 @@ details[open] i{transform:rotate(180deg)}
 details input{background:white;margin-bottom:24px}
 .countries{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(155px,45%),1fr));gap:18px;padding-bottom:28px;font-size:15px}
 .countries a:hover{text-decoration:underline}
-@media(max-width:700px){.scene img:nth-child(2){object-position:76% center}.copy{padding-bottom:126px}.stepper{text-shadow:1px 1px 4px black}}
+@media(max-width:700px){.scene img:nth-child(1){object-position:76% center}.copy{padding-bottom:126px}.stepper{text-shadow:1px 1px 4px black}}
 .cards p,.steps p{color:#455568;font-size:clamp(15px,1.12vw,20px);line-height:1.65;font-weight:500}
 .cards p{margin:22px 0 16px}
 .cards article{display:flex;flex-direction:column}
