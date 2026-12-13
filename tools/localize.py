@@ -40,7 +40,7 @@ def home(lang,source,d):
  rtl=' dir="rtl"' if lang=='ar' else ''
  s=source.replace('<html lang="en">',f'<html lang="{lang}"{rtl} class="localized">').replace('id="lang">EN','id="lang">'+lang.upper())
  s=s.replace('en_GB',codes[lang])
- s=s.replace('<script src="/home/app.js"', '<script src="/home/ui.js"></script>\n<script src="/home/app.js"')
+ s=s.replace('<script src="/home/app.js', '<script src="/home/ui.js"></script>\n<script src="/home/app.js')
  def translate(m):
   key=unescape(m[1])
   return ' data-en="'+escape(key)+'">'+escape(d[key])+'<'
