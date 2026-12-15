@@ -1,0 +1,26 @@
+.guide .copy p{max-width:32em;text-wrap:pretty}
+.guide .copy p+p{margin-top:.7em}
+.guide .ctas{flex-wrap:wrap}
+.guide .scene img{object-position:65% center}
+.guide .route-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.guide .route-grid article{border-top:3px solid var(--orange);border-radius:0 0 18px 18px}
+.guide .route-grid h3{font-size:clamp(21px,1.6vw,32px)}
+.guide #ports{background:white}
+#ports dl{margin:0;border-top:1px solid var(--border)}
+#ports dl div{padding:18px 0;border-bottom:1px solid var(--border)}
+#ports dt{font-size:clamp(18px,1.42vw,26px);letter-spacing:-.025em;font-weight:800}
+#ports dd{margin:6px 0 0;color:#52606d;line-height:1.55}
+#ports a{display:inline-flex;align-items:center;gap:10px;font-weight:800}
+#ports svg{color:var(--orange)}
+footer .split a.btn{font-size:16px;letter-spacing:normal}
+footer .split a.btn:hover{color:white}
+@media(max-width:1150px){.guide .route-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){
+  .guide .scene img{object-position:72% center;height:50%}
+  .guide .scene:after{background:linear-gradient(#051726 50%,#051726ce 68%,#0517260a)}
+  .guide .copy{padding:36px 0 185px}
+  .guide .copy p{max-width:100%}
+  .guide .route-grid{grid-template-columns:1fr;gap:14px}
+  .guide .ctas .btn{gap:7px}
+  footer .split a:not(.btn){font-size:clamp(21px,6.5vw,26px)}
+}
