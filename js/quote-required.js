@@ -162,7 +162,8 @@
     el.setAttribute('aria-invalid', 'true'); el.setAttribute('aria-describedby', err.id);
   }
   function clearError(el) {
-    if (el._cxErr) el._cxErr.hidden = true;
+    // Rewriting an unchanged hidden attribute would retrigger the observer below forever.
+    if (el._cxErr && !el._cxErr.hidden) el._cxErr.hidden = true;
     el.removeAttribute('aria-invalid'); el.removeAttribute('aria-describedby');
   }
 
