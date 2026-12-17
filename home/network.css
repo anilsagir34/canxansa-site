@@ -75,7 +75,8 @@ html[lang=et] .guide h1{font-size:clamp(41px,5.6vw,104px)}
 
 /* Compact language menu and translated text, including Arabic. */
 .actions .drop{max-height:min(66svh,510px);overflow:auto;overscroll-behavior:contain}
-.actions .drop a{padding-block:10px}
+.actions .drop a{padding-block:10px;white-space:nowrap}
+.actions .drop a small{margin-inline-start:6px;font-size:12px;font-weight:500;color:#5c6b79}
 .actions .drop a[lang=ar]{direction:rtl;text-align:right}
 .localized .countries a,.localized h2,.localized h3,.localized .btn,.localized .more,.localized label{overflow-wrap:anywhere}
 .localized .ctas,.localized .map-bottom,.localized .more,.localized .legal{flex-wrap:wrap}
