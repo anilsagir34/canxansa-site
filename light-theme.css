@@ -220,6 +220,7 @@ body>nav .nav-hamburger span{background:white}
 body>nav .nav-track,body>nav .nav-cta{color:white;border-radius:50px;font:700 14px Manrope,sans-serif;text-transform:none;letter-spacing:0}
 body>nav .nav-cta{background:white;color:#081b2c;border-color:white}
 body>nav :is(.nav-link,.switch-lang):hover{color:#ff844d}
+body>nav .nav-center .nav-link[aria-current="page"]{color:#ff641f}
 body>nav .nav-cta:hover{background:var(--orange);color:#fff}
 body>nav .nav-track:hover{background:white;color:#071b2d}
 body :is(.form-submit,.btn-primary,.btn-line,.btn-ghost,.qf-submit,.subscribe-btn,.btn-submit,.submit-btn){border-radius:50px;font-family:Manrope,Arial,sans-serif;letter-spacing:0;text-transform:none;font-weight:750}
