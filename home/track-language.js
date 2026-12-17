@@ -9,7 +9,7 @@
   lang.href='/track/?lang=en'
   lang.textContent='EN'
   const labels = ui ? {
-    ...ui, Corridors:ui['Trade lanes'], Process:ui['How it works'], About:ui['About us'], Signals:ui.Insights,
+    ...ui, Process:ui['How it works'], About:ui['About us'],
     'Get a Quote':ui['Get a quote'], 'Track Shipment':ui['Track shipment'],
     'Enter your CANXANSA reference number to see the real-time status of your cargo.':ui.enter,
     'Check your reference number and try again. Use the tracking number provided in your shipping confirmation.':ui.retry,
@@ -18,8 +18,8 @@
     'Air Freight':ui['Air freight'],'Sea Freight':ui['Sea freight'],'Road Freight':ui['Road freight'],
     'How It Works':ui['How it works'],'Terms & Conditions':ui.Terms,'Privacy Policy':ui['Privacy policy'],'Cookie Settings':ui['Cookie preferences']
   } : et ? {
-    'Countries':'Riigid','Services':'Teenused','Corridors':'Veosuunad','Process':'Veoprotsess','Contact':'Kontakt',
-    'About':'Meist','Signals':'Uudised','Get a Quote':'Küsi pakkumist','Home':'Avaleht','Track Shipment':'Saadetise jälgimine',
+    'Countries':'Riigid','Services':'Teenused','Trade lanes':'Veosuunad','Process':'Veoprotsess','Contact':'Kontakt',
+    'About':'Meist','About us':'Meist','Insights':'Uudised','Get a Quote':'Küsi pakkumist','Home':'Avaleht','Track Shipment':'Saadetise jälgimine',
     'TRACK YOUR':'SAADETISE','SHIPMENT':'JÄLGIMINE','Track':'Jälgi',
     'Enter your CANXANSA reference number to see the real-time status of your cargo.':'Saadetise oleku vaatamiseks sisesta oma CANXANSA jälgimisnumber.',
     'Mode':'Veoviis','Cargo':'Kaup','Shipper':'Saatja','Consignee':'Saaja',
@@ -31,8 +31,8 @@
     'Air Freight':'Õhuvedu','Sea Freight':'Merevedu','Road Freight':'Maanteeveod','Warehousing':'Laoteenused',
     'How It Works':'Kuidas see toimib','Company':'Ettevõte','FAQ':'Korduma kippuvad küsimused','Terms & Conditions':'Tingimused','Privacy Policy':'Privaatsuspoliitika','Cookie Settings':'Küpsiste seaded'
   } : {
-    'Countries':'Ülkeler','Services':'Hizmetler','Corridors':'Rotalar','Process':'Taşıma süreci','Contact':'İletişim',
-    'About':'Hakkımızda','Signals':'Sektör haberleri','Get a Quote':'Teklif al','Home':'Ana sayfa','Track Shipment':'Gönderi takibi',
+    'Countries':'Ülkeler','Services':'Hizmetler','Trade lanes':'Rotalar','Process':'Taşıma süreci','Contact':'İletişim',
+    'About':'Hakkımızda','About us':'Hakkımızda','Insights':'Sektör haberleri','Get a Quote':'Teklif al','Home':'Ana sayfa','Track Shipment':'Gönderi takibi',
     'TRACK YOUR':'GÖNDERİ','SHIPMENT':'TAKİBİ','Track':'Sorgula',
     'Enter your CANXANSA reference number to see the real-time status of your cargo.':'Gönderinizin son durumunu öğrenmek için Canxansa takip numaranızı girin.',
     'Mode':'Taşıma türü','Cargo':'Yük','Shipper':'Gönderen','Consignee':'Alıcı',
