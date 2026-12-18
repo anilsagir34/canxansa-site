@@ -70,25 +70,9 @@ def home(lang,source,d):
 def germany(s):
  base='/germany-freight/'
  path='/de'+base
- tr='/tr'+base
- links={'en':base,'tr':tr,'de':path,'x-default':base}
- tags=''.join(f'<link rel="alternate" hreflang="{l}" href="{site}{u}">\n' for l,u in links.items())
- for lang in ['en','tr']:
-  p=page(links[lang])
-  t=p.read_text()
-  if 'hreflang="de"' not in t:
-   t=t.replace('<script src="/home/language.js">',f'<link rel="alternate" hreflang="de" href="{site}{path}">\n<script src="/home/language.js">')
-   option=f'<a lang="de" hreflang="de" href="{path}">Deutsch</a>'
-   if lang=='en':
-    t=t.replace('<div class="nav-right">','<div class="nav-right">'+option.replace('<a ','<a class="switch-lang" ' ).replace('Deutsch','DE'),1)
-   else:t=t.replace('>Türkçe</a>','>Türkçe</a>'+option,1)
-   p.write_text(t)
  head=s[:s.index('<main>')]
- head=re.sub(r'<link [^>]*rel="alternate"[^>]*>\n','',head).replace('<script src="/home/language.js">',tags+'<script src="/home/language.js">')
  header=s[s.index('<header>'):s.index('</header>')+9]
  header=re.sub('<div class="group"><button class="opener" aria-expanded="false"><span.*?</div></div>','<a href="#services">Leistungen</a>',header,flags=re.S)
- menu=''.join(f'<a lang="{l}" hreflang="{l}" href="{links[l]}">{n}</a>' for l,n in [('en','English'),('tr','Türkçe'),('de','Deutsch')])
- header=re.sub('<div class="drop">.*?</div>','<div class="drop">'+menu+'</div>',header,flags=re.S)
  header=header.replace('href="#top"','href="/de/"').replace('href="#','href="/de/#').replace('href="/de/#reach"','href="#reach"')
  footer=s[s.index('<footer id="contact">'):].replace('href="#coverage"','href="/de/#coverage"').replace('href="#how"','href="/de/#how"')
  intro='Wir organisieren Transporte von und nach Deutschland. Vergleichen Sie Teil- und Komplettladungen, Seefracht und Luftfracht für Ihre Sendung.'
@@ -125,13 +109,18 @@ def build():
  extra=''.join(f'<a data-locale lang="{l}" hreflang="{l}" href="/{l}/">{n}</a>' for l,n in languages.items())
  for path in ['/','/tr/','/et/']+['/'+l+'/' for l in languages]:
   p=page(path)
-  t=p.read_text().replace('<link rel="alternate" hreflang="x-default"',tags+'<link rel="alternate" hreflang="x-default"').replace('>Eesti</a></div>', '>Eesti</a>'+extra+'</div>')
+  t=re.sub(r'<link data-locale rel="alternate"[^>]+>\n','',p.read_text())
+  t=t.replace('<link rel="alternate" hreflang="x-default"',tags+'<link rel="alternate" hreflang="x-default"').replace('>Eesti</a></div>', '>Eesti</a>'+extra+'</div>')
   p.write_text(t)
  germany(page('/de/').read_text())
+ import corridors
+ guides=corridors.build(page,site,metadata)
  p=root/'sitemap.xml'
  xml=p.read_text()
- for path in ['/'+l+'/' for l in languages]+['/de/germany-freight/']:
-  if site+path+'<' not in xml:xml=xml.replace('</urlset>',f'  <url><loc>{site}{path}</loc></url>\n</urlset>')
+ for path in ['/'+l+'/' for l in languages]+list(guides):
+  if site+path+'<' not in xml:
+   stamp='<lastmod>2026-12-18</lastmod>' if path in guides else ''
+   xml=xml.replace('</urlset>',f'  <url><loc>{site}{path}</loc>{stamp}</url>\n</urlset>')
  p.write_text(xml)
 if __name__=='clean':clean()
-else:build()
+elif __name__=='__main__':build()
