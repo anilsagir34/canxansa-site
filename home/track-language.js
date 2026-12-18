@@ -3,7 +3,7 @@
  const ui=window.cxUI?.[locale]
  if(ui || ['et','tr'].includes(locale)){
   const et=document.documentElement.lang==='et'
-  document.title=ui?ui['Track shipment']+' | CANXANSA':et?'Saadetise jälgimine | CANXANSA Logistics':'Gönderi takibi | CANXANSA Lojistik'
+  document.title=ui?ui['Track shipment']+' | CANXANSA':et?'Saadetise jälgimine | CANXANSA':'Gönderi takibi | CANXANSA'
   const lang=document.querySelector('.switch-lang')
   lang.hreflang='en'
   lang.href='/track/?lang=en'
@@ -34,7 +34,7 @@
     'Countries':'Ülkeler','Services':'Hizmetler','Trade lanes':'Rotalar','Process':'Taşıma süreci','Contact':'İletişim',
     'About':'Hakkımızda','About us':'Hakkımızda','Insights':'Sektör haberleri','Get a Quote':'Teklif al','Home':'Ana sayfa','Track Shipment':'Gönderi takibi',
     'TRACK YOUR':'GÖNDERİ','SHIPMENT':'TAKİBİ','Track':'Sorgula',
-    'Enter your CANXANSA reference number to see the real-time status of your cargo.':'Gönderinizin son durumunu öğrenmek için Canxansa takip numaranızı girin.',
+    'Enter your CANXANSA reference number to see the real-time status of your cargo.':'Gönderinizin son durumunu öğrenmek için CANXANSA takip numaranızı girin.',
     'Mode':'Taşıma türü','Cargo':'Yük','Shipper':'Gönderen','Consignee':'Alıcı',
     'Shipment not found.':'Gönderi bulunamadı.',
     'Check your reference number and try again. Use the tracking number provided in your shipping confirmation.':'Gönderi onayınızdaki takip numarasını kontrol edip tekrar deneyin.',

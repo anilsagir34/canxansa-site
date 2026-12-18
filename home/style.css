@@ -63,7 +63,7 @@ h1 b{font-weight:800}
 .tabs svg{width:1.6em;height:1.6em}
 .tabs button[aria-pressed=true],.tabs button:hover{color:white;border-color:var(--orange)}
 .tabs button[aria-pressed=true] svg{color:var(--orange)}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);padding:clamp(36px,3.4vw,70px) var(--pad);background:white}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);padding:clamp(36px,3.4vw,70px) var(--pad);background:white}
 .stats>div{display:flex;align-items:center;justify-content:center;gap:1.45vw;font-size:clamp(34px,2.85vw,58px);line-height:1.15;font-weight:800;letter-spacing:-.05em}
 .stats>div+div{border-left:1px solid var(--border)}
 .stats svg{color:var(--orange);stroke-width:1.45;width:1.13em;height:1.13em}
@@ -133,7 +133,7 @@ nav .drop{position:static;box-shadow:none;padding-bottom:0}
 .stats{grid-template-columns:1fr 1fr;row-gap:30px}
 .stats>div{gap:16px}
 .stats>div>div{width:140px}
-.stats>div:nth-child(3){border:0}
+.stats>div:nth-child(3){border:0;grid-column:1/-1}
 .line{width:55px}
 .tabs button{font-size:14px}
 .cards{gap:10px}

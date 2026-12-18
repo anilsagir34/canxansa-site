@@ -1,0 +1,308 @@
+{
+  "ae": {
+    "description": "Dubai, Jebel Ali ve Abu Dabi üzerinden Türkiye sevkiyatlarını planlıyoruz. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "intro": "Dubai, Jebel Ali ve Abu Dabi üzerinden Türkiye sevkiyatlarını planlıyoruz. Yükün serbest bölgede mi yoksa ana kara gümrük sahasında mı bulunduğunu bildirin; işlemler buna göre farklılaşır. Türkiye ile BAE arasında kara, deniz ve hava seçenekleri değerlendirilir. Sharjah, Khor Fakkan, Fujairah ve JAFZA bağlantılı yükler de planlanabilir.",
+    "region": "mena",
+    "title": "BAE – Türkiye Nakliye: Kara, Deniz, Hava | CANXANSA"
+  },
+  "at": {
+    "description": "Viyana ve Linz çıkışlı yüklerde kara yolu ile Adriyatik limanları üzerinden deniz taşımacılığını karşılaştırın. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "intro": "Viyana ve Linz çıkışlı yüklerde kara yolu ile Adriyatik limanları üzerinden deniz taşımacılığını karşılaştırabilirsiniz. Deniz yolu seçeneğinde, yükün limana kadar taşınmasının fiyata dahil olup olmadığını kontrol edin. Acil yükler için hava kargo da planlanabilir.",
+    "region": "eu",
+    "title": "Avusturya – Türkiye Nakliye: Kara, Deniz, Hava | CANXANSA"
+  },
+  "bd": {
+    "description": "Chittagong ve Mongla limanları ile Dakka hava kargo bağlantısını teslim takviminize göre karşılaştırın. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "intro": "Chittagong ve Mongla limanları ile Dakka hava kargo bağlantısını teslim takviminize göre karşılaştırabilirsiniz. Tekstil sevkiyatlarında koli ölçüleri ve hazır olma tarihi planlamayı kolaylaştırır.",
+    "region": "overseas",
+    "title": "Bangladeş – Türkiye Nakliye: Deniz ve Hava | CANXANSA"
+  },
+  "be": {
+    "description": "Anvers çıkışlı konteyner ile Brüksel ve Liège çıkışlı hava kargo için alım adresini ve varış tarihini belirtin. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "intro": "Anvers çıkışlı konteynerler ile Brüksel ve Liège çıkışlı hava kargo için alım adresini ve varış tarihini belirtin. Teslimin terminalde mi yoksa kapıda mı yapılacağını birlikte netleştiririz. Kara yolunda komple ya da parsiyel araç seçenekleri sunulur.",
+    "region": "eu",
+    "title": "Belçika – Türkiye Nakliye: Kara, Deniz, Hava | CANXANSA"
+  },
+  "bg": {
+    "description": "Sofya ve Filibe çıkışlı yüklerde Kapıkule üzerinden kara yolu ya da Burgaz’dan deniz yolu. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "intro": "Sofya ve Filibe çıkışlı yüklerde Kapıkule üzerinden kara yolu, kıyı bölgelerinde Burgaz bağlantılı deniz yolu değerlendirilebilir. Sınır işlemleri için evrakın hazır olacağı tarihi belirtin.",
+    "region": "eu",
+    "title": "Bulgaristan – Türkiye Nakliye: Kara, Deniz, Hava | CANXANSA"
+  },
+  "br": {
+    "description": "Santos ve Paranaguá üzerinden deniz, São Paulo üzerinden hava kargo planlanabilir. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "intro": "Santos ve Paranaguá üzerinden deniz, São Paulo üzerinden hava kargo planlanabilir. Türkiye teslimi için aktarma limanını ve iç taşıma dahil toplam süreyi teklif aşamasında teyit edin.",
+    "region": "overseas",
+    "title": "Brezilya – Türkiye Nakliye: Deniz ve Hava | CANXANSA"
+  },
+  "ca": {
+    "description": "Vancouver ve Montreal limanları ile Toronto hava kargo bağlantısını karşılaştırın. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "intro": "Vancouver ve Montreal limanları ile Toronto hava kargo bağlantısını karşılaştırabilirsiniz. Kanada içindeki mesafeler uzun olduğu için depodan alım ve terminale teslim ayrı değerlendirilir.",
+    "region": "overseas",
+    "title": "Kanada – Türkiye Nakliye: Deniz ve Hava | CANXANSA"
+  },
+  "ch": {
+    "description": "Zürih, Basel ve Cenevre çıkışlı yüklerde sınır işlemleri ile araç programını birlikte planlayın. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "intro": "Zürih, Basel ve Cenevre çıkışlı yüklerde sınır işlemlerini ve araç programını birlikte planlıyoruz. Cenova üzerinden deniz yolu seçeneğinde, limana kadar olan taşıma ayrıca hesaplanır. Acil yükler için hava kargo da planlanabilir.",
+    "region": "non_eu",
+    "title": "İsviçre – Türkiye Nakliye: Kara, Deniz, Hava | CANXANSA"
+  },
+  "cn": {
+    "description": "Şanghay, Ningbo ve Guangzhou çıkışlı yüklerde deniz yolu, hava kargo ve Orta Koridor demir yolunu karşılaştırın. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "intro": "Şanghay, Ningbo ve Guangzhou çıkışlı yüklerde deniz, hava ve Orta Koridor üzerinden demir yolu seçeneklerini karşılaştırabilirsiniz. Tedarikçiyle anlaştığınız teslim şekli, Çin’deki iç taşımanın kapsamını belirler. Çin çıkışlı yükler için Türkiye üzerinden farklı taşıma türlerini birleştiren rotalar da planlıyoruz. Ayrıntılar için Orta Koridor rehberine bakabilirsiniz.",
+    "region": "overseas",
+    "title": "Çin – Türkiye Nakliye: Deniz, Hava, Demir Yolu | CANXANSA"
+  },
+  "cz": {
+    "description": "Prag, Ostrava ve Brno çıkışlı yüklerde kara yolu ile Koper veya Hamburg aktarmalı deniz yolunu karşılaştırın. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "intro": "Prag, Ostrava ve Brno çıkışlı yüklerde Türkiye’ye kara yolu ile Koper ya da Hamburg aktarmalı deniz taşımacılığını karşılaştırabilirsiniz. Fabrikanın çalışma saatleri araç planını etkiler; yükleme saatlerini teklif öncesinde paylaşın.",
+    "region": "eu",
+    "title": "Çekya – Türkiye Nakliye: Kara, Deniz, Hava | CANXANSA"
+  },
+  "de": {
+    "description": "Hamburg ve Bremerhaven deniz yükleri, Frankfurt hava kargo, Duisburg ise demir yolu için öne çıkar. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "intro": "Almanya ile Türkiye arasında kara, deniz ve hava yolu seçeneklerini birlikte değerlendiriyoruz. Kara yolunda palet ölçülerini ve istif durumunu paylaşırsanız parsiyel ile komple araç arasındaki farkı görebilirsiniz. Deniz yüklerinde Hamburg ve Bremerhaven, hava kargoda Frankfurt öne çıkar. Duisburg ise demir yolu bağlantıları için önemli bir merkezdir. Münih çevresindeki yükler de aynı plan içinde değerlendirilebilir. Türkiye’de teslim noktası olarak İstanbul, İzmir ve Mersin kullanılır.",
+    "region": "eu",
+    "title": "Almanya – Türkiye Nakliye: Kara, Deniz, Hava | CANXANSA"
+  },
+  "dk": {
+    "description": "Aarhus limanı, Kopenhag ve Padborg çıkışlı gönderiler için yükleme noktasını belirtin. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "intro": "Aarhus limanı, Kopenhag ve Padborg çıkışlı gönderiler için yükleme noktasını belirtin. Ada ile ana kara arasındaki bağlantılar araç rotasını ve alım saatini etkileyebilir. Kara, deniz ve hava seçenekleri yükleme adresine göre karşılaştırılır.",
+    "region": "eu",
+    "title": "Danimarka – Türkiye Nakliye: Kara, Deniz, Hava | CANXANSA"
+  },
+  "ee": {
+    "description": "Tallinn Havalimanı, Muuga ve Paldiski üzerinden Türkiye bağlantılarını planlıyoruz. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "intro": "CANXANSA Tallinn merkezli olduğu için Estonya–Türkiye hattı bizim için ayrı bir öneme sahip. Tallinn Havalimanı, Muuga ve Paldiski üzerinden Türkiye bağlantılarını planlıyoruz. Estonya’daki ihracat işlemlerini teklife ekleyebilir ve Türkiye’deki gümrük müşavirinizle teslim sürecini koordine edebiliriz. Kara, deniz ve hava seçenekleri yükün hacmine ve teslim tarihine göre karşılaştırılır.",
+    "region": "eu",
+    "title": "Estonya – Türkiye Nakliye: Kara, Deniz, Hava | CANXANSA"
+  },
+  "eg": {
+    "description": "Türkiye ile Mısır arasında İskenderiye ve Port Said üzerinden konteyner, Kahire’ye hava kargo planlıyoruz. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "intro": "Türkiye ile Mısır arasında İskenderiye ve Port Said üzerinden tam ya da parsiyel konteyner (FCL ve LCL), Kahire için hava kargo seçeneklerini planlıyoruz. Teslim adresini ve ithalat belgelerinin durumunu belirtin.",
+    "region": "mena",
+    "title": "Mısır – Türkiye Nakliye: Deniz ve Hava | CANXANSA"
+  },
+  "es": {
+    "description": "Barselona, Valensiya ve Algeciras çıkışlı yükler için fabrikanın posta kodunu paylaşın. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "intro": "Barselona, Valensiya ve Algeciras çıkışlı yüklerde fabrikanın posta kodunu paylaşın. Limana olan mesafe, Türkiye hattında kara yolu ile deniz yolu arasındaki seçimi etkiler. Madrid çevresindeki yükler için de kara ve hava seçenekleri birlikte değerlendirilir.",
+    "region": "eu",
+    "title": "İspanya – Türkiye Nakliye: Kara, Deniz, Hava | CANXANSA"
+  },
+  "fi": {
+    "description": "Helsinki, Helsinki-Vantaa ve HaminaKotka bağlantılı yüklerde feribotlu kara yolu ile hava kargoyu karşılaştırın. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "intro": "Helsinki, Helsinki-Vantaa ve HaminaKotka bağlantılı yüklerde feribotlu kara yolu ile hava kargoyu karşılaştırabilirsiniz. Acil gönderilerde havalimanının kabul saatini ayrıca kontrol etmek gerekir. Deniz yolunda Helsinki çıkışı da değerlendirilebilir.",
+    "region": "eu",
+    "title": "Finlandiya – Türkiye Nakliye: Kara, Deniz, Hava | CANXANSA"
+  },
+  "fr": {
+    "description": "Paris Charles de Gaulle çıkışlı hava kargoyu, Le Havre ve Marsilya üzerinden deniz taşımacılığını planlıyoruz. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "intro": "Fransa ile Türkiye arasında Paris Charles de Gaulle çıkışlı hava kargoyu, Le Havre ve Marsilya üzerinden deniz taşımacılığını ve kara yolu seçeneklerini planlıyoruz. Düzenli sevkiyatlarda haftalık palet sayısını ve alım günlerini paylaşırsanız araç planı buna göre yapılabilir. Farklı tedarikçilerden gelen yükler tek sevkiyatta birleştirilebilir.",
+    "region": "eu",
+    "title": "Fransa – Türkiye Nakliye: Kara, Deniz, Hava | CANXANSA"
+  },
+  "gb": {
+    "description": "Londra Heathrow, Felixstowe ve Southampton üzerinden taşıma seçeneklerini planlıyoruz. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "intro": "Londra Heathrow, Felixstowe ve Southampton üzerinden kara, deniz ve hava seçeneklerini planlıyoruz. Birleşik Krallık ile Türkiye arasındaki yüklerde ihracat ve ithalat işlemlerinden kimin sorumlu olduğunu baştan belirtin. Bu bilgi, sınırda bekleme yaşanmaması için evrakın zamanında hazırlanmasını sağlar. Birmingham çevresindeki yükler de aynı plan içinde değerlendirilebilir.",
+    "region": "non_eu",
+    "title": "Birleşik Krallık Taşımacılığı | CANXANSA"
+  },
+  "gr": {
+    "description": "Atina, Pire ve Selanik çıkışlı yüklerde İpsala üzerinden kara yolu ile deniz bağlantılarını karşılaştırın. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "intro": "Atina, Pire ve Selanik çıkışlı yüklerde İpsala üzerinden kara yolu ile deniz bağlantılarını karşılaştırabilirsiniz. Ada çıkışlı yüklerde ilk feribot bağlantısını da hesaba katın.",
+    "region": "eu",
+    "title": "Yunanistan – Türkiye Nakliye: Kara, Deniz, Hava | CANXANSA"
+  },
+  "hr": {
+    "description": "Zagreb ve çevresinden kara yolu, Rijeka ve Ploče üzerinden deniz yolu seçeneklerini karşılaştırabilirsiniz. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "intro": "Zagreb ve çevresinden kara yolu, Rijeka ve Ploče üzerinden deniz yolu seçeneklerini karşılaştırabilirsiniz. Transit ülkeler ve sınır geçişleri yük bilgilerine göre netleşir.",
+    "region": "eu",
+    "title": "Hırvatistan – Türkiye Nakliye: Kara, Deniz, Hava | CANXANSA"
+  },
+  "hu": {
+    "description": "Budapeşte, Záhony ve Győr çıkışlı yüklerde kara yolu ile Koper üzerinden deniz yolunu karşılaştırın. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "intro": "Budapeşte, Záhony ve Győr çıkışlı yükler için kara yolu ile Koper bağlantılı konteyner seçeneklerini karşılaştırabilirsiniz. Birden fazla tesisten yükleme yapılacaksa her adresin hazır olma tarihini ayrı ayrı belirtin.",
+    "region": "eu",
+    "title": "Macaristan – Türkiye Nakliye: Kara, Deniz, Hava | CANXANSA"
+  },
+  "ie": {
+    "description": "Dublin, Cork veya Rosslare çıkışlı yüklerde feribot ve kara yolu bağlantıları birlikte planlanır. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "intro": "Dublin, Cork ve Rosslare çıkışlı yüklerde feribot ve kara yolu bağlantıları birlikte planlanır. Teslim tarihini belirlerken limana kabul ve aktarma saatlerini de dikkate alın. Deniz ve hava seçenekleri de karşılaştırılabilir.",
+    "region": "eu",
+    "title": "İrlanda – Türkiye Nakliye: Kara, Deniz, Hava | CANXANSA"
+  },
+  "in": {
+    "description": "Mumbai ve Chennai limanlarından tam veya parsiyel konteyner, Delhi’den hava kargo seçeneklerini değerlendirin. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "intro": "Mumbai ve Chennai limanlarından tam ya da parsiyel konteyner (FCL ve LCL), Delhi’den hava kargo seçeneklerini değerlendirebilirsiniz. Parsiyel yüklerde toplam hacmi ve varış terminalindeki işlem masraflarını birlikte kontrol edin.",
+    "region": "overseas",
+    "title": "Hindistan – Türkiye Nakliye: Deniz ve Hava | CANXANSA"
+  },
+  "iq": {
+    "description": "Türkiye–Irak arası Bağdat ve Erbil teslimleri için Habur üzerinden kara yolu, hava ve deniz yolu. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "intro": "Türkiye ile Irak arasında Bağdat ve Erbil teslimleri için Habur bağlantılı kara yolu, hava ve deniz seçeneklerini değerlendiriyoruz. Basra teslimleri deniz yolu ile planlanabilir. Geçiş durumu ve teslim noktası yükleme öncesinde teyit edilir.",
+    "region": "mena",
+    "title": "Irak – Türkiye Nakliye: Kara, Deniz, Hava | CANXANSA"
+  },
+  "it": {
+    "description": "Cenova, La Spezia ve Trieste çıkışlı deniz yüklerini kara yolu seçenekleriyle karşılaştırın. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "intro": "Cenova, La Spezia ve Trieste çıkışlı deniz yüklerini kara yolu seçenekleriyle karşılaştırabilirsiniz. Makine taşımalarında sandık ölçülerini ve yükleme için vinç gerekip gerekmediğini teklif öncesinde bildirin. Bu bilgiler araç tipini ve yükleme planını doğrudan etkiler. Milano çevresinden çıkan acil yüklerde hava kargo da değerlendirilebilir.",
+    "region": "eu",
+    "title": "İtalya – Türkiye Nakliye: Kara, Deniz, Hava | CANXANSA"
+  },
+  "jp": {
+    "description": "Tokyo, Yokohama ve Nagoya çıkışlı yüklerde deniz taşımacılığı ile acil hava kargoyu karşılaştırın. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "intro": "Tokyo, Yokohama ve Nagoya çıkışlı yüklerde deniz taşımacılığını acil hava kargo ile karşılaştırabilirsiniz. Yedek parça gönderilerinde ambalaj dahil ölçüleri ve son teslim tarihini belirtin.",
+    "region": "overseas",
+    "title": "Japonya – Türkiye Nakliye: Deniz ve Hava | CANXANSA"
+  },
+  "kr": {
+    "description": "Busan ve Gwangyang limanları deniz taşımacılığı, Incheon ise hava kargo için önemli çıkış noktalarıdır. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "intro": "Busan ve Gwangyang limanları deniz taşımacılığı, Incheon ise hava kargo için önemli çıkış noktalarıdır. Fabrikadan alım dahil bir teklif için yükleme adresini paylaşın.",
+    "region": "overseas",
+    "title": "Güney Kore – Türkiye Nakliye: Deniz ve Hava | CANXANSA"
+  },
+  "kz": {
+    "description": "Kazakistan ve Özbekistan çıkışlı Avrupa yüklerinde Hazar geçişi, demir yolu ve Türkiye üzerinden kara yolu. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "heading": "Orta Asya’dan Avrupa’ya Türkiye üzerinden taşıma",
+    "intro": "Kazakistan ve Özbekistan çıkışlı Avrupa yükleri için Hazar geçişini, demir yolunu ve Türkiye üzerinden kara yolu bağlantılarını birlikte değerlendiriyoruz. Almatı, Aktau, Taşkent ve İstanbul bu rotalarda öne çıkan bağlantı noktalarıdır. Aktarma ve feribot programları sevkiyat tarihinde doğrulanır. Bu nedenle yükleme tarihini ve yükün hazır olacağı yeri teklif öncesinde paylaşın.",
+    "title": "Orta Asya – Avrupa Nakliye: Türkiye Üzerinden | CANXANSA"
+  },
+  "lt": {
+    "description": "Klaipėda limanı, Vilnius ve Kaunas çıkışlı yüklerde Baltık deniz bağlantıları ile kara yolunu karşılaştırın. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "intro": "Klaipėda limanı, Vilnius ve Kaunas çıkışlı yüklerde Baltık deniz bağlantıları ile kara yolunu karşılaştırabilirsiniz. Parsiyel yüklerde istiflenebilirlik, araçta gereken alanı değiştirir.",
+    "region": "eu",
+    "title": "Litvanya – Türkiye Nakliye: Kara, Deniz, Hava | CANXANSA"
+  },
+  "lv": {
+    "description": "Riga, Ventspils ve Liepāja üzerinden deniz yolu veya Baltık kara yolu bağlantıları planlanabilir. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "intro": "Riga, Ventspils ve Liepāja üzerinden deniz yolu ya da Baltık kara yolu bağlantıları planlanabilir. Yükleme şehrini ve Türkiye’deki teslim noktasını birlikte paylaşın.",
+    "region": "eu",
+    "title": "Letonya – Türkiye Nakliye: Kara, Deniz, Hava | CANXANSA"
+  },
+  "mx": {
+    "description": "Manzanillo ve Veracruz farklı kıyılarda yer alır. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "intro": "Manzanillo ve Veracruz farklı kıyılarda yer alır. Meksika çıkışlı yüklerde fabrika adresini ve varış ülkesini paylaşırsanız kara bağlantısı ile deniz rotasını birlikte karşılaştırırız. Acil yükler için hava kargo da planlanabilir.",
+    "region": "overseas",
+    "title": "Meksika – Türkiye Nakliye: Deniz ve Hava | CANXANSA"
+  },
+  "ng": {
+    "description": "Lagos çevresindeki Apapa, Tin Can Island ve Lekki terminallerinde yükün bulunduğu noktayı belirtin. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "intro": "Lagos çevresindeki Apapa, Tin Can Island ve Lekki terminallerinde yükün hangi noktada bulunduğunu belirtin. Liman masraflarının ve son teslimatın teklif kapsamında olup olmadığını ayrıca kontrol edin.",
+    "region": "overseas",
+    "title": "Nijerya – Türkiye Nakliye: Deniz ve Hava | CANXANSA"
+  },
+  "nl": {
+    "description": "Rotterdam limanından konteyner, Schiphol’den hava kargo ve Türkiye’ye kara yolunu karşılaştırın. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "intro": "Rotterdam limanından konteyner, Schiphol’den hava kargo ya da Türkiye’ye kara yolu planlarken yükün terminalden mi yoksa tedarikçi adresinden mi alınacağını belirtin; iç taşıma maliyeti buna göre değişir. Amsterdam çevresindeki tedarikçilerden yapılan alımlar da aynı sevkiyata bağlanabilir.",
+    "region": "eu",
+    "title": "Hollanda – Türkiye Nakliye: Kara, Deniz, Hava | CANXANSA"
+  },
+  "no": {
+    "description": "Oslo, Bergen ve Stavanger çıkışlı yüklerde liman veya feribot bağlantısını alım adresine göre seçiyoruz. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "intro": "Oslo, Bergen ve Stavanger çıkışlı yüklerde liman ya da feribot bağlantısını alım adresine göre seçiyoruz. Türkiye sevkiyatında ihracat evrakının hazır olacağı tarihi paylaşın; araç ve sefer planı buna göre yapılır. Acil yükler için hava kargo da planlanabilir.",
+    "region": "non_eu",
+    "title": "Norveç – Türkiye Nakliye: Kara, Deniz, Hava | CANXANSA"
+  },
+  "pk": {
+    "description": "Karaçi ve Port Qasim limanları üzerinden deniz yolu ile Lahor çıkışlı hava kargo seçeneklerini değerlendirin. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "intro": "Karaçi ve Port Qasim limanları üzerinden deniz yolu ile Lahor çıkışlı hava kargo seçeneklerini değerlendirebilirsiniz. Demir yolu seferleri dönemsel olduğu için sefer bulunup bulunmadığını teklif aşamasında teyit ederiz.",
+    "region": "overseas",
+    "title": "Pakistan – Türkiye Nakliye: Deniz ve Hava | CANXANSA"
+  },
+  "pl": {
+    "description": "Varşova çevresinden kara yolu ile Gdańsk ve Gdynia üzerinden deniz taşımacılığını karşılaştırın. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "intro": "Varşova çevresindeki yükler için kara yolu ile Gdańsk ve Gdynia üzerinden deniz taşımacılığını karşılaştırabilirsiniz. Parsiyel araç planında her paletin yüksekliği önemlidir; palet ölçülerini eksiksiz paylaşmanız aracın doğru planlanmasını sağlar. Łódź gibi iç bölgelerdeki tedarikçilerden yapılan alımlar da aynı plana dahil edilebilir.",
+    "region": "eu",
+    "title": "Polonya – Türkiye Nakliye: Kara, Deniz, Hava | CANXANSA"
+  },
+  "pt": {
+    "description": "Lizbon, Leixões ve Sines üzerinden konteyner ile Türkiye’ye kara yolu seçeneklerini planlıyoruz. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "intro": "Lizbon, Leixões ve Sines limanları üzerinden konteyner taşımacılığı ile Türkiye’ye kara yolu seçeneklerini planlıyoruz. En uygun çıkış noktası için tedarikçi adresini ve yük hacmini paylaşın.",
+    "region": "eu",
+    "title": "Portekiz – Türkiye Nakliye: Kara, Deniz, Hava | CANXANSA"
+  },
+  "qa": {
+    "description": "Hamad Limanı, Ras Laffan ve Mesaieed çıkışlı yüklerde tesis giriş koşullarını ve yükleme saatlerini paylaşın. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "intro": "Hamad Limanı, Ras Laffan ve Mesaieed çıkışlı yüklerde tesis giriş koşullarını ve yükleme saatlerini paylaşın. Türkiye ile Katar arasında hava ve deniz seçenekleri sunuyoruz. Körfez içi kara yolu bağlantısında sınır geçişi ayrıca teyit edilir.",
+    "region": "mena",
+    "title": "Katar – Türkiye Nakliye: Deniz ve Hava | CANXANSA"
+  },
+  "ro": {
+    "description": "Köstence üzerinden kısa mesafeli deniz yolu ile Bükreş çıkışlı kara yolu farklı teslim programlarına uygundur. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "intro": "Köstence üzerinden kısa mesafeli deniz yolu ile Bükreş çıkışlı kara yolu farklı teslim programlarına uygundur. Kapı teslimi teklifi için varış deposunun posta kodunu iletin. Acil yüklerde hava kargo da değerlendirilir.",
+    "region": "eu",
+    "title": "Romanya – Türkiye Nakliye: Kara, Deniz, Hava | CANXANSA"
+  },
+  "rs": {
+    "description": "Belgrad, Novi Sad ve Niş çıkışlı gönderilerde Bulgaristan üzerinden Türkiye kara yolu bağlantısını planlıyoruz. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "intro": "Belgrad, Novi Sad ve Niş çıkışlı gönderilerde Bulgaristan üzerinden Türkiye kara yolu bağlantısını planlıyoruz. Gümrük işlemlerinin yapılacağı noktayı yükleme öncesinde netleştirin. Acil yükler için hava kargo da planlanabilir.",
+    "region": "non_eu",
+    "title": "Sırbistan – Türkiye Nakliye: Kara ve Hava | CANXANSA"
+  },
+  "sa": {
+    "description": "Cidde ve Dammam limanları ile Riyad hava kargo bağlantılarını teslim noktasına göre değerlendirin. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "intro": "Cidde ve Dammam limanları ile Riyad hava kargo bağlantılarını teslim noktasına göre değerlendirebilirsiniz. Depodan alım ile limana teslim seçenekleri ayrı fiyatlandırılabilir.",
+    "region": "mena",
+    "title": "Suudi Arabistan – Türkiye Nakliye: Deniz ve Hava | CANXANSA"
+  },
+  "se": {
+    "description": "Göteborg, Stockholm ve Malmö’den çıkacak yüklerde kara yolu ve feribot bağlantılarını birlikte planlayın. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "intro": "Göteborg, Stockholm ve Malmö’den çıkacak yüklerde kara yolu ve feribot bağlantılarını birlikte planlıyoruz. Teslim tarihi sabitse feribot bekleme süresini de hesaba katmak gerekir. Deniz yolunda Göteborg çıkışı, acil yüklerde ise hava kargo değerlendirilir.",
+    "region": "eu",
+    "title": "İsveç – Türkiye Nakliye: Kara, Deniz, Hava | CANXANSA"
+  },
+  "sg": {
+    "description": "Singapur, Pasir Panjang ve Tuas terminallerinde yerel teslim ile aktarma yükünün işlemleri farklıdır. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "intro": "Singapur, Pasir Panjang ve Tuas terminallerinde yerel teslim yükü ile aktarma yükünün işlemleri farklıdır. Yükün hangi terminalde olduğunu ve teslim şeklini belirtin. Changi üzerinden hava kargo da planlanabilir.",
+    "region": "overseas",
+    "title": "Singapur – Türkiye Nakliye: Deniz ve Hava | CANXANSA"
+  },
+  "si": {
+    "description": "Koper limanı ile Ljubljana ve Maribor arasındaki iç taşımayı Türkiye sevkiyatına bağlayabiliriz. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "intro": "Koper limanı ile Ljubljana ve Maribor arasındaki iç taşımayı Türkiye sevkiyatına bağlayabiliriz. Konteyner yüklerinde boş ekipmanın nerede teslim alınacağını belirtin. Kara yolu seçenekleri de aynı teklif içinde karşılaştırılabilir.",
+    "region": "eu",
+    "title": "Slovenya – Türkiye Nakliye: Kara, Deniz, Hava | CANXANSA"
+  },
+  "sk": {
+    "description": "Bratislava, Košice ve Žilina çıkışlı ticari yüklerde fabrika teslim saatini ve palet sayısını paylaşın. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "intro": "Bratislava, Košice ve Žilina çıkışlı ticari yüklerde fabrika teslim saatini ve palet sayısını paylaşın. Kara yolunun yanında, Koper üzerinden konteyner taşımacılığında liman bağlantısını da planlıyoruz.",
+    "region": "eu",
+    "title": "Slovakya – Türkiye Nakliye: Kara, Deniz, Hava | CANXANSA"
+  },
+  "sy": {
+    "description": "Halep, Şam ve Lazkiye için kara ve hava yolu bağlantılarını güncel geçiş koşullarına göre kontrol ediyoruz. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "intro": "Halep, Şam ve Lazkiye için kara ve hava yolu seçeneklerini yükün niteliğine ve güncel geçiş koşullarına göre kontrol ediyoruz. Kara yolu bağlantısı Cilvegözü üzerinden planlanır. Taşımanın uygun olup olmadığı, gerekli izinler ve sınır durumu teklif öncesinde doğrulanır.",
+    "region": "mena",
+    "title": "Suriye – Türkiye Nakliye: Kara ve Hava | CANXANSA"
+  },
+  "tr": {
+    "description": "İstanbul, İzmir ve Mersin çıkışlı ticari yükler için Avrupa ve Orta Doğu rotalarını karşılaştırın. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "heading": "Türkiye’den Avrupa ve Orta Doğu’ya taşıma",
+    "intro": "İstanbul, İzmir ve Mersin çıkışlı ticari yükler için Avrupa ve Orta Doğu rotalarını karşılaştırabilirsiniz. Bursa ve Gaziantep gibi üretim merkezlerinden yapılan alımlar da aynı plana dahil edilir. Avrupa yönünde kara yolu (komple ve parsiyel araç), deniz yolu (FCL ve LCL) ve hava kargo, Orta Doğu yönünde ise rotaya göre kara, deniz ve hava seçenekleri sunuyoruz. Çin ve Orta Asya çıkışlı yükler için Türkiye üzerinden farklı taşıma türlerini birleştiren rotalar da planlıyoruz.",
+    "title": "Türkiye’den Avrupa ve Orta Doğu’ya Nakliye | CANXANSA"
+  },
+  "tw": {
+    "description": "Kaohsiung, Keelung ve Taichung limanlarından deniz taşımacılığını hava kargo ile karşılaştırın. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "intro": "Kaohsiung, Keelung ve Taichung limanlarından deniz taşımacılığını hava kargo ile karşılaştırabilirsiniz. Elektronik eşya gönderilerinde pil varsa bunu teklif öncesinde bildirin.",
+    "region": "overseas",
+    "title": "Tayvan – Türkiye Nakliye: Deniz ve Hava | CANXANSA"
+  },
+  "us": {
+    "description": "ABD’den Türkiye’ye deniz ve hava: New York, Los Angeles ve Savannah bağlantılı sevkiyatları planlıyoruz. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "intro": "New York ve New Jersey, Los Angeles ve Savannah bağlantılı sevkiyatlarda çıkış kıyısı ve depoya olan mesafe önemlidir. Alım için posta kodunu ve yükleme rampası bilgisini paylaşın. Türkiye’ye deniz yolu Akdeniz üzerinden, acil yükler ise hava kargo ile planlanır.",
+    "region": "overseas",
+    "title": "ABD – Türkiye Nakliye: Deniz ve Hava | CANXANSA"
+  },
+  "vn": {
+    "description": "Ho Chi Minh, Cai Mep ve Hai Phong çıkışlı yüklerde fabrikanın bölgesi liman seçimini etkiler. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "intro": "Ho Chi Minh, Cai Mep ve Hai Phong çıkışlı yüklerde fabrikanın bulunduğu bölge liman seçimini etkiler. Birkaç tedarikçiden alım yapılacaksa her partinin koli sayısını ve hacmini ayrı ayrı belirtin.",
+    "region": "overseas",
+    "title": "Vietnam – Türkiye Nakliye: Deniz ve Hava | CANXANSA"
+  },
+  "za": {
+    "description": "Durban ve Cape Town limanları ile Johannesburg hava kargo bağlantısını karşılaştırın. Taşıma seçeneklerini inceleyin ve teklif alın.",
+    "intro": "Durban ve Cape Town limanları ile Johannesburg hava kargo bağlantısını karşılaştırabilirsiniz. İç bölgelere yapılacak teslimlerde limandan depoya olan kara yolu mesafesini de planlamaya dahil edin.",
+    "region": "overseas",
+    "title": "Güney Afrika – Türkiye Nakliye: Deniz ve Hava | CANXANSA"
+  }
+}

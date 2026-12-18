@@ -1,6 +1,7 @@
 """Build the country directory and Turkish freight guides. Python 3.10+, lxml."""
 from pathlib import Path
 from lxml import html
+from guides_tr import guides, render_guide
 import json, re, runpy
 from html import escape
 root=Path(__file__).resolve().parents[1]
@@ -74,8 +75,8 @@ xml=sitemap.read_text()
 for url,(doc,hubs,c,image,name) in sources.items():
  local='/tr'+url
  t=tr[:tr.index('<main>')]
- title=name+' Taşımacılığı | Canxansa Lojistik'
- desc=escape(notes[c].split('. ')[0].rstrip('.')+'. Taşıma seçeneklerini inceleyin ve teklif alın.')
+ title=escape(guides[c]['title'])
+ desc=escape(guides[c]['description'])
  t=re.sub('<title>.*?</title>','<title>'+title+'</title>',t)
  t=re.sub(r'((?:property|name)="(?:og:|twitter:)?description" content=")[^"]+',lambda m:m[1]+desc,t)
  t=re.sub(r'((?:property|name)="(?:og:|twitter:)title" content=")[^"]+',lambda m:m[1]+title,t)
@@ -128,7 +129,7 @@ for url,(doc,hubs,c,image,name) in sources.items():
    ori=heading if heading in ['Kazakistan','Özbekistan'] else ('' if c=='kz' else name)
    t+=f'<article><h3>{heading}</h3><p>{text}</p><button data-quote data-from="{ori}">Teklif al <i data-icon="arrow"></i></button></article>'
   t+='</div>'
- t+=f'''<div class="more"><a href="/tr/#coverage">Tüm ülkeler</a><a href="{url}" hreflang="en">İngilizce ayrıntılı rehber <i class="ne" data-icon="arrow"></i></a></div></section></main>'''+footer
+ t+=f'''<div class="more"><a href="/tr/#coverage">Tüm ülkeler</a><a href="{url}" hreflang="en">İngilizce ayrıntılı rehber <i class="ne" data-icon="arrow"></i></a></div></section>\n{render_guide(c, name)}\n</main>'''+footer
  path=root/local.strip('/')
  path.mkdir(exist_ok=True)
  (path/'index.html').write_text(t)
