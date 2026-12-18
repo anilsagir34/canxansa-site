@@ -271,6 +271,11 @@ body[data-photo=air]{--scene:url(/home/img/air.webp)}
 body .cx-footer{background:#071b2d;--gray-light:#cbd6e0;--white:white;--gray-mid:#2a4156;--hair:#2a4156;--text:white;--secondary:#cbd6e0;color:white}
 body .cx-footer :is(a,.footer-tagline,.footer-col-title,.footer-bottom){color:#dee9f5}
 body .cx-footer a:hover{color:#ff8247}
+/* Footer logo: same mark as the inner-page header logo (bold skewed CANXANSA, orange X, LOGISTICS stacked underneath). */
+body .cx-footer .footer-logo,body .cx-footer .footer-logo:hover{display:block;width:max-content;max-width:100%;margin:0 auto 14px 0;font:1000 23px/.94 Arial,sans-serif;letter-spacing:-.045em;transform:skew(-10deg) scaleX(1.1);transform-origin:left;color:white;-webkit-text-stroke:.04em;text-decoration:none;text-transform:none;direction:ltr;unicode-bidi:isolate;text-align:left}
+body .cx-footer .footer-logo span:first-child{color:var(--orange)}
+body .cx-footer .footer-logo span:last-child:not(:first-child){display:block;margin:6px 0 0!important;text-align:center;font-size:8px!important;letter-spacing:.54em!important;color:white!important;text-transform:uppercase}
+@media(max-width:700px){body .cx-footer .footer-logo,body .cx-footer .footer-logo:hover{font-size:18px}}
 @media(max-width:1150px){body>nav .nav-center{display:none}body>nav .nav-hamburger{display:flex}body>nav .nav-right{margin-left:auto}}
 @media(max-width:980px){[data-guide] .hero{min-height:0;padding:118px 5vw 55px;background-position:62% center;background-image:linear-gradient(90deg,#031525f5,#03152588),var(--scene)}[data-guide] .hero .hero-right{display:none}[data-guide] .hero-left{max-width:100%}[data-guide] .stats{gap:6px}}
 @media(max-width:700px){body>nav .nav-logo{font-size:18px}body>nav .nav-track,body>nav .nav-cta{display:none!important}body>nav .nav-right{gap:16px}[data-guide] .hero h1{font-size:clamp(36px,9vw,60px)}[data-guide] .hero .hero-sub{font-size:16px}[data-guide] .dest-grid{grid-template-columns:1fr}[data-guide] .hero-actions{flex-wrap:wrap}[data-guide] .stat-box{padding:20px 12px}[data-guide] .stat-num{font-size:30px}[data-guide] .stat-label{font-size:10px;letter-spacing:1px}}
