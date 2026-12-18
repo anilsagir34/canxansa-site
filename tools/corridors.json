@@ -1,0 +1,583 @@
+{
+  "pages": {
+    "/de/turkey-freight/": {
+      "faq": [
+        [
+          "Wann brauche ich eine A.TR und wann eine EUR.1?",
+          "Die A.TR gilt für gewerbliche Waren im freien Verkehr der Zollunion EU-Türkei, also für die meisten Industriegüter. Für landwirtschaftliche Erzeugnisse und Stahlprodukte, die unter das frühere EGKS-Abkommen fallen, brauchen Sie einen Ursprungsnachweis wie EUR.1. Welcher Nachweis passt, hängt von Ware und Zolltarifnummer ab."
+        ],
+        [
+          "Ab wann lohnt sich eine Komplettladung statt einer Teilladung?",
+          "Ein Standardauflieger fasst 33 Europaletten. Sobald Ihre Sendung etwa die Hälfte davon erreicht oder sehr schwer ist, lohnt sich ein Preisvergleich zwischen FTL und LTL. Wir rechnen auf Wunsch beide Varianten."
+        ],
+        [
+          "Welche Häfen nutzen Sie für Seefracht zwischen der Türkei und Europa?",
+          "In der Türkei vor allem Istanbul (Ambarlı), Izmir (Aliağa) und Mersin. In Europa meist Hamburg, Rotterdam oder Triest, je nachdem, wo Ihre Ware abgeholt oder zugestellt wird. Den Nachlauf bis zur Rampe organisieren wir mit."
+        ],
+        [
+          "Welche Angaben brauchen Sie für ein Angebot?",
+          "Abhol- und Lieferort mit Postleitzahl, Warenart, Bruttogewicht, Anzahl und Maße der Packstücke, Stapelbarkeit und den gewünschten Abholtermin. Bei Gefahrgut oder Kühlware bitte das Sicherheitsdatenblatt bzw. die Temperatur angeben."
+        ]
+      ],
+      "title": "Spedition Türkei: Lkw, Seefracht und Luftfracht | CANXANSA",
+      "description": "Spedition Türkei für Import und Export: Lkw FTL/LTL, Seefracht ab Istanbul, Izmir und Mersin, Luftfracht und A.TR. Jetzt Angebot anfragen.",
+      "heading": "Spedition Türkei: Import und Export zwischen der Türkei und Europa",
+      "intro": "Wir organisieren Komplett- und Teilladungen per Lkw, Container ab Istanbul, Izmir und Mersin sowie Luftfracht ab Istanbul. Im Angebot stehen Laufzeit, Leistungsumfang und die Zollschritte, damit Sie Angebote sauber vergleichen können.",
+      "routesHeading": "Routenkarten",
+      "routes": [
+        [
+          "Türkei → Deutschland (Import)",
+          "Abholung in Istanbul, Kocaeli, Bursa, Izmir oder Ankara, Zustellung frei Haus an Ihr Lager in Deutschland. Klären Sie vor der Abholung, wer die Ausfuhranmeldung in der Türkei und die Einfuhrabfertigung in Deutschland übernimmt.",
+          "Import aus der Türkei anfragen"
+        ],
+        [
+          "Deutschland und Europa → Türkei (Export)",
+          "Abholung im gesamten Bundesgebiet, auch als Teilladung. Bitte nennen Sie Palettenzahl, Maße und ob die Ware stapelbar ist. Für die Zustellung in der Türkei stimmen wir den Termin mit dem Empfänger und dessen Zollagenten ab.",
+          "Export in die Türkei anfragen"
+        ],
+        [
+          "Seefracht: Istanbul, Izmir, Mersin → Hamburg, Rotterdam, Triest",
+          "FCL und LCL ab den großen türkischen Häfen. Nach Ankunft übernehmen wir auf Wunsch Zollabfertigung und Nachlauf per Lkw oder Bahn bis zu Ihrer Rampe.",
+          "Containerpreis anfragen"
+        ],
+        [
+          "Türkei → Österreich und Schweiz",
+          "Dieselben Abholorte, Zustellung in Wien, Linz, Graz, Zürich oder Basel. Für die Schweiz gelten andere Ursprungsregeln als in der EU. Details finden Sie auf unseren Seiten [Spedition Österreich](/de/austria-freight/) und [Spedition Schweiz](/de/switzerland-freight/).",
+          "Route anfragen"
+        ]
+      ],
+      "modesHeading": "Transportarten",
+      "modes": [
+        [
+          "Lkw-Komplettladung (FTL)",
+          "Planen-, Koffer- oder Kühlauflieger mit 13,6 m Ladelänge, direkt von der Rampe des Versenders zur Rampe des Empfängers. Die Laufzeit auf der Straße zwischen der Türkei und der EU liegt in der Regel bei 4 bis 6 Tagen, abhängig von Region, Grenzübergang und Wochenendfahrverboten."
+        ],
+        [
+          "Lkw-Teilladung (LTL)",
+          "Für Sendungen ab einer Palette. Abgerechnet wird nach Lademetern oder Palettenstellplätzen. Stapelbare Ware senkt den Preis spürbar, deshalb fragen wir danach."
+        ],
+        [
+          "Seefracht FCL und LCL",
+          "20'-, 40'- und 40'-HC-Container ab Istanbul (Ambarlı), Izmir (Aliağa) und Mersin. LCL für Sendungen, die keinen ganzen Container füllen. Wichtig: Vor- und Nachlauf sowie Hafenkosten gehören in jeden Angebotsvergleich."
+        ],
+        [
+          "Luftfracht ab Istanbul (IST)",
+          "Für eilige Ersatzteile, Muster und Ware mit hohem Wert. Abgerechnet wird nach dem höheren Wert aus tatsächlichem und Volumengewicht."
+        ]
+      ],
+      "customsHeading": "Praxis-Hinweis: Zoll, A.TR und T1",
+      "customs": [
+        "**A.TR:** Die Türkei und die EU bilden eine Zollunion für gewerbliche Waren. Die Warenverkehrsbescheinigung A.TR belegt, dass sich die Ware im freien Verkehr befindet. Liegt sie vor, fällt bei der Einfuhr in der Regel kein Zoll an.",
+        "**Ausnahmen:** Für landwirtschaftliche Erzeugnisse und bestimmte Stahlprodukte gilt A.TR nicht. Hier ist ein Präferenznachweis wie EUR.1 oder eine Ursprungserklärung nötig. Antidumping- oder Schutzzölle können trotz A.TR anfallen.",
+        "**Einfuhrumsatzsteuer:** Auch zollfreie Ware ist bei der Einfuhr umsatzsteuerpflichtig. Sie brauchen eine EORI-Nummer.",
+        "**Transit:** Wird die Ware nicht an der EU-Außengrenze, sondern im Inland verzollt, läuft der Transport unter einem Versandverfahren (T1 über NCTS oder Carnet TIR). Teilen Sie uns mit, wo verzollt werden soll.",
+        "Stimmen Sie Zolltarifnummer und Präferenznachweis vor dem Versand mit Ihrem Zollagenten ab."
+      ],
+      "cta": [
+        "Transport Türkei-Europa planen",
+        "Senden Sie uns Abholort, Lieferort, Gewicht und Maße. Sie erhalten in Kürze ein Angebot mit Laufzeit und allen enthaltenen Leistungen.",
+        "Angebot anfragen",
+        "[Unverbindliche Richtpreise ansehen](/shipping-signals/)"
+      ]
+    },
+    "/de/austria-freight/": {
+      "faq": [
+        [
+          "Wie lange dauert ein Lkw-Transport von Wien nach Istanbul?",
+          "Bei einer Komplettladung rechnen wir mit etwa 3 bis 5 Tagen reiner Fahrzeit. Wartezeiten an der Grenze, Fahrverbote und Feiertage können die Laufzeit verlängern. Die geplante Laufzeit steht immer im Angebot."
+        ],
+        [
+          "Brauche ich für Exporte aus Österreich in die Türkei eine A.TR?",
+          "Für die meisten Industriegüter ja, denn sie belegt den freien Verkehr innerhalb der Zollunion EU-Türkei. Für Agrarprodukte und bestimmte Stahlprodukte gilt stattdessen ein Ursprungsnachweis wie EUR.1. Klären Sie das vor der Abholung mit Ihrem Zollagenten."
+        ],
+        [
+          "Wann ist Intermodal über Triest sinnvoller als der direkte Lkw?",
+          "Wenn Sie regelmäßig Ladungen bewegen, schwere Ware haben und ein bis zwei Tage Spielraum bei der Laufzeit besteht. Bei einmaligen, eiligen Sendungen ist der direkte Lkw meist die bessere Wahl. Wir rechnen beide Varianten, wenn Sie möchten."
+        ],
+        [
+          "Welche Angaben brauchen Sie für ein Angebot?",
+          "Abhol- und Lieferort mit Postleitzahl, Warenart, Bruttogewicht, Anzahl und Maße der Packstücke, Stapelbarkeit und den gewünschten Abholtermin. Für Luftfracht zusätzlich die genauen Maße jedes Packstücks."
+        ]
+      ],
+      "title": "Spedition Österreich-Türkei: Lkw, Bahn, Luftfracht | CANXANSA",
+      "description": "Spedition Österreich: Lkw FTL/LTL, Intermodal über Triest und Luftfracht ab Wien zwischen Österreich, der Türkei und Europa. Jetzt Angebot anfragen.",
+      "heading": "Spedition Österreich: Transporte in die Türkei und nach Europa",
+      "intro": "Wir holen in Wien, Linz, Graz, Wels und ganz Österreich ab und liefern in die Türkei, ins Baltikum und in den Golfraum. Ob Lkw, Bahn oder Luftfracht: Wir rechnen die passende Variante für Ihre Sendung.",
+      "routesHeading": "Routenkarten",
+      "routes": [
+        [
+          "Österreich → Türkei",
+          "Abholung in Wien, Linz, Wels, Graz oder Salzburg, Zustellung in Istanbul, Bursa, Izmir oder Ankara. Die reine Fahrzeit liegt meist bei 3 bis 5 Tagen. Bitte geben Sie an, ob die Ware stapelbar ist.",
+          "Export in die Türkei anfragen"
+        ],
+        [
+          "Türkei → Österreich",
+          "Komplett- und Teilladungen aus allen großen Industrieregionen der Türkei. Wir stimmen Abholfenster, Grenzübergang und Verzollungsort im Voraus mit Ihnen ab.",
+          "Import aus der Türkei anfragen"
+        ],
+        [
+          "Intermodal: Türkei → Triest → Österreich",
+          "Trailer oder Container per Ro-Ro-Fähre nach Triest, weiter per Bahn oder Lkw nach Wels, Linz oder Wien. Sinnvoll bei regelmäßigen Mengen und wenn die Laufzeit etwas Spielraum hat.",
+          "Intermodal-Angebot anfragen"
+        ],
+        [
+          "Österreich → Baltikum und Estland",
+          "Lkw-Verbindungen nach Tallinn, Riga und Vilnius, auch als Teilladung. Unser Büro sitzt in Tallinn, Zustellung und Rückfragen vor Ort laufen direkt über uns.",
+          "Route anfragen"
+        ]
+      ],
+      "modesHeading": "Transportarten",
+      "modes": [
+        [
+          "Lkw FTL und LTL",
+          "Komplettladungen im Planen- oder Kofferauflieger und Teilladungen nach Lademetern. Bei Fahrten durch Österreich berücksichtigen wir Wochenend- und Feiertagsfahrverbote sowie Nachtfahrbeschränkungen in der Tourenplanung."
+        ],
+        [
+          "Intermodal und Schiene",
+          "Ro-Ro über Triest mit Bahnnachlauf oder Bahnverbindungen innerhalb Europas. Gut geeignet für planbare, wiederkehrende Sendungen mit schwerer Ware."
+        ],
+        [
+          "Luftfracht ab Wien (VIE)",
+          "Für dringende Sendungen in die Türkei und den Golfraum. Wir prüfen Direkt- und Umsteigeverbindungen und nennen die Laufzeit im Angebot."
+        ]
+      ],
+      "customsHeading": "Praxis-Hinweis: Zoll und Transitweg",
+      "customs": [
+        "**A.TR:** Für gewerbliche Waren aus Österreich in die Türkei gilt die Zollunion EU-Türkei. Die A.TR wird zusammen mit der Ausfuhranmeldung über das österreichische Zollsystem bestätigt.",
+        "**Agrar und Stahl:** Für landwirtschaftliche Erzeugnisse und bestimmte Stahlprodukte brauchen Sie statt der A.TR einen Ursprungsnachweis wie EUR.1.",
+        "**Transitweg:** Über Ungarn, Rumänien und Bulgarien bleibt die Ware bis zur türkischen Grenze im EU-Zollgebiet. Über Serbien verlässt der Lkw die EU, dann läuft der Transport unter T1 (NCTS) oder Carnet TIR. Wir sagen Ihnen im Angebot, welche Route wir planen."
+      ],
+      "cta": [
+        "Transport ab Österreich anfragen",
+        "Nennen Sie uns Strecke, Gewicht und Termin. Wir melden uns in Kürze mit einem Angebot für Lkw, Intermodal oder Luftfracht.",
+        "Angebot anfragen",
+        "[Spedition Türkei: alle Verbindungen](/de/turkey-freight/)"
+      ]
+    },
+    "/de/switzerland-freight/": {
+      "faq": [
+        [
+          "Gilt die A.TR auch für Sendungen in die Schweiz?",
+          "Nein. Die A.TR gehört zur Zollunion EU-Türkei, und die Schweiz ist kein Teil davon. Für Präferenzen nach dem Freihandelsabkommen EFTA-Türkei brauchen Sie einen Ursprungsnachweis wie EUR.1 oder eine Ursprungserklärung auf der Rechnung."
+        ],
+        [
+          "Wie wird der Transit durch die EU abgewickelt?",
+          "Der Lkw fährt unter einem Versandverfahren, also T1 über NCTS oder Carnet TIR. Die Ware wird erst an der Schweizer Grenze oder bei der vereinbarten Inlandzollstelle verzollt. Wir eröffnen und erledigen das Verfahren zusammen mit unseren Zollpartnern."
+        ],
+        [
+          "Wie lange dauert ein Lkw-Transport von Zürich nach Istanbul?",
+          "Rechnen Sie mit etwa 4 bis 6 Tagen reiner Fahrzeit. Zollabfertigung an der Grenze, Fahrverbote und Feiertage können einen Tag hinzufügen. Die geplante Laufzeit steht im Angebot."
+        ],
+        [
+          "Welche Angaben brauchen Sie für ein Angebot?",
+          "Abhol- und Lieferort mit Postleitzahl, Warenart mit Zolltarifnummer, Bruttogewicht, Anzahl und Maße der Packstücke, Warenwert und den gewünschten Abholtermin. Den Warenwert brauchen wir für Zoll und Versandverfahren."
+        ]
+      ],
+      "title": "Spedition Schweiz-Türkei: Lkw, Luftfracht und Zoll | CANXANSA",
+      "description": "Spedition Schweiz: Lkw FTL/LTL, Luftfracht ab Zürich und Basel, Rheinhafen Basel, EUR.1 und T1 zwischen der Schweiz und der Türkei. Angebot anfragen.",
+      "heading": "Spedition Schweiz: Transporte in die Türkei und nach Europa",
+      "intro": "Wir holen in Zürich, Basel, Genf und der ganzen Schweiz ab und liefern in die Türkei, in die EU und in den Golfraum. Zoll, Ursprungsnachweis und Transit durch die EU planen wir von Anfang an mit.",
+      "routesHeading": "Routenkarten",
+      "routes": [
+        [
+          "Schweiz → Türkei",
+          "Abholung in Zürich, Basel, Genf, Bern oder im Tessin, Zustellung in Istanbul, Bursa, Izmir oder Ankara. Die reine Fahrzeit liegt meist bei 4 bis 6 Tagen. Ausfuhr in der Schweiz, Transit durch die EU unter T1 und Verzollung in der Türkei laufen über ein Dokument.",
+          "Export in die Türkei anfragen"
+        ],
+        [
+          "Türkei → Schweiz",
+          "Komplett- und Teilladungen aus der Türkei bis zu Ihrem Lager. Verzollt wird an der Grenze, etwa in Basel oder Chiasso, oder bei einer Inlandzollstelle. Bitte sagen Sie uns, welche Variante Sie bevorzugen.",
+          "Import aus der Türkei anfragen"
+        ],
+        [
+          "Seefracht über Rotterdam und Rheinhafen Basel",
+          "Container aus Istanbul, Izmir oder Mersin nach Rotterdam oder Antwerpen, weiter per Rheinschiff nach Basel. Alternativ über Genua mit Lkw- oder Bahnnachlauf in die Schweiz.",
+          "Containerpreis anfragen"
+        ],
+        [
+          "Luftfracht Zürich und Basel",
+          "Ab Zürich (ZRH) und EuroAirport Basel-Mulhouse (BSL) in die Türkei und in den Golfraum. In Basel achten wir darauf, dass die Ware über den Schweizer Sektor abgefertigt wird.",
+          "Luftfracht anfragen"
+        ]
+      ],
+      "modesHeading": "Transportarten",
+      "modes": [
+        [
+          "Lkw FTL und LTL",
+          "Komplett- und Teilladungen mit Fahrzeugen, die für die Schweiz zugelassen sind. Das Nacht- und Sonntagsfahrverbot sowie die 40-Tonnen-Grenze planen wir in die Abholzeiten ein."
+        ],
+        [
+          "Seefracht FCL und LCL",
+          "Über Rotterdam, Antwerpen oder Genua, mit Rheinschiff, Bahn oder Lkw bis in die Schweiz. Für LCL bündeln wir Ihre Sendung in Sammelcontainern ab den Nordseehäfen."
+        ],
+        [
+          "Luftfracht ab ZRH und BSL",
+          "Für eilige Ersatzteile, Muster und hochwertige Ware. Abgerechnet wird nach dem höheren Wert aus tatsächlichem und Volumengewicht."
+        ]
+      ],
+      "customsHeading": "Praxis-Hinweis: EFTA, EUR.1 und T1",
+      "customs": [
+        "**Keine A.TR:** Die Schweiz gehört nicht zur Zollunion EU-Türkei. Eine A.TR gilt für Sendungen in die Schweiz oder aus der Schweiz nicht.",
+        "**Freihandelsabkommen EFTA-Türkei:** Für den Präferenzzoll brauchen Sie einen Ursprungsnachweis, meist EUR.1 oder eine Ursprungserklärung auf der Handelsrechnung. Was zulässig ist, hängt vom Warenwert und vom Status des Ausführers ab.",
+        "**Einfuhr in die Schweiz:** Seit dem 1. Januar 2024 erhebt die Schweiz auf die meisten Industriegüter keinen Zoll mehr. Die Einfuhrsteuer (MWST) bleibt, ebenso die elektronische Zollanmeldung.",
+        "**Transit durch die EU:** Zwischen Türkei und Schweiz fährt der Lkw durch EU-Gebiet. Das läuft unter T1 (NCTS) oder Carnet TIR, bis zur Grenze oder zur vereinbarten Zollstelle."
+      ],
+      "cta": [
+        "Transport Schweiz-Türkei planen",
+        "Senden Sie uns Strecke, Gewicht und Warenwert. Sie erhalten in Kürze ein Angebot mit Laufzeit, Zollschritten und Transitweg.",
+        "Angebot anfragen",
+        "[Spedition Türkei: alle Verbindungen](/de/turkey-freight/)"
+      ]
+    },
+    "/de/germany-freight/": {
+      "faq": [
+        [
+          "Wie lange dauert ein Lkw-Transport von Istanbul nach München oder ins Ruhrgebiet?",
+          "Für eine Komplettladung Istanbul-München planen wir etwa 4 bis 6 Tage reine Fahrzeit. Ins Ruhrgebiet ist die Strecke länger, die genaue Laufzeit nennen wir im Angebot. Grenzwartezeiten, Wochenendfahrverbote und Feiertage können sie verlängern."
+        ],
+        [
+          "Welche Dokumente brauche ich für die Einfuhr aus der Türkei?",
+          "Handelsrechnung, Packliste und die türkische Ausfuhranmeldung, dazu für die meisten Industriegüter die A.TR. Als Empfänger brauchen Sie eine EORI-Nummer. Wird im Inland verzollt, läuft der Transport unter T1 oder Carnet TIR."
+        ],
+        [
+          "Komplett- oder Teilladung: was muss ich bei den Paletten beachten?",
+          "Ein Standardauflieger mit 13,6 m fasst 33 Europaletten oder 26 Industriepaletten. Bei Teilladungen zählen Lademeter und Stapelbarkeit. Geben Sie deshalb Palettenmaß, Höhe, Gewicht pro Palette und an, ob gestapelt werden darf."
+        ],
+        [
+          "Welche Angaben brauchen Sie für ein Angebot?",
+          "Postleitzahlen von Abhol- und Lieferort, Warenart, Bruttogewicht, Anzahl und Maße der Packstücke, Stapelbarkeit und den gewünschten Abholtermin. Bei zeitkritischen Sendungen bitte auch den spätesten Liefertermin angeben."
+        ]
+      ],
+      "related": [
+        "[Spedition Türkei: Lkw, See- und Luftfracht](/de/turkey-freight/)",
+        "[Spedition Österreich: Transporte in die Türkei](/de/austria-freight/)",
+        "[Spedition Schweiz: Zoll, EUR.1 und Transit](/de/switzerland-freight/)"
+      ]
+    },
+    "/pl/poland-freight/": {
+      "faq": [
+        [
+          "Ile trwa transport ciężarowy z Polski do Stambułu?",
+          "Ciężarówka jedzie zwykle 3-5 dni, w zależności od miejsca załadunku i trasy. Do tego dochodzi czas na granicy i ewentualne zakazy ruchu w weekendy i święta. Planowany czas przejazdu podajemy w ofercie."
+        ],
+        [
+          "Czy przy eksporcie do Turcji potrzebuję świadectwa A.TR?",
+          "Dla większości towarów przemysłowych tak, bo potwierdza ono wolny obrót w ramach unii celnej UE-Turcja. Produkty rolne i niektóre wyroby stalowe wymagają dowodu pochodzenia, np. EUR.1. Ustal to z agencją celną przed odbiorem towaru."
+        ],
+        [
+          "Kiedy opłaca się kontener z Gdańska zamiast ciężarówki?",
+          "Gdy ładunek jest ciężki, powtarzalny i masz zapas czasu w terminie dostawy. Przy pilnych, pojedynczych wysyłkach do Turcji ciężarówka zwykle wypada lepiej. Na życzenie wyceniamy oba warianty."
+        ],
+        [
+          "Jakie dane są potrzebne do wyceny?",
+          "Kod pocztowy miejsca odbioru i dostawy, rodzaj towaru, waga brutto, liczba i wymiary palet lub paczek, możliwość piętrowania i planowana data odbioru. Przy towarach niebezpiecznych dołącz kartę charakterystyki."
+        ]
+      ],
+      "title": "Spedycja Polska-Turcja, Europa i Bliski Wschód | CANXANSA",
+      "description": "Spedycja z Polski do Turcji, Europy i ZEA: transport drogowy FTL/LTL, fracht morski z Gdańska i Gdyni, lotniczy z Warszawy, A.TR. Zapytaj o wycenę.",
+      "heading": "Spedycja i transport z Polski do Turcji, Europy i na Bliski Wschód",
+      "intro": "Odbieramy towar z Warszawy, Poznania, Łodzi, Katowic, Gdańska i całej Polski. Organizujemy transport drogowy, morski i lotniczy do Turcji, krajów bałtyckich i Zatoki Perskiej, razem z dokumentami celnymi.",
+      "routesHeading": "Karty tras",
+      "routes": [
+        [
+          "Polska → Turcja",
+          "Odbiór z całej Polski, dostawa do Stambułu, Bursy, Izmiru, Ankary lub Mersin. Ciężarówka jedzie zwykle 3-5 dni. Podaj liczbę palet i informację, czy towar można piętrować.",
+          "Zapytaj o transport do Turcji"
+        ],
+        [
+          "Turcja → Polska",
+          "Całe i częściowe ładunki z głównych regionów przemysłowych Turcji do Twojego magazynu. Przed odbiorem ustalamy, kto robi odprawę eksportową w Turcji i importową w Polsce.",
+          "Zapytaj o import z Turcji"
+        ],
+        [
+          "Polska → ZEA i Bliski Wschód",
+          "Kontenery z Gdańska lub Gdyni do Jebel Ali i innych portów Zatoki, fracht lotniczy z Warszawy (WAW) do Dubaju. Dla niektórych kierunków w regionie także transport drogowy przez Turcję.",
+          "Zapytaj o wycenę do ZEA"
+        ],
+        [
+          "Polska → kraje bałtyckie i Estonia",
+          "Transport drogowy do Wilna, Rygi i Tallinna, również drobnicowy. Nasze biuro jest w Tallinnie, więc dostawy w Estonii koordynujemy na miejscu.",
+          "Zapytaj o transport do Estonii"
+        ]
+      ],
+      "modesHeading": "Rodzaje transportu",
+      "modes": [
+        [
+          "Transport drogowy FTL i LTL (TIR)",
+          "Plandeki, chłodnie i zabudowy kontenerowe, 13,6 m długości ładunkowej. Ładunki częściowe rozliczamy według metrów ładowych lub miejsc paletowych."
+        ],
+        [
+          "Fracht morski FCL i LCL",
+          "Kontenery 20', 40' i 40' HC z Gdańska i Gdyni. LCL dla przesyłek, które nie wypełniają całego kontenera. Porównując oferty, sprawdź, czy zawierają dowóz do portu i opłaty portowe."
+        ],
+        [
+          "Fracht lotniczy z Warszawy (WAW)",
+          "Dla pilnych części zamiennych, próbek i towarów o wysokiej wartości. Cenę liczymy od wyższej z wartości: waga rzeczywista lub objętościowa."
+        ]
+      ],
+      "customsHeading": "Praktycznie: odprawa celna i A.TR",
+      "customs": [
+        "**Turcja:** Unia Europejska i Turcja tworzą unię celną dla towarów przemysłowych. Świadectwo przewozowe A.TR potwierdza, że towar jest w wolnym obrocie, i zwykle pozwala uniknąć cła.",
+        "**Wyjątki:** Produkty rolne i niektóre wyroby stalowe wymagają dowodu pochodzenia, np. EUR.1, a nie A.TR.",
+        "**Eksport:** Zgłoszenie wywozowe składa Twoja agencja celna w systemie AES. Potrzebny jest numer EORI.",
+        "**Bliski Wschód:** Dla ZEA i Arabii Saudyjskiej często wymagane jest świadectwo pochodzenia. Szczegóły zależą od towaru i importera, więc warto je potwierdzić przed wysyłką."
+      ],
+      "cta": [
+        "Wyślij zapytanie o transport",
+        "Podaj trasę, wagę i wymiary. Wkrótce otrzymasz ofertę z czasem przejazdu i zakresem usług.",
+        "Zapytaj o wycenę",
+        "[Transport z Turcji do Polski](/pl/turkey-freight/)"
+      ]
+    },
+    "/pl/turkey-freight/": {
+      "faq": [
+        [
+          "Ile trwa transport ciężarowy ze Stambułu do Polski?",
+          "Orientacyjnie 3-5 dni jazdy, w zależności od miejsca dostawy i trasy. Do tego dochodzi odprawa na granicy turecko-bułgarskiej oraz zakazy ruchu w weekendy i święta. Dokładny czas podajemy w ofercie."
+        ],
+        [
+          "Jakie dokumenty są potrzebne przy imporcie z Turcji?",
+          "Faktura handlowa, specyfikacja pakowania, tureckie zgłoszenie wywozowe i dla większości towarów przemysłowych świadectwo A.TR. Jako odbiorca potrzebujesz numeru EORI i agencji celnej, która złoży zgłoszenie importowe."
+        ],
+        [
+          "FCL czy LCL z Turcji: co wybrać?",
+          "LCL sprawdza się przy kilku paletach, bo płacisz za metry sześcienne. Gdy ładunek zajmuje mniej więcej połowę kontenera lub więcej, zwykle opłaca się FCL. Na życzenie porównujemy oba warianty i transport drogowy."
+        ],
+        [
+          "Jakie dane są potrzebne do wyceny?",
+          "Miasto i kod pocztowy odbioru w Turcji i dostawy w Polsce, rodzaj towaru, waga brutto, liczba i wymiary palet, możliwość piętrowania i data gotowości towaru."
+        ]
+      ],
+      "title": "Transport z Turcji do Polski: TIR, morski, lotniczy | CANXANSA",
+      "description": "Import z Turcji i eksport do Turcji: TIR FTL/LTL, kontenery FCL/LCL, fracht lotniczy IST-WAW, A.TR i odprawa celna. Wyślij zapytanie o wycenę.",
+      "heading": "Transport i spedycja Turcja-Polska: import i eksport",
+      "intro": "Przewozimy towary między Stambułem, Bursą, Izmirem i Mersin a Warszawą, Śląskiem, Wielkopolską i Pomorzem. Ciężarówką, kontenerem lub samolotem, z A.TR i odprawą celną.",
+      "routesHeading": "Karty tras",
+      "routes": [
+        [
+          "Stambuł i Bursa → Warszawa, Łódź, Poznań",
+          "Całe i częściowe ładunki z regionu Marmara: tekstylia, części samochodowe, AGD, materiały budowlane. Dostawa pod rampę lub do magazynu centralnego.",
+          "Zapytaj o import z Turcji"
+        ],
+        [
+          "Izmir i Mersin → Gdańsk i Gdynia (morski)",
+          "Kontenery FCL i LCL z tureckich portów do Trójmiasta, bezpośrednio lub z przeładunkiem, zależnie od armatora. Po przypłynięciu organizujemy odprawę i dowóz.",
+          "Zapytaj o cenę kontenera"
+        ],
+        [
+          "Śląsk i Wielkopolska → Turcja (eksport)",
+          "Odbiór z Katowic, Gliwic, Poznania i okolic, dostawa do Stambułu, Bursy, Izmiru lub Ankary. Przed odbiorem ustalamy z odbiorcą w Turcji termin i agencję celną.",
+          "Zapytaj o eksport do Turcji"
+        ],
+        [
+          "Lotniczy Stambuł (IST) → Warszawa (WAW)",
+          "Dla pilnych części, próbek i towarów o wysokiej wartości. Odbiór od nadawcy w Turcji i dostawa do odbiorcy w Polsce.",
+          "Zapytaj o fracht lotniczy"
+        ]
+      ],
+      "modesHeading": "Rodzaje transportu",
+      "modes": [
+        [
+          "Transport ciężarowy FTL i LTL",
+          "Naczepy plandekowe, chłodnie i zabudowy kontenerowe. Przy ładunkach częściowych liczą się metry ładowe i możliwość piętrowania palet."
+        ],
+        [
+          "Kontenery FCL i LCL",
+          "Ze Stambułu (Ambarlı), Izmiru (Aliağa) i Mersin do Gdańska, Gdyni lub portów Morza Północnego z dowozem do Polski."
+        ],
+        [
+          "Fracht lotniczy IST-WAW",
+          "Cena liczona od wyższej z wartości: waga rzeczywista lub objętościowa. Przy małych, pilnych przesyłkach często wychodzi taniej niż osobna ciężarówka."
+        ]
+      ],
+      "customsHeading": "Praktycznie: A.TR i odprawa celna w Polsce",
+      "customs": [
+        "**A.TR:** Towary przemysłowe z Turcji w wolnym obrocie przechodzą przez unię celną UE-Turcja zwykle bez cła, jeśli dołączone jest świadectwo A.TR.",
+        "**Wyjątki:** Produkty rolne i niektóre wyroby stalowe wymagają dowodu pochodzenia, np. EUR.1. Cła antydumpingowe lub ochronne mogą obowiązywać mimo A.TR.",
+        "**VAT importowy:** Nawet przy zerowej stawce cła płacisz VAT przy imporcie. Potrzebny jest numer EORI.",
+        "**Tranzyt:** Jeśli odprawa ma się odbyć w Polsce, a nie na granicy UE, ciężarówka jedzie w procedurze tranzytu T1 (NCTS) lub z karnetem TIR."
+      ],
+      "cta": [
+        "Zaplanuj transport z Turcji",
+        "Podaj trasę, wagę i wymiary ładunku. Wkrótce otrzymasz ofertę z czasem przejazdu i krokami celnymi.",
+        "Zapytaj o wycenę",
+        "[Spedycja Polska: wszystkie kierunki](/pl/poland-freight/)"
+      ]
+    },
+    "/fr/france-freight/": {
+      "faq": [
+        [
+          "Quel délai pour un camion de France vers Istanbul ?",
+          "Le délai dépend du lieu de chargement, de l'itinéraire et des interdictions de circuler le week-end. Nous indiquons le temps de transit prévu dans chaque devis. Pour un envoi urgent, nous comparons aussi le fret aérien depuis CDG."
+        ],
+        [
+          "Ai-je besoin d'un certificat A.TR pour exporter vers la Turquie ?",
+          "Pour la plupart des produits industriels, oui, car il prouve la libre pratique dans l'union douanière UE-Turquie. Les produits agricoles et certains produits sidérurgiques demandent une preuve d'origine comme l'EUR.1. Vérifiez-le avec votre commissionnaire en douane avant l'enlèvement."
+        ],
+        [
+          "Faut-il partir de Marseille-Fos ou du Havre ?",
+          "Pour la Turquie et le Golfe, Marseille-Fos est souvent plus logique, car plus proche par la mer. Le Havre peut convenir selon les départs disponibles et le lieu d'enlèvement. Nous comparons les deux dans le devis."
+        ],
+        [
+          "Quelles informations faut-il pour un devis ?",
+          "Codes postaux d'enlèvement et de livraison, nature de la marchandise, poids brut, nombre et dimensions des colis ou palettes, gerbage possible et date de mise à disposition. Pour les marchandises dangereuses, joignez la fiche de données de sécurité."
+        ]
+      ],
+      "title": "Transitaire France-Turquie, Europe et Golfe | CANXANSA",
+      "description": "Transitaire France-Turquie, Europe et Golfe : routier FTL/LTL, maritime depuis Marseille-Fos et Le Havre, aérien CDG, A.TR. Demandez votre devis.",
+      "heading": "Transport et transitaire France : Turquie, Europe et Moyen-Orient",
+      "intro": "Nous enlevons vos marchandises à Paris, Lyon, Marseille, Lille, Le Havre et partout en France, et nous livrons en Turquie, dans les pays baltes et dans le Golfe. Routier, maritime ou aérien, avec les formalités douanières.",
+      "routesHeading": "Cartes de routes",
+      "routes": [
+        [
+          "France → Turquie",
+          "Enlèvement partout en France, livraison à Istanbul, Bursa, Izmir, Ankara ou Mersin. Indiquez le nombre de palettes et si elles sont gerbables, cela change le prix.",
+          "Demander un devis export Turquie"
+        ],
+        [
+          "Turquie → France",
+          "Lots complets et groupage depuis les grandes régions industrielles turques jusqu'à votre entrepôt. Avant l'enlèvement, nous fixons qui gère l'export en Turquie et le dédouanement en France.",
+          "Demander un devis import Turquie"
+        ],
+        [
+          "France → Émirats arabes unis et Golfe",
+          "Conteneurs depuis Marseille-Fos ou Le Havre vers Jebel Ali et les autres ports du Golfe, fret aérien de Paris-CDG vers Dubaï. Pour certaines destinations de la région, routier via la Turquie.",
+          "Demander un devis vers les EAU"
+        ],
+        [
+          "France → Estonie et pays baltes",
+          "Transport routier vers Tallinn, Riga et Vilnius, aussi en groupage. Notre bureau est à Tallinn, la livraison en Estonie est suivie sur place.",
+          "Demander un devis vers l'Estonie"
+        ]
+      ],
+      "modesHeading": "Modes de transport",
+      "modes": [
+        [
+          "Routier FTL et LTL",
+          "Semi-remorques bâchées, fourgons et frigorifiques de 13,60 m. En groupage, le prix dépend des mètres de plancher et du gerbage."
+        ],
+        [
+          "Fret maritime FCL et LCL",
+          "Conteneurs 20', 40' et 40' HC depuis Marseille-Fos et Le Havre. LCL pour les envois qui ne remplissent pas un conteneur. Pour comparer les offres, vérifiez le pré-acheminement et les frais portuaires."
+        ],
+        [
+          "Fret aérien depuis Paris-CDG",
+          "Pour les pièces urgentes, les échantillons et la marchandise de valeur. Le prix se calcule sur le plus élevé du poids réel ou du poids volumétrique."
+        ]
+      ],
+      "customsHeading": "En pratique : douane et certificat A.TR",
+      "customs": [
+        "**A.TR :** L'Union européenne et la Turquie forment une union douanière pour les produits industriels. Le certificat A.TR atteste que la marchandise est en libre pratique et permet en général l'entrée sans droits de douane.",
+        "**Exceptions :** Les produits agricoles et certains produits sidérurgiques demandent une preuve d'origine, par exemple l'EUR.1, et non l'A.TR.",
+        "**Export :** Votre commissionnaire en douane dépose la déclaration d'export. Il vous faut un numéro EORI.",
+        "**Golfe :** Pour les EAU et l'Arabie saoudite, un certificat d'origine est souvent demandé. Les exigences varient selon la marchandise et l'importateur, confirmez-les avant le départ."
+      ],
+      "cta": [
+        "Demandez votre devis transport",
+        "Envoyez-nous le trajet, le poids et les dimensions. Vous recevez rapidement une offre avec le délai et les prestations incluses.",
+        "Demander un devis",
+        "[Fret Turquie-France : import et export](/fr/turkey-freight/)"
+      ]
+    },
+    "/fr/turkey-freight/": {
+      "faq": [
+        [
+          "Quels documents pour importer de Turquie ?",
+          "Facture commerciale, liste de colisage, déclaration d'export turque et, pour la plupart des produits industriels, le certificat A.TR. En tant qu'importateur, il vous faut un numéro EORI et un commissionnaire en douane pour la déclaration d'import."
+        ],
+        [
+          "Camion ou conteneur depuis la Turquie ?",
+          "Le camion est plus rapide et livre directement à votre quai. Le conteneur par Marseille-Fos est souvent intéressant pour des volumes lourds et réguliers quand le délai est moins serré. Nous chiffrons les deux si vous le souhaitez."
+        ],
+        [
+          "FCL ou LCL : comment choisir ?",
+          "En LCL, vous payez au mètre cube, c'est adapté à quelques palettes. Dès que la marchandise occupe environ la moitié d'un conteneur, le FCL devient souvent plus avantageux. Nous comparons les options sur votre volume réel."
+        ],
+        [
+          "Quelles informations faut-il pour un devis ?",
+          "Ville et code postal d'enlèvement en Turquie et de livraison en France, nature de la marchandise, poids brut, nombre et dimensions des palettes, gerbage possible et date de disponibilité."
+        ]
+      ],
+      "title": "Fret Turquie-France : routier, maritime et aérien | CANXANSA",
+      "description": "Import de Turquie et export vers la Turquie : routier FTL/LTL, conteneurs FCL/LCL, fret aérien IST-CDG, A.TR et douane. Demandez votre devis.",
+      "heading": "Transport et fret Turquie-France : import et export",
+      "intro": "Nous organisons vos flux entre Istanbul, Bursa, Izmir, Mersin et Paris, Lyon ou Marseille. Camion complet ou groupage, conteneur ou avion, avec certificat A.TR et dédouanement.",
+      "routesHeading": "Cartes de routes",
+      "routes": [
+        [
+          "Istanbul et Bursa → Paris et Lyon",
+          "Lots complets et groupage depuis la région de Marmara : textile, pièces automobiles, électroménager, matériaux. Livraison à quai ou en entrepôt.",
+          "Demander un devis import"
+        ],
+        [
+          "Izmir et Mersin → Marseille-Fos (maritime)",
+          "Conteneurs FCL et LCL depuis les ports turcs vers Marseille-Fos, puis dédouanement et livraison par camion ou par rail dans toute la France.",
+          "Demander un prix conteneur"
+        ],
+        [
+          "France → Turquie (export)",
+          "Enlèvement à Paris, Lyon, Marseille ou en région, livraison à Istanbul, Bursa, Izmir ou Ankara. Nous fixons le rendez-vous avec votre client turc et son commissionnaire en douane.",
+          "Demander un devis export"
+        ],
+        [
+          "Aérien Istanbul (IST) → Paris-CDG",
+          "Pour les pièces urgentes, les échantillons et les produits de valeur. Enlèvement chez l'expéditeur en Turquie et livraison chez le destinataire en France.",
+          "Demander un devis aérien"
+        ]
+      ],
+      "modesHeading": "Modes de transport",
+      "modes": [
+        [
+          "Routier FTL et LTL",
+          "Camion complet ou groupage, semi-remorques bâchées, fourgons ou frigorifiques. En groupage, le prix dépend des mètres de plancher et du gerbage."
+        ],
+        [
+          "Maritime FCL et LCL",
+          "Depuis Istanbul (Ambarlı), Izmir (Aliağa) et Mersin vers Marseille-Fos ou Le Havre. Le LCL convient aux envois de quelques palettes."
+        ],
+        [
+          "Aérien IST-CDG",
+          "Prix calculé sur le plus élevé du poids réel ou du poids volumétrique. Pour un petit envoi urgent, souvent moins cher qu'un camion dédié."
+        ]
+      ],
+      "customsHeading": "En pratique : A.TR et dédouanement en France",
+      "customs": [
+        "**A.TR :** Les produits industriels turcs en libre pratique entrent dans l'UE en général sans droits de douane, sur présentation du certificat A.TR.",
+        "**Exceptions :** Les produits agricoles et certains produits sidérurgiques demandent une preuve d'origine comme l'EUR.1. Des droits antidumping ou de sauvegarde peuvent s'appliquer malgré l'A.TR.",
+        "**TVA à l'import :** Même sans droits de douane, la TVA à l'importation reste due. Il vous faut un numéro EORI.",
+        "**Transit :** Si le dédouanement se fait en France et non à la frontière de l'UE, le camion circule sous transit T1 (NCTS) ou carnet TIR."
+      ],
+      "cta": [
+        "Planifiez votre transport Turquie-France",
+        "Indiquez le trajet, le poids et les dimensions. Vous recevez rapidement une offre avec le délai et les étapes douanières.",
+        "Demander un devis",
+        "[Transitaire France : toutes les destinations](/fr/france-freight/)"
+      ]
+    }
+  },
+  "homes": {
+    "de": [
+      "Unsere Verbindungen ab Deutschland, Österreich und der Schweiz",
+      [
+        "<a href=\"/de/germany-freight/\">Spedition Deutschland-Türkei: Import und Export</a>",
+        "<a href=\"/de/turkey-freight/\">Spedition Türkei: Lkw, Seefracht und Luftfracht</a>",
+        "<a href=\"/de/austria-freight/\">Spedition Österreich: Transporte in die Türkei</a>",
+        "<a href=\"/de/switzerland-freight/\">Spedition Schweiz: Zoll, EUR.1 und Transit</a>"
+      ]
+    ],
+    "pl": [
+      "Nasze trasy z Polski",
+      [
+        "<a href=\"/pl/poland-freight/\">Spedycja Polska: Turcja, Europa i Bliski Wschód</a>",
+        "<a href=\"/pl/turkey-freight/\">Transport Turcja-Polska: TIR, kontenery i lotniczy</a>"
+      ]
+    ],
+    "fr": [
+      "Nos liaisons au départ de la France",
+      [
+        "<a href=\"/fr/france-freight/\">Transitaire France : Turquie, Europe et Golfe</a>",
+        "<a href=\"/fr/turkey-freight/\">Fret Turquie-France : routier, maritime et aérien</a>"
+      ]
+    ]
+  }
+}
