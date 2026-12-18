@@ -4,8 +4,8 @@ import re
 root = Path(__file__).resolve().parents[1]
 s = (root/'index.html').read_text()
 s = s.replace('<html lang="en">','<html lang="tr">').replace('id="lang">EN','id="lang">TR')
-s = s.replace('CANXANSA Logistics | Turkey, Europe &amp; Middle East Freight','CANXANSA Lojistik | Türkiye, Avrupa ve Orta Doğu Taşımacılığı')
-s = s.replace('European freight forwarder based in Estonia. Road, sea and air freight between Turkey, Europe and the Middle East, in both directions. Request a quote.', 'Estonya merkezli Canxansa ile Türkiye, Avrupa ve Orta Doğu arasında çift yönlü kara, deniz ve hava taşımacılığı. Ticari yükünüz için teklif alın.')
+s = s.replace('Freight Forwarder: Turkey, Europe &amp; Middle East | CANXANSA','Türkiye, Avrupa ve Orta Doğu Yük Taşımacılığı | CANXANSA')
+s = s.replace('European freight forwarder based in Estonia. Road, sea and air freight between Turkey, Europe and the Middle East, in both directions. Request a quote.', 'Estonya merkezli CANXANSA ile Türkiye, Avrupa ve Orta Doğu arasında çift yönlü kara, deniz ve hava taşımacılığı. Ticari yükünüz için teklif alın.')
 s = s.replace('rel="canonical" href="https://canxansa.com/"','rel="canonical" href="https://canxansa.com/tr/"').replace('property="og:url" content="https://canxansa.com/"','property="og:url" content="https://canxansa.com/tr/"')
 s = s.replace('en_GB','TEMP_LOCALE').replace('tr_TR','en_GB').replace('TEMP_LOCALE','tr_TR')
 s = re.sub(r' data-tr="([^"]*)">([^<]*)<',r' data-en="\2">\1<',s)

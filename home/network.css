@@ -110,3 +110,33 @@ html[lang=et] .guide h1{font-size:clamp(41px,5.6vw,104px)}
  .localized .tabs i,.localized .ctas .btn i{display:none}
  .localized .tabs button{overflow-wrap:anywhere}
 }
+
+.route-guide {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  align-items:start;
+  gap:clamp(32px,5vw,96px);
+  padding:clamp(54px,7vw,145px) var(--pad);
+  font-size:clamp(16px,1.14vw,22px);
+  line-height:1.65;
+  color:#455568;
+  overflow-wrap:anywhere;
+}
+.route-guide h2,.route-guide h3,.route-guide summary {color:var(--ink)}
+.route-guide h2 {font-size:clamp(30px,3vw,56px);margin-top:0}
+.route-guide h3 {font-size:1.3em;letter-spacing:-.03em;line-height:1.25;margin:1.5em 0 .6em}
+.route-guide p+p {margin-top:.8em}
+.route-guide a {color:var(--ink);text-decoration:underline;text-decoration-color:var(--orange);text-underline-offset:4px}
+.route-quote {border-left:3px solid var(--orange);padding-left:clamp(20px,3vw,56px)}
+.route-quote h3:first-child {margin-top:0}
+.route-quote ul,.route-quote ol {padding-left:1.5em}
+.route-quote li+li {margin-top:.4em}
+.route-quote li::marker {color:var(--ink);font-weight:800}
+.route-faq {grid-column:1/-1}
+.route-faq details {padding:0 clamp(18px,2vw,40px);margin-top:10px}
+.route-faq summary {gap:16px;font-size:1.1em}
+.route-faq i {flex:none;color:var(--orange)}
+.route-faq p {max-width:75ch;padding-bottom:1.4em}
+@media(max-width:900px) {
+  .route-guide {grid-template-columns:1fr}
+}

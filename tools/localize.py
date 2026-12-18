@@ -8,11 +8,11 @@ site='https://canxansa.com'
 languages={'de':'Deutsch','fr':'Français','ru':'Русский','ar':'العربية','pl':'Polski','it':'Italiano','es':'Español'}
 codes=dict(zip(languages,'de_DE fr_FR ru_RU ar_SA pl_PL it_IT es_ES'.split()))
 titles=dict(zip(languages,[
- 'Spedition für die Türkei, Europa und den Nahen Osten',
+ 'Spedition Türkei, Europa und Nahost',
  'Transport entre Turquie, Europe et Moyen-Orient',
- 'Перевозки между Турцией, Европой и Ближним Востоком',
+ 'Грузоперевозки: Турция, Европа, Ближний Восток',
  'الشحن بين تركيا وأوروبا والشرق الأوسط',
- 'Transport między Turcją, Europą a Bliskim Wschodem',
+ 'Transport: Turcja, Europa i Bliski Wschód',
  'Spedizioni tra Turchia, Europa e Medio Oriente',
  'Transporte entre Turquía, Europa y Oriente Medio']))
 headings=dict(zip(languages,[

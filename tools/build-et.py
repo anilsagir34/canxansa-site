@@ -62,7 +62,7 @@ def metadata(t,path,title,desc):
  p=root/'et'/path.strip('/')
  p.mkdir(exist_ok=True,parents=True)
  (p/'index.html').write_text(t)
-metadata(s,'/','CANXANSA Logistics | Kaubavedu Eesti, Türgi ja Euroopa vahel','Tallinnas tegutsev ekspedeerija korraldab maantee-, mere- ja õhuvedusid Eesti, Türgi, ülejäänud Euroopa ning Lähis-Ida vahel. Küsi pakkumist.')
+metadata(s,'/','Kaubavedu Eesti, Türgi ja Euroopa vahel | CANXANSA','Tallinnas tegutsev ekspedeerija korraldab maantee-, mere- ja õhuvedusid Eesti, Türgi, ülejäänud Euroopa ning Lähis-Ida vahel. Küsi pakkumist.')
 header=chunk(s,'<header>','<div class="copy">')
 header=re.sub('<div class="group"><button class="opener" aria-expanded="false"><span.*?</div></div>','<a href="#services">Teenused</a>',header,flags=re.S)
 header=header.replace('href="#top"','href="/et/"').replace('href="#about"','href="/et/about/"')
