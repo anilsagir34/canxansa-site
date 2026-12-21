@@ -58,8 +58,7 @@ def guide(home, data, lang, questions):
 
 
 def clean(source):
-    source = source.replace(chr(8212), '–')
-    return re.sub(r'<small>LOGISTICS</small>|<span [^>]*>LOGISTICS</span>', '', source)
+    return source.replace(chr(8212), '–')
 
 
 def build(page, site, metadata):

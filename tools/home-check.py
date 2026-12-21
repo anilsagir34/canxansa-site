@@ -9,7 +9,13 @@ class Page(HTMLParser):
     def __init__(self, path):
         super().__init__()
         self.elements = []
-        self.feed(path.read_text(encoding='utf-8'))
+        source = path.read_text(encoding='utf-8')
+        self.feed(source)
+        if not self.values('meta','content',**{'http-equiv':'refresh'}):
+            wordmark = '<strong>CAN<b>X</b>ANSA</strong><small>LOGISTICS</small>'
+            assert source.count(wordmark) == 1, f'Check header logo on {path}'
+            assert self.values('a','class',**{'aria-label':'CANXANSA LOGISTICS'}) in (
+                ['brand'], ['nav-logo'], ['logo']), f'Check logo name on {path}'
     def handle_starttag(self, tag, attrs):
         self.elements.append((tag,dict(attrs)))
     def values(self,tag,key,**filters):
